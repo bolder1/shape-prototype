@@ -1,10 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { BOSSES, CONTENT, dailyBrief } from './index';
+import { BOSSES, CONTENT, EPISODES, EPISODE_MINUTES, dailyBrief } from './index';
 import { BOSS_OUTLINE, OUTLINE, dailyNumber, nextAfter } from './light';
 
 describe('outline (the light index)', () => {
   it('matches CONTENT and BOSSES; if not, run: npm run outline -w @shape/content', () => {
-    expect(OUTLINE).toEqual(Object.fromEntries(Object.entries(CONTENT).map(([c, ls]) => [c, ls.map(l => ({ id: l.id, title: l.title, minutes: l.minutes }))])));
+    expect(OUTLINE).toEqual(Object.fromEntries(Object.entries(CONTENT).map(([c, ls]) => [c, ls.map(l => ({ id: l.id, title: l.title, minutes: EPISODES[l.id] ? EPISODE_MINUTES : l.minutes }))])));
     expect(BOSS_OUTLINE).toEqual(Object.fromEntries(Object.entries(BOSSES).map(([c, b]) => [c, { title: b.title, minutes: b.minutes }])));
   });
 

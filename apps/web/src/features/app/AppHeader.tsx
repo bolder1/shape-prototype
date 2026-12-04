@@ -1,7 +1,7 @@
 'use client';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { FireIcon, HouseIcon, LightningIcon, ListChecksIcon, MapTrifoldIcon, TrophyIcon } from '@phosphor-icons/react/ssr';
+import { FireIcon, HouseIcon, LightningIcon, ListChecksIcon, MapTrifoldIcon, TrophyIcon, UserIcon } from '@phosphor-icons/react/ssr';
 import { cx } from '@/utils/cx';
 import { doneToday, liveStreak, useProgress } from '../progress/store';
 import { SoundToggle } from '@/components/SoundToggle';
@@ -43,7 +43,10 @@ export function AppHeader({ name, wide }: { name?: string; wide?: boolean }) {
           <span className="inline-flex items-center gap-1.5 rounded-full bg-mint-50 px-2 py-1 sm:px-3 text-sm font-semibold text-mint-700 ring-1 ring-mint-200 ring-inset">
             <LightningIcon className="size-4" weight="fill" />{xp}<span className="sr-only">XP</span>
           </span>
-          <span className="hidden size-9 place-items-center rounded-full bg-brand-solid sm:grid text-sm font-semibold text-white" aria-hidden>{(name || 'Y')[0].toUpperCase()}</span>
+          {/* Initial only once we know a name; before that a plain figure rather than a made-up "Y". */}
+          <span className="hidden size-9 place-items-center rounded-full bg-brand-solid text-sm font-semibold text-white sm:grid" aria-hidden>
+            {name ? name.trim()[0]?.toUpperCase() : <UserIcon className="size-4" weight="bold" />}
+          </span>
         </div>
       </div>
     </header>

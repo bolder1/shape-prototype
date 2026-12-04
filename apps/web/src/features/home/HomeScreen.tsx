@@ -65,6 +65,8 @@ export default function HomeScreen() {
   const rewards = useRewards(goal);
   const daily = useDailyToday();
   const unlock = nextUnlock(rewards.badges, lessons, path);
+  // Before the first lesson, Home shows one thing to do. Zero-value stats, quests and repeated shortcuts come later.
+  const isNew = Object.keys(lessons).length === 0 && xp === 0;
 
   return (
     <div className="min-h-dvh bg-secondary">
@@ -75,19 +77,21 @@ export default function HomeScreen() {
           <div>
             <h1 className="text-display-xs font-semibold tracking-tight text-primary md:text-display-sm">{greeting()}{name ? `, ${name}` : ''}</h1>
             <p className="mt-1 text-md text-tertiary">
-              {profile ? <>On your way to <span className="font-semibold text-secondary">{profile.future}</span>.</> : 'Answer four quick questions to get a path made for you.'}
-              {!today && ' One lesson today keeps your streak alive.'}
+              {isNew
+                ? <>{profile ? <>Your path to <span className="font-semibold text-secondary">{profile.future}</span> starts here. </> : ''}Play your first episode. No sign-up needed.</>
+                : <>{profile ? <>On your way to <span className="font-semibold text-secondary">{profile.future}</span>.</> : 'Answer four quick questions to get a path made for you.'}
+                  {!today && ' One lesson today keeps your streak alive.'}</>}
             </p>
           </div>
-          <Button className="sm:ml-auto" color="secondary" size="md" iconLeading={SlidersHorizontalIcon} href={profile ? '/syllabus' : '/onboarding'}>
+          {!isNew && <Button className="sm:ml-auto" color="secondary" size="md" iconLeading={SlidersHorizontalIcon} href={profile ? '/syllabus' : '/onboarding'}>
             {profile ? 'Customize syllabus' : 'Set up my plan'}
-          </Button>
+          </Button>}
         </section>
 
-        <div className="mt-5"><QuickActions next={next ?? null} due={due} dailyDone={!!daily.result} /></div>
+        {!isNew && <div className="mt-5"><QuickActions next={next ?? null} due={due} dailyDone={!!daily.result} /></div>}
 
         {/* Stats */}
-        <dl className="mt-6 grid grid-cols-2 gap-3 lg:grid-cols-4">
+        {!isNew && <dl className="mt-6 grid grid-cols-2 gap-3 lg:grid-cols-4">
           {[
             { icon: FireIcon, tint: 'text-warning-600', label: 'Day streak', value: liveStreak(streak), sub: `Best ${streak.longest}` },
             { icon: LightningIcon, tint: 'text-mint-600', label: 'Total XP', value: xp, sub: league.joined ? `#${league.you.rank} in ${tierName(league.tier)}` : 'Earn XP to join a league' },
@@ -101,9 +105,9 @@ export default function HomeScreen() {
               <dd className="truncate text-xs text-quaternary">{s.sub}</dd>
             </motion.div>
           ))}
-        </dl>
+        </dl>}
 
-        <div className="mt-6 grid gap-6 lg:grid-cols-[1fr_20rem]">
+        <div className={cx('mt-6 grid gap-6', isNew ? 'max-w-3xl' : 'lg:grid-cols-[1fr_20rem]')}>
           <div className="flex min-w-0 flex-col gap-6">
             {/* Continue learning */}
             {next && nextChapter ? (
@@ -112,12 +116,17 @@ export default function HomeScreen() {
                 <div aria-hidden className="pointer-events-none absolute -top-24 -right-16 size-72 rounded-full bg-mint-500/20 blur-3xl" />
                 <div className="relative grid gap-6 p-6 md:grid-cols-[1fr_15rem] md:p-7">
                   <div>
-                    <p className="text-sm font-semibold text-brand-200">Continue learning · {chapterById[next.chapterId].title}</p>
+                    <p className="text-sm font-semibold text-brand-200">{isNew ? 'Your first episode' : 'Continue learning'} · {chapterById[next.chapterId].title}</p>
                     <h2 className="mt-2 text-display-xs font-semibold tracking-tight">{next.lesson.title}</h2>
                     <p className="mt-1 flex items-center gap-1.5 text-sm text-brand-200"><ClockIcon className="size-4" />About {next.lesson.minutes} min · Lesson {next.n} of {nextChapter.length}</p>
                     <Link href={`/learn/${next.chapterId}/${next.n}`} className="mt-6 inline-flex items-center gap-2 rounded-lg bg-mint-500 px-5 py-3 text-md font-semibold text-brand-950 shadow-sm transition hover:bg-mint-400">
-                      <PlayIcon className="size-5" weight="fill" />{next.n === 1 ? 'Start chapter' : 'Resume'}
+                      <PlayIcon className="size-5" weight="fill" />{isNew ? 'Start your first episode' : next.n === 1 ? 'Start chapter' : 'Resume'}
                     </Link>
+                    {isNew && !profile && (
+                      <Link href="/onboarding" className="mt-3 flex w-fit items-center gap-1.5 text-sm font-semibold text-brand-200 underline-offset-4 hover:text-white hover:underline">
+                        <SlidersHorizontalIcon className="size-4" />Or set up my plan first (4 quick questions)
+                      </Link>
+                    )}
                   </div>
                   <ol className="flex flex-col gap-1 rounded-xl bg-white/8 p-3 ring-1 ring-white/10 ring-inset">
                     {nextChapter.map((l, n) => {
@@ -143,6 +152,7 @@ export default function HomeScreen() {
               </section>
             )}
 
+            {!isNew && <>
             <div className="grid gap-4 sm:grid-cols-2">
               <DailyCard number={daily.number} result={daily.result} />
               {unlock && <NextUnlockCard unlock={unlock} />}
@@ -215,9 +225,10 @@ export default function HomeScreen() {
                 </p>
               )}
             </section>
+            </>}
           </div>
 
-          <aside className="flex flex-col gap-6">
+          {!isNew && <aside className="flex flex-col gap-6">
             {/* Weekly goal */}
             <section className="rounded-2xl bg-primary p-5 shadow-xs ring-1 ring-secondary ring-inset">
               <div className="flex items-center gap-4">
@@ -268,7 +279,7 @@ export default function HomeScreen() {
               <div className="mt-4"><Button size="md" color="secondary" iconLeading={SlidersHorizontalIcon} href={profile ? '/syllabus' : '/onboarding'}>{profile ? 'Customize' : 'Set up my plan'}</Button></div>
             </section>
             <AccountCard />
-          </aside>
+          </aside>}
         </div>
       </main>
     </div>

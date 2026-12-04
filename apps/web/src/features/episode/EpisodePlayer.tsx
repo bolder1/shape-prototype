@@ -4,7 +4,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import { motion } from 'motion/react';
 import { FilmSlateIcon, GameControllerIcon, LadderIcon, LightbulbIcon, LightningIcon, ListChecksIcon, MedalIcon, PlayCircleIcon, PlayIcon, TimerIcon, XIcon } from '@phosphor-icons/react/ssr';
-import type { Episode } from '@shape/content/episode';
+import { EPISODE_MINUTES, type Episode } from '@shape/content/episode';
 import { episodeExercise } from '@shape/content/review';
 import { springs } from '@shape/ui';
 import { cx } from '@/utils/cx';
@@ -562,7 +562,7 @@ function TitleCard({ episode, title, eyebrow, exitHref, onStart }: { episode: Ep
           className="mt-2 inline-flex items-center gap-2 rounded-2xl bg-mint-500 px-8 py-4 text-lg font-bold text-brand-950 shadow-lg shadow-mint-500/30">
           <PlayIcon className="size-5" weight="fill" />Start episode
         </motion.button>
-        <p className="inline-flex items-center gap-1.5 text-sm text-white/60"><LightningIcon className="size-4" weight="fill" />About 8 minutes · up to 80 XP</p>
+        <p className="inline-flex items-center gap-1.5 text-sm text-white/60"><LightningIcon className="size-4" weight="fill" />About {EPISODE_MINUTES} minutes · up to 80 XP</p>
       </div>
     </main>
   );

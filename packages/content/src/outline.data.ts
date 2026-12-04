@@ -7,843 +7,843 @@ export const OUTLINE: Record<string, LessonOutline[]> = {
   {
    "id": "fd.1-1",
    "title": "Problem vs. solution space",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "fd.1-2",
    "title": "Double Diamond in motion",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "fd.1-3",
    "title": "Design thinking: myths & reality",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "fd.1-4",
    "title": "The roles on a product team",
-   "minutes": 4
+   "minutes": 8
   }
  ],
  "fd.2": [
   {
    "id": "fd.2-1",
    "title": "Gestalt: proximity, similarity, closure",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "fd.2-2",
    "title": "Visual hierarchy in 5 seconds",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "fd.2-3",
    "title": "Laws of UX: Fitts, Hick, Jakob",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "fd.2-4",
    "title": "Cognitive load & chunking",
-   "minutes": 5
+   "minutes": 8
   }
  ],
  "rs.1": [
   {
    "id": "rs.1-1",
    "title": "Generative vs. evaluative",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "rs.1-2",
    "title": "Qual vs. quant: when each lies",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "rs.1-3",
    "title": "Writing a research question",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "rs.1-4",
    "title": "Bias spotting in questions",
-   "minutes": 4
+   "minutes": 8
   }
  ],
  "ia.1": [
   {
    "id": "ia.1-1",
    "title": "Mental models",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "ia.1-2",
    "title": "Card sorting",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "ia.1-3",
    "title": "Navigation patterns",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "ia.1-4",
    "title": "Sitemaps",
-   "minutes": 4
+   "minutes": 8
   }
  ],
  "ui.1": [
   {
    "id": "ui.1-1",
    "title": "The 8-pt grid",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "ui.1-2",
    "title": "Columns & responsive grids",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "ui.1-3",
    "title": "Whitespace as structure",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "ui.1-4",
    "title": "Alignment",
-   "minutes": 4
+   "minutes": 8
   }
  ],
  "cw.1": [
   {
    "id": "cw.1-1",
    "title": "Clear > clever",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "cw.1-2",
    "title": "Buttons & CTAs",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "cw.1-3",
    "title": "Error messages that help",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "cw.1-4",
    "title": "Empty states",
-   "minutes": 4
+   "minutes": 8
   }
  ],
  "st.1": [
   {
    "id": "st.1-1",
    "title": "Problem → outcome → output",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "st.1-2",
    "title": "Opportunity solution trees",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "st.1-3",
    "title": "Prioritization (RICE, Kano)",
-   "minutes": 5
+   "minutes": 8
   }
  ],
  "rs.2": [
   {
    "id": "rs.2-1",
    "title": "Interview script anatomy",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "rs.2-2",
    "title": "Leading vs. open questions",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "rs.2-3",
    "title": "Jobs-to-be-Done interviews",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "rs.2-4",
    "title": "Contextual inquiry",
-   "minutes": 4
+   "minutes": 8
   }
  ],
  "ui.2": [
   {
    "id": "ui.2-1",
    "title": "Type anatomy",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "ui.2-2",
    "title": "Type scales",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "ui.2-3",
    "title": "Pairing fonts",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "ui.2-4",
    "title": "Line length & leading",
-   "minutes": 4
+   "minutes": 8
   }
  ],
  "ui.3": [
   {
    "id": "ui.3-1",
    "title": "Colour models (HSL/OKLCH)",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "ui.3-2",
    "title": "Building a palette",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "ui.3-3",
    "title": "Semantic colour",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "ui.3-4",
    "title": "Contrast & dark mode",
-   "minutes": 4
+   "minutes": 8
   }
  ],
  "ds.1": [
   {
    "id": "ds.1-1",
    "title": "Atoms → pages (atomic design)",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "ds.1-2",
    "title": "Tokens explained",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "ds.1-3",
    "title": "Spotting inconsistency debt",
-   "minutes": 4
+   "minutes": 8
   }
  ],
  "pr.1": [
   {
    "id": "pr.1-1",
    "title": "Paper → clickable",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "pr.1-2",
    "title": "Prototype for a question, not a demo",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "pr.1-3",
    "title": "Figma prototyping basics",
-   "minutes": 4
+   "minutes": 8
   }
  ],
  "ax.1": [
   {
    "id": "ax.1-1",
    "title": "Disability is a spectrum",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "ax.1-2",
    "title": "WCAG POUR principles",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "ax.1-3",
    "title": "Contrast & colour blindness",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "ax.1-4",
    "title": "Target sizes & focus",
-   "minutes": 4
+   "minutes": 8
   }
  ],
  "gr.1": [
   {
    "id": "gr.1-1",
    "title": "AARRR funnel",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "gr.1-2",
    "title": "Activation & aha moments",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "gr.1-3",
    "title": "Behavioural psychology (Fogg, hooks)",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "gr.1-4",
    "title": "Dark patterns to avoid",
-   "minutes": 4
+   "minutes": 8
   }
  ],
  "br.1": [
   {
    "id": "br.1-1",
    "title": "Brand vs. logo vs. identity",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "br.1-2",
    "title": "Positioning & personality",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "br.1-3",
    "title": "Moodboards with intent",
-   "minutes": 4
+   "minutes": 8
   }
  ],
  "bz.1": [
   {
    "id": "bz.1-1",
    "title": "Business models",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "bz.1-2",
    "title": "Unit economics for designers",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "bz.1-3",
    "title": "B2B vs. B2C buying journeys",
-   "minutes": 4
+   "minutes": 8
   }
  ],
  "dc.1": [
   {
    "id": "dc.1-1",
    "title": "HTML structure & the DOM",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "dc.1-2",
    "title": "CSS box model, flex & grid",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "dc.1-3",
    "title": "How front-ends are built",
-   "minutes": 4
+   "minutes": 8
   }
  ],
  "ld.2": [
   {
    "id": "ld.2-1",
    "title": "Case study structure",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "ld.2-2",
    "title": "Portfolio critique",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "ld.2-3",
    "title": "Interviews & whiteboard challenges",
-   "minutes": 4
+   "minutes": 8
   }
  ],
  "ia.2": [
   {
    "id": "ia.2-1",
    "title": "Happy path vs. edge cases",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "ia.2-2",
    "title": "Reducing steps without losing clarity",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "ia.2-3",
    "title": "States: empty, loading, error, success",
-   "minutes": 4
+   "minutes": 8
   }
  ],
  "fd.3": [
   {
    "id": "fd.3-1",
    "title": "Separating taste from reasoning",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "fd.3-2",
    "title": "The \"I like / I wish / What if\" frame",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "fd.3-3",
    "title": "Receiving critique without defending",
-   "minutes": 4
+   "minutes": 8
   }
  ],
  "rs.3": [
   {
    "id": "rs.3-1",
    "title": "Affinity mapping",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "rs.3-2",
    "title": "From observation to insight",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "rs.3-3",
    "title": "Personas vs. JTBD vs. archetypes",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "rs.3-4",
    "title": "Journey maps that drive decisions",
-   "minutes": 4
+   "minutes": 8
   }
  ],
  "rs.4": [
   {
    "id": "rs.4-1",
    "title": "Task writing",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "rs.4-2",
    "title": "Moderated vs. unmoderated",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "rs.4-3",
    "title": "Severity rating",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "rs.4-4",
    "title": "Heuristic evaluation (Nielsen 10)",
-   "minutes": 5
+   "minutes": 8
   }
  ],
  "ia.3": [
   {
    "id": "ia.3-1",
    "title": "Fidelity: when to stay ugly",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "ia.3-2",
    "title": "Layout grids for wireframes",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "ia.3-3",
    "title": "Wireframing patterns library",
-   "minutes": 5
+   "minutes": 8
   }
  ],
  "ia.4": [
   {
    "id": "ia.4-1",
    "title": "Forms that don't hurt",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "ia.4-2",
    "title": "Feedback & affordance",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "ia.4-3",
    "title": "Mobile vs. desktop interaction",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "ia.4-4",
    "title": "Gestures & direct manipulation",
-   "minutes": 5
+   "minutes": 8
   }
  ],
  "ui.4": [
   {
    "id": "ui.4-1",
    "title": "Buttons, inputs, cards",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "ui.4-2",
    "title": "Iconography",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "ui.4-3",
    "title": "Imagery & illustration use",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "ui.4-4",
    "title": "Data display & tables",
-   "minutes": 5
+   "minutes": 8
   }
  ],
  "ds.2": [
   {
    "id": "ds.2-1",
    "title": "Primitive → semantic → component tokens",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "ds.2-2",
    "title": "Theming & modes",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "ds.2-3",
    "title": "Naming conventions",
-   "minutes": 4
+   "minutes": 8
   }
  ],
  "ds.3": [
   {
    "id": "ds.3-1",
    "title": "Component API design",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "ds.3-2",
    "title": "Variants & properties",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "ds.3-3",
    "title": "Documentation that gets read",
-   "minutes": 4
+   "minutes": 8
   }
  ],
  "pr.2": [
   {
    "id": "pr.2-1",
    "title": "Easing curves",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "pr.2-2",
    "title": "Duration & choreography",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "pr.2-3",
    "title": "Motion with meaning",
-   "minutes": 4
+   "minutes": 8
   },
   {
    "id": "pr.2-4",
    "title": "Reduced motion",
-   "minutes": 4
+   "minutes": 8
   }
  ],
  "pr.3": [
   {
    "id": "pr.3-1",
    "title": "Trigger → rules → feedback → loops",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "pr.3-2",
    "title": "Delight vs. distraction",
-   "minutes": 5
+   "minutes": 8
   }
  ],
  "cw.2": [
   {
    "id": "cw.2-1",
    "title": "Voice vs. tone",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "cw.2-2",
    "title": "Content-first design",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "cw.2-3",
    "title": "Localization-ready writing",
-   "minutes": 5
+   "minutes": 8
   }
  ],
  "ax.2": [
   {
    "id": "ax.2-1",
    "title": "Keyboard flows",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "ax.2-2",
    "title": "Screen reader semantics",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "ax.2-3",
    "title": "Accessible forms & errors",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "ax.2-4",
    "title": "Cognitive accessibility",
-   "minutes": 5
+   "minutes": 8
   }
  ],
  "st.2": [
   {
    "id": "st.2-1",
    "title": "Product vision narratives",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "st.2-2",
    "title": "Now / Next / Later roadmaps",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "st.2-3",
    "title": "Competitive analysis",
-   "minutes": 5
+   "minutes": 8
   }
  ],
  "st.3": [
   {
    "id": "st.3-1",
    "title": "North star & input metrics",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "st.3-2",
    "title": "HEART framework",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "st.3-3",
    "title": "Funnels & cohorts",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "st.3-4",
    "title": "Instrumenting a design",
-   "minutes": 5
+   "minutes": 8
   }
  ],
  "gr.2": [
   {
    "id": "gr.2-1",
    "title": "Progressive onboarding",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "gr.2-2",
    "title": "Empty states that activate",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "gr.2-3",
    "title": "Paywalls & upgrade moments",
-   "minutes": 5
+   "minutes": 8
   }
  ],
  "gr.3": [
   {
    "id": "gr.3-1",
    "title": "Hypothesis writing",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "gr.3-2",
    "title": "A/B test design & sample size",
-   "minutes": 6
+   "minutes": 8
   },
   {
    "id": "gr.3-3",
    "title": "Reading results without fooling yourself",
-   "minutes": 6
+   "minutes": 8
   }
  ],
  "br.2": [
   {
    "id": "br.2-1",
    "title": "Logo design process",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "br.2-2",
    "title": "Brand typography & colour",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "br.2-3",
    "title": "Identity systems & guidelines",
-   "minutes": 5
+   "minutes": 8
   }
  ],
  "br.3": [
   {
    "id": "br.3-1",
    "title": "Landing page anatomy",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "br.3-2",
    "title": "Conversion copy & CTAs",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "br.3-3",
    "title": "Social & campaign assets",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "br.3-4",
    "title": "SEO basics for designers",
-   "minutes": 5
+   "minutes": 8
   }
  ],
  "bz.2": [
   {
    "id": "bz.2-1",
    "title": "Storytelling your design",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "bz.2-2",
    "title": "Handling objections",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "bz.2-3",
    "title": "Exec summaries",
-   "minutes": 5
+   "minutes": 8
   }
  ],
  "bz.3": [
   {
    "id": "bz.3-1",
    "title": "Sales decks & demo design",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "bz.3-2",
    "title": "Pricing pages",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "bz.3-3",
    "title": "Working with customer success",
-   "minutes": 5
+   "minutes": 8
   }
  ],
  "dc.2": [
   {
    "id": "dc.2-1",
    "title": "Specs devs actually use",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "dc.2-2",
    "title": "Design QA",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "dc.2-3",
    "title": "Tokens in code",
-   "minutes": 5
+   "minutes": 8
   }
  ],
  "dc.3": [
   {
    "id": "dc.3-1",
    "title": "AI in the design workflow",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "dc.3-2",
    "title": "Designing AI features: trust, errors, control",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "dc.3-3",
    "title": "Prompting as a design material",
-   "minutes": 5
+   "minutes": 8
   }
  ],
  "ld.1": [
   {
    "id": "ld.1-1",
    "title": "Design process in agile teams",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "ld.1-2",
    "title": "Facilitating workshops",
-   "minutes": 5
+   "minutes": 8
   },
   {
    "id": "ld.1-3",
    "title": "Design sprints",
-   "minutes": 5
+   "minutes": 8
   }
  ],
  "fd.4": [
   {
    "id": "fd.4-1",
    "title": "Trade-off matrices",
-   "minutes": 6
+   "minutes": 8
   },
   {
    "id": "fd.4-2",
    "title": "Principles that actually decide things",
-   "minutes": 6
+   "minutes": 8
   },
   {
    "id": "fd.4-3",
    "title": "When to break the rules",
-   "minutes": 6
+   "minutes": 8
   }
  ],
  "rs.5": [
   {
    "id": "rs.5-1",
    "title": "Survey design & sampling",
-   "minutes": 7
+   "minutes": 8
   },
   {
    "id": "rs.5-2",
    "title": "Statistical significance, intuitively",
-   "minutes": 7
+   "minutes": 8
   },
   {
    "id": "rs.5-3",
    "title": "Analytics as research",
-   "minutes": 7
+   "minutes": 8
   },
   {
    "id": "rs.5-4",
    "title": "Triangulation",
-   "minutes": 7
+   "minutes": 8
   }
  ],
  "rs.6": [
@@ -867,260 +867,260 @@ export const OUTLINE: Record<string, LessonOutline[]> = {
   {
    "id": "ia.5-1",
    "title": "Service blueprints",
-   "minutes": 9
+   "minutes": 8
   },
   {
    "id": "ia.5-2",
    "title": "Multi-role / B2B workflows",
-   "minutes": 9
+   "minutes": 8
   },
   {
    "id": "ia.5-3",
    "title": "Designing for scale: 10 → 10,000 items",
-   "minutes": 9
+   "minutes": 8
   }
  ],
  "ui.5": [
   {
    "id": "ui.5-1",
    "title": "Optical vs. mathematical alignment",
-   "minutes": 9
+   "minutes": 8
   },
   {
    "id": "ui.5-2",
    "title": "Depth, elevation & light",
-   "minutes": 9
+   "minutes": 8
   },
   {
    "id": "ui.5-3",
    "title": "Detail pass checklist",
-   "minutes": 9
+   "minutes": 8
   }
  ],
  "ui.6": [
   {
    "id": "ui.6-1",
    "title": "Choosing the right chart",
-   "minutes": 10
+   "minutes": 8
   },
   {
    "id": "ui.6-2",
    "title": "Colour in charts",
-   "minutes": 10
+   "minutes": 8
   },
   {
    "id": "ui.6-3",
    "title": "Dashboards that answer questions",
-   "minutes": 11
+   "minutes": 8
   }
  ],
  "ds.4": [
   {
    "id": "ds.4-1",
    "title": "Contribution models",
-   "minutes": 10
+   "minutes": 8
   },
   {
    "id": "ds.4-2",
    "title": "Versioning & deprecation",
-   "minutes": 10
+   "minutes": 8
   },
   {
    "id": "ds.4-3",
    "title": "Measuring adoption",
-   "minutes": 10
+   "minutes": 8
   }
  ],
  "ds.5": [
   {
    "id": "ds.5-1",
    "title": "Multi-brand theming",
-   "minutes": 10
+   "minutes": 8
   },
   {
    "id": "ds.5-2",
    "title": "iOS / Android / Web parity",
-   "minutes": 10
+   "minutes": 8
   },
   {
    "id": "ds.5-3",
    "title": "Design-code sync",
-   "minutes": 10
+   "minutes": 8
   }
  ],
  "pr.4": [
   {
    "id": "pr.4-1",
    "title": "Variables & conditional logic",
-   "minutes": 10
+   "minutes": 8
   },
   {
    "id": "pr.4-2",
    "title": "Code prototypes (Framer / React)",
-   "minutes": 10
+   "minutes": 8
   },
   {
    "id": "pr.4-3",
    "title": "Prototyping AI & dynamic content",
-   "minutes": 10
+   "minutes": 8
   }
  ],
  "cw.3": [
   {
    "id": "cw.3-1",
    "title": "Content models",
-   "minutes": 10
+   "minutes": 8
   },
   {
    "id": "cw.3-2",
    "title": "Content governance",
-   "minutes": 10
+   "minutes": 8
   },
   {
    "id": "cw.3-3",
    "title": "Writing for AI-generated UI",
-   "minutes": 10
+   "minutes": 8
   }
  ],
  "ax.3": [
   {
    "id": "ax.3-1",
    "title": "Testing with disabled users",
-   "minutes": 12
+   "minutes": 8
   },
   {
    "id": "ax.3-2",
    "title": "Inclusive personas",
-   "minutes": 10
+   "minutes": 8
   },
   {
    "id": "ax.3-3",
    "title": "Building an a11y program",
-   "minutes": 12
+   "minutes": 8
   }
  ],
  "st.4": [
   {
    "id": "st.4-1",
    "title": "Design as competitive advantage",
-   "minutes": 12
+   "minutes": 8
   },
   {
    "id": "st.4-2",
    "title": "Bets & portfolio thinking",
-   "minutes": 12
+   "minutes": 8
   },
   {
    "id": "st.4-3",
    "title": "Platform vs. product",
-   "minutes": 12
+   "minutes": 8
   }
  ],
  "gr.4": [
   {
    "id": "gr.4-1",
    "title": "Habit loops",
-   "minutes": 12
+   "minutes": 8
   },
   {
    "id": "gr.4-2",
    "title": "Notifications without spam",
-   "minutes": 12
+   "minutes": 8
   },
   {
    "id": "gr.4-3",
    "title": "Gamification done right",
-   "minutes": 12
+   "minutes": 8
   },
   {
    "id": "gr.4-4",
    "title": "Referral & viral loops",
-   "minutes": 12
+   "minutes": 8
   }
  ],
  "br.4": [
   {
    "id": "br.4-1",
    "title": "Narrative arcs for products",
-   "minutes": 12
+   "minutes": 8
   },
   {
    "id": "br.4-2",
    "title": "Brand architecture",
-   "minutes": 12
+   "minutes": 8
   },
   {
    "id": "br.4-3",
    "title": "Measuring brand",
-   "minutes": 12
+   "minutes": 8
   }
  ],
  "bz.4": [
   {
    "id": "bz.4-1",
    "title": "Quantifying design impact",
-   "minutes": 12
+   "minutes": 8
   },
   {
    "id": "bz.4-2",
    "title": "Writing a business case",
-   "minutes": 12
+   "minutes": 8
   },
   {
    "id": "bz.4-3",
    "title": "Freelance & agency business",
-   "minutes": 12
+   "minutes": 8
   }
  ],
  "dc.4": [
   {
    "id": "dc.4-1",
    "title": "Component code with React",
-   "minutes": 12
+   "minutes": 8
   },
   {
    "id": "dc.4-2",
    "title": "Animation in code",
-   "minutes": 12
+   "minutes": 8
   },
   {
    "id": "dc.4-3",
    "title": "Building with AI coding agents",
-   "minutes": 12
+   "minutes": 8
   }
  ],
  "ld.3": [
   {
    "id": "ld.3-1",
    "title": "Hiring & leveling",
-   "minutes": 12
+   "minutes": 8
   },
   {
    "id": "ld.3-2",
    "title": "Managing designers",
-   "minutes": 12
+   "minutes": 8
   },
   {
    "id": "ld.3-3",
    "title": "Design culture & rituals",
-   "minutes": 12
+   "minutes": 8
   }
  ],
  "ld.4": [
   {
    "id": "ld.4-1",
    "title": "Tooling & workflows",
-   "minutes": 12
+   "minutes": 8
   },
   {
    "id": "ld.4-2",
    "title": "Measuring design team health",
-   "minutes": 12
+   "minutes": 8
   },
   {
    "id": "ld.4-3",
    "title": "Scaling design across an org",
-   "minutes": 12
+   "minutes": 8
   }
  ]
 };

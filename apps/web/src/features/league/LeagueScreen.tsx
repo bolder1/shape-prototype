@@ -60,7 +60,10 @@ export default function LeagueScreen() {
 
         <section className="rounded-2xl bg-primary p-2 ring-1 ring-secondary ring-inset">
           <div className="flex items-center justify-between px-4 pt-4 pb-2">
-            <h2 className="text-lg font-semibold text-primary">This week</h2>
+            <div>
+              <h2 className="text-lg font-semibold text-primary">This week</h2>
+              <p className="text-xs text-tertiary">Practice rivals for now. Real learners join when accounts open.</p>
+            </div>
             <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-mint-700"><LightningIcon className="size-4" weight="fill" />{xp} XP · #{you.rank}</span>
           </div>
           <LayoutGroup>

@@ -6,6 +6,9 @@ import { z } from 'zod';
 import { SRM_ALPHA, sampleSize, srmP, twoProp, type Arm } from './stats';
 
 /** Animated scenes (one per lesson). Each is a pure function of time, so it can be scrubbed like a video. */
+/** How long an episode takes, start to grade card. Home, the syllabus and the episode's title card all show this. */
+export const EPISODE_MINUTES = 8;
+
 export const SceneId = z.enum(['double-diamond', 'problem-solution', 'design-thinking', 'product-team', 'gestalt', 'hierarchy', 'ux-laws', 'cognitive-load',
   'explore-check', 'qual-quant', 'research-question', 'bias',
   'mental-models', 'card-sort', 'nav-patterns', 'sitemap',

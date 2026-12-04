@@ -439,6 +439,8 @@ export function Watch({ episode, mode, onDone }: { episode: Episode; mode: 'watc
   const beat = [...beats].reverse().find(b => t >= b.at) ?? beats[0];
   const atGap = mode === 'gap' && !revealed && t >= gap.at - 0.05;
   const start = mode === 'gap' ? gap.from : 0;
+  // Play after the end replays this stage's part of the scene (from the story's restart point in "Finish the story"), not from 0.
+  const playPause = () => { if (!playing && t >= end - 0.05) { seek(start); setPlaying(true); } else toggle(); };
 
   // Full screen: native where the browser allows it (with a landscape lock on phones), otherwise a CSS full-screen view
   // (iPhone Safari can't full-screen an element). The gap question lives outside the player, so the gap leaves full screen.
@@ -513,7 +515,7 @@ export function Watch({ episode, mode, onDone }: { episode: Episode; mode: 'watc
 
         {/* player controls */}
         <div className="flex items-center gap-3">
-          <button type="button" onClick={toggle} disabled={atGap} aria-label={playing ? 'Pause' : 'Play'}
+          <button type="button" onClick={playPause} disabled={atGap} aria-label={playing ? 'Pause' : 'Play'}
             className="grid size-10 shrink-0 place-items-center rounded-xl bg-brand-solid text-white transition hover:bg-brand-solid_hover disabled:opacity-40">
             {playing ? <PauseIcon className="size-5" weight="fill" /> : t >= end - 0.05 && !atGap ? <ArrowCounterClockwiseIcon className="size-5" weight="bold" /> : <PlayIcon className="size-5" weight="fill" />}
           </button>
@@ -544,7 +546,9 @@ export function Watch({ episode, mode, onDone }: { episode: Episode; mode: 'watc
           <NibSays mood={picked === gap.correct ? 'cheer' : 'think'}>{picked === gap.correct ? 'Exactly what they did. ' : 'Here’s what the team actually did. '}{gap.explanation}</NibSays>
           <div className="flex justify-end gap-3">
             {t < scene.duration - 0.05
-              ? <Button size="lg" onPress={continueStory} isDisabled={playing}>{playing ? 'Watching…' : 'See what happened'}</Button>
+              ? (playing
+                ? <Button size="lg" color="secondary" onPress={() => onDone(picked === gap.correct)}>Skip to the next step</Button>
+                : <Button size="lg" onPress={continueStory}>See what happened</Button>)
               : <Button size="lg" onPress={() => onDone(picked === gap.correct)}>Continue</Button>}
           </div>
         </motion.section>
