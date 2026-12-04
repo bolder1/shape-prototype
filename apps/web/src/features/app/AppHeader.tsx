@@ -20,30 +20,30 @@ export function AppHeader({ name, wide }: { name?: string; wide?: boolean }) {
   const today = doneToday(streak.lastDay);
   return (
     <header className="sticky top-0 z-20 border-b border-secondary bg-primary/90 backdrop-blur">
-      <div className={cx('mx-auto flex items-center gap-2 px-4 py-2.5 md:gap-6 md:px-6', wide ? 'max-w-none' : 'max-w-6xl')}>
+      <div className={cx('mx-auto flex items-center gap-1.5 px-3 py-2.5 sm:gap-2 sm:px-4 md:gap-6 md:px-6', wide ? 'max-w-none' : 'max-w-6xl')}>
         <Link href="/play" className="text-lg font-semibold tracking-tight text-primary">Shape</Link>
-        <nav aria-label="Main" className="flex items-center gap-1">
+        <nav aria-label="Main" className="flex items-center gap-0.5 sm:gap-1">
           {NAV.map(n => {
             const active = pathname === n.href;
             return (
               <Link key={n.href} href={n.href} aria-current={active ? 'page' : undefined}
-                className={cx('inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-sm font-semibold transition',
+                className={cx('inline-flex items-center gap-1.5 rounded-lg px-2 py-1.5 text-sm sm:px-2.5 font-semibold transition',
                   active ? 'bg-secondary text-primary' : 'text-tertiary hover:bg-primary_hover hover:text-secondary')}>
                 <n.icon className="size-4" weight={active ? 'fill' : 'regular'} /><span className="hidden sm:inline">{n.label}</span>
               </Link>
             );
           })}
         </nav>
-        <div className="ml-auto flex items-center gap-2">
+        <div className="ml-auto flex items-center gap-1.5 sm:gap-2">
           <SoundToggle />
-          <span className={cx('inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-sm font-semibold ring-1 ring-inset', today ? 'bg-warning-primary text-warning-primary ring-[#FEDF89]' : 'bg-primary text-tertiary ring-secondary')}
+          <span className={cx('inline-flex items-center gap-1.5 rounded-full px-2 py-1 text-sm font-semibold ring-1 ring-inset sm:px-3', today ? 'bg-warning-primary text-warning-primary ring-[#FEDF89]' : 'bg-primary text-tertiary ring-secondary')}
             title={today ? 'Today counts toward your streak' : 'Finish a lesson to keep your streak'}>
             <FireIcon className="size-4" weight={today ? 'fill' : 'regular'} />{liveStreak(streak)}<span className="sr-only">day streak</span>
           </span>
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-mint-50 px-3 py-1 text-sm font-semibold text-mint-700 ring-1 ring-mint-200 ring-inset">
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-mint-50 px-2 py-1 sm:px-3 text-sm font-semibold text-mint-700 ring-1 ring-mint-200 ring-inset">
             <LightningIcon className="size-4" weight="fill" />{xp}<span className="sr-only">XP</span>
           </span>
-          <span className="grid size-9 place-items-center rounded-full bg-brand-solid text-sm font-semibold text-white" aria-hidden>{(name || 'Y')[0].toUpperCase()}</span>
+          <span className="hidden size-9 place-items-center rounded-full bg-brand-solid sm:grid text-sm font-semibold text-white" aria-hidden>{(name || 'Y')[0].toUpperCase()}</span>
         </div>
       </div>
     </header>
