@@ -59,6 +59,7 @@ export function BossScreen({ brief }: { brief: BossBrief }) {
       const { error } = await res.json().catch(() => ({ error: 'no-review' }));
       setNotice(error === 'no-key' ? 'AI review isn’t set up on this copy of Shape yet, so you’ll review your own work against the rubric.'
         : error === 'busy' ? 'The AI reviewer is busy right now. Review your own work against the rubric instead.'
+        : error === 'limit' ? 'You’ve used today’s AI reviews. Review your own work against the rubric now, and the AI reviewer is back tomorrow.'
         : 'The AI review didn’t come through. Review your own work against the rubric instead.');
     } catch {
       setNotice('You seem to be offline. Review your own work against the rubric instead.');

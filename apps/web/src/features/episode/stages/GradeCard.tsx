@@ -45,7 +45,7 @@ export function GradeCard({ lessonId, result, title, episode, name, xp, streak, 
         <div className="grid grid-cols-2 gap-3">
           <div className="rounded-2xl bg-primary p-4 text-center ring-1 ring-secondary ring-inset">
             <LightningIcon className="mx-auto size-6 text-mint-600" weight="fill" />
-            <p className="mt-1 text-display-xs font-semibold text-mint-700 tabular-nums">+{xp}</p><p className="text-sm text-tertiary">XP earned</p>
+            <p className="mt-1 text-display-xs font-semibold text-mint-700 tabular-nums">+{xp}</p><p className="text-sm text-tertiary">{xp ? 'XP earned' : 'Beat your best run to earn more'}</p>
           </div>
           <div className="rounded-2xl bg-primary p-4 text-center ring-1 ring-secondary ring-inset">
             <FireIcon className="mx-auto size-6 text-fg-warning-primary" weight="fill" />
