@@ -70,7 +70,7 @@ export default function SyllabusScreen() {
           )}
         </div>
 
-        <div className="mt-6 grid gap-6 lg:grid-cols-[1fr_20rem]">
+        <div className="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-[1fr_20rem]">
           <div className="min-w-0">
             <div role="tablist" aria-label="Syllabus" className="flex gap-1 border-b border-secondary">
               {([['chapters', 'Chapters', ListChecksIcon], ['skills', 'Skill levels', SlidersHorizontalIcon]] as const).map(([id, label, Icon]) => (
@@ -121,7 +121,7 @@ export default function SyllabusScreen() {
                     </div>
                     <div className="sm:ml-auto sm:w-64"><Input aria-label="Search chapters" icon={MagnifyingGlassIcon} placeholder="Search chapters or skills" value={query} onChange={setQuery} /></div>
                   </div>
-                  <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+                  <ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
                     {results.slice(0, query ? 40 : 12).map(c => {
                       const meta = SKILL_META[c.domain];
                       const removed = edits.removed.includes(c.id);

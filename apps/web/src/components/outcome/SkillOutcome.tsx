@@ -75,13 +75,13 @@ export function SkillOutcome({ result }: { result: PathResult }) {
         ))}
       </div>
 
-      <table className="sr-only">
+      <div className="sr-only"><table>
         <caption>Skill levels today and at goal</caption>
         <thead><tr><th>Skill</th><th>Today</th><th>Goal</th><th>Chapters on path</th></tr></thead>
         <tbody>{result.tshape.columns.map(c => (
           <tr key={c.domain}><td>{domainById[c.domain].name}</td><td>{c.current}</td><td>{c.target}</td><td>{chapters[c.domain] ?? 0}</td></tr>
         ))}</tbody>
-      </table>
+      </table></div>
     </figure>
   );
 }

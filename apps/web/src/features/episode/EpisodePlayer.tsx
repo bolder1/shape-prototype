@@ -487,15 +487,15 @@ function Run({ episode, title, eyebrow, name, exitHref, next, onComplete, onRepl
   return (
     <div className="min-h-dvh bg-primary">
       <header className="sticky top-0 z-20 border-b border-secondary bg-primary/90 backdrop-blur">
-        <div className="mx-auto flex max-w-3xl items-center gap-3 px-4 py-2.5">
+        <div className="mx-auto flex max-w-3xl items-center gap-1.5 px-3 py-2.5 sm:gap-3 sm:px-4">
           <Link href={exitHref} aria-label="Leave episode" className="grid size-9 shrink-0 place-items-center rounded-lg text-fg-quaternary hover:bg-primary_hover"><XIcon className="size-5" /></Link>
-          <ol className="flex flex-1 items-center gap-1" aria-label="Episode stages">
+          <ol className="flex min-w-0 flex-1 items-center justify-between gap-0.5 sm:gap-1" aria-label="Episode stages">
             {STAGES.map((s, i) => {
               const done = i < index, current = i === index;
               return (
-                <li key={s.key} className="flex flex-1 items-center gap-1">
+                <li key={s.key} className="flex items-center gap-1 sm:flex-1">
                   <motion.span animate={{ scale: current ? 1.15 : 1 }} transition={springs.pop} title={s.label} aria-current={current ? 'step' : undefined}
-                    className={cx('grid size-8 shrink-0 place-items-center rounded-full transition-colors',
+                    className={cx('grid size-7 shrink-0 place-items-center rounded-full transition-colors sm:size-8',
                       done ? 'bg-mint-600 text-white' : current ? 'bg-brand-solid text-white ring-4 ring-brand-solid/20' : 'bg-secondary text-quaternary')}>
                     <s.icon className="size-4" weight={done || current ? 'fill' : 'regular'} /><span className="sr-only">{s.label}{done ? ' (done)' : ''}</span>
                   </motion.span>

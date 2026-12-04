@@ -68,8 +68,8 @@ export function Ladder({ questions, onDone }: { questions: Episode['ladder']; on
       <div aria-hidden className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(60% 50% at 50% 0%, rgba(43,192,138,0.22), transparent 70%), radial-gradient(40% 40% at 90% 100%, rgba(139,92,246,0.25), transparent 70%)' }} />
       {phase === 'suspense' && <motion.div aria-hidden className="pointer-events-none absolute inset-0 bg-white" animate={{ opacity: [0, 0.06, 0, 0.06, 0] }} transition={{ duration: 1.6 }} />}
 
-      <div className="relative grid gap-6 md:grid-cols-[1fr_11rem]">
-        <div className="flex flex-col gap-5">
+      <div className="relative grid grid-cols-1 gap-6 md:grid-cols-[1fr_11rem]">
+        <div className="flex min-w-0 flex-col gap-5">
           {/* phones: the ladder as a compact strip on top, so the climb stays in view */}
           <ol className="grid gap-1 md:hidden" style={{ gridTemplateColumns: `repeat(${prizes.length}, minmax(0, 1fr))` }} aria-label="Prize ladder">
             {prizes.map((p, k) => {
@@ -82,7 +82,7 @@ export function Ladder({ questions, onDone }: { questions: Episode['ladder']; on
               );
             })}
           </ol>
-          <div className="flex items-center justify-between gap-3">
+          <div className="flex flex-wrap items-center justify-between gap-3">
             <p className="text-sm font-semibold tracking-wide text-mint-300 uppercase">Prize ladder · for {prizes[Math.min(i, prizes.length - 1)].toLocaleString('en-IN')} points</p>
             <div className="flex shrink-0 gap-2">
               <button type="button" onClick={useFifty} disabled={usedFifty || phase !== 'ask'} aria-label="Lifeline: fifty-fifty"

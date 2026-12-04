@@ -164,12 +164,12 @@ export default function HomeScreen() {
 
             {/* My learning */}
             <section>
-              <div className="flex items-end gap-4 border-b border-secondary">
+              <div className="flex flex-wrap items-end gap-x-4 border-b border-secondary">
                 <h2 className="pb-3 text-lg font-semibold text-primary">My learning</h2>
                 <div role="tablist" aria-label="My learning" className="ml-auto flex gap-1">
                   {([['progress', 'In progress'], ['next', 'Up next'], ['done', 'Completed']] as const).map(([id, label]) => (
                     <button key={id} role="tab" aria-selected={tab === id} onClick={() => setTab(id)}
-                      className={cx('-mb-px border-b-2 px-3 pb-3 text-sm font-semibold transition',
+                      className={cx('-mb-px border-b-2 px-2 pb-3 text-sm font-semibold whitespace-nowrap transition sm:px-3',
                         tab === id ? 'border-brand-solid text-brand-secondary' : 'border-transparent text-tertiary hover:text-secondary')}>
                       {label}<span className="ml-1.5 rounded-full bg-tertiary px-1.5 py-0.5 text-xs text-secondary tabular-nums">{buckets[id].length}</span>
                     </button>
