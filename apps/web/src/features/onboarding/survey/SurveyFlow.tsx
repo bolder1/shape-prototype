@@ -11,6 +11,8 @@ import { Input } from '@/components/base/input/input';
 import { FAMILIES, SKILL_META } from '@/lib/skills';
 import { cx } from '@/utils/cx';
 import { computeOutcome } from '../profile';
+import { CharacterCard } from '../CharacterCard';
+import { NibSays } from '../../episode/kit';
 import { PROFILE_KEY, type SavedProfile } from '../storage';
 import { weeklyLessonGoal } from '../../home/plan';
 import { initialAnswers, isAnswered, QUESTIONS, type Option, type Question, type SurveyAnswers } from './questions';
@@ -25,7 +27,7 @@ function readDraft(): { answers: SurveyAnswers; index: number } {
   return { answers: initialAnswers, index: 0 };
 }
 
-type Phase = 'asking' | 'building' | 'ready';
+type Phase = 'asking' | 'building' | 'reveal' | 'ready';
 const EASE = [0.22, 1, 0.36, 1] as const;
 
 export default function SurveyFlow() {
@@ -107,7 +109,8 @@ export default function SurveyFlow() {
         </>
       )}
 
-      {phase === 'building' && <Building reducedMotion={boot.reducedMotion} onDone={() => setPhase('ready')} />}
+      {phase === 'building' && <Building reducedMotion={boot.reducedMotion} onDone={() => setPhase('reveal')} />}
+      {phase === 'reveal' && <Reveal answers={answers} reducedMotion={boot.reducedMotion} onDone={() => setPhase('ready')} />}
       {phase === 'ready' && <Ready answers={answers} onFinish={finish} onEdit={() => { setPhase('asking'); setIndex(0); }} />}
     </div>
   );
@@ -195,6 +198,21 @@ function Building({ reducedMotion, onDone }: { reducedMotion: boolean; onDone: (
           ))}
         </ul>
       </div>
+    </main>
+  );
+}
+
+/** One beat between building and the plan: the designer you are today, then (on its own) who you could become. */
+function Reveal({ answers, reducedMotion, onDone }: { answers: SurveyAnswers; reducedMotion: boolean; onDone: () => void }) {
+  const o = useMemo(() => computeOutcome(answers), [answers]);
+  const weeks = o.result.estimate.weeks;
+  return (
+    <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col items-center gap-6 px-4 py-10 md:px-6 md:py-14">
+      <NibSays mood="cheer" className="w-full max-w-md">This is you today. Keep watching: here’s who you could be in about {weeks} weeks.</NibSays>
+      <motion.div className="w-full" initial={reducedMotion ? false : { opacity: 0, y: 16, scale: 0.97 }} animate={{ opacity: 1, y: 0, scale: 1 }} transition={{ duration: 0.4, ease: EASE }}>
+        <CharacterCard result={o.result} persona={o.persona} future={o.future} name={answers.name} weeks={weeks} todayNote="Based on your answers" autoFlipMs={reducedMotion ? 300 : 1600} />
+      </motion.div>
+      <Button size="lg" iconTrailing={ArrowRightIcon} onPress={onDone}>See my plan</Button>
     </main>
   );
 }

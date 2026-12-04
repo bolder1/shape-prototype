@@ -1,5 +1,5 @@
 'use client';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { motion } from 'motion/react';
 import { ArrowsClockwiseIcon, SparkleIcon } from '@phosphor-icons/react/ssr';
 import type { PathResult } from '@shape/engine';
@@ -40,8 +40,15 @@ function Face({ title, subtitle, level, levels, future, name }: {
 }
 
 /** Two-sided card: who you are today, flip to who you could be. Shareable later as an image (@vercel/og). */
-export function CharacterCard({ result, persona, future, name, weeks }: { result: PathResult; persona: string; future: string; name: string; weeks: number }) {
+export function CharacterCard({ result, persona, future, name, weeks, todayNote = 'Based on your answers and quick check', autoFlipMs }: {
+  result: PathResult; persona: string; future: string; name: string; weeks: number; todayNote?: string; /** Turn to "future you" on its own after this long. */ autoFlipMs?: number;
+}) {
   const [flipped, setFlipped] = useState(false);
+  useEffect(() => {
+    if (autoFlipMs == null) return;
+    const t = window.setTimeout(() => setFlipped(true), autoFlipMs);
+    return () => window.clearTimeout(t);
+  }, [autoFlipMs]);
   const top = (key: 'current' | 'target') => [...result.tshape.columns].sort((a, b) => b[key] - a[key]).slice(0, 5).map(c => ({ id: c.domain, v: c[key] }));
   const lvl = (key: 'current' | 'target') => result.tshape.columns.reduce((s, c) => s + c[key], 0);
   return (
@@ -49,7 +56,7 @@ export function CharacterCard({ result, persona, future, name, weeks }: { result
       <div className="h-[22rem] w-full max-w-[18rem] [perspective:1200px]">
         <motion.div className="relative size-full [transform-style:preserve-3d]" animate={{ rotateY: flipped ? 180 : 0 }}
           transition={{ type: 'spring', stiffness: 120, damping: 18 }}>
-          <Face title={persona} subtitle="Based on your answers and quick check" level={lvl('current')} levels={top('current')} name={name} />
+          <Face title={persona} subtitle={todayNote} level={lvl('current')} levels={top('current')} name={name} />
           <Face future title={future} subtitle={`In about ${weeks} weeks on your path`} level={lvl('target')} levels={top('target')} name={name} />
         </motion.div>
       </div>
