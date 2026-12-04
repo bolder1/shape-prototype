@@ -7,7 +7,7 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
 import { CheckIcon } from '@phosphor-icons/react/ssr';
-import { KAHAANI_EVENTS, TRACK_QUESTIONS, propsCheck, type Episode, type KahaaniEvent, type TrackQuestion } from '@shape/content';
+import { KAHAANI_EVENTS, TRACK_QUESTIONS, propsCheck, type Episode, type KahaaniEvent, type TrackQuestion } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

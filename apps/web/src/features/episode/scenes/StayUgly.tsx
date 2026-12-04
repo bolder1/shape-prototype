@@ -4,7 +4,7 @@
 // turns to grey boxes, the placeholders turn into real names, prices and sports, and the comments change to structure.
 // Ends on the rule: looks low, words real. `KheloList` (each part drafted or fixed) is shared with the Plainer or realer?
 // game. Pure function of t (0–34).
-import type { KheloPart } from '@shape/content';
+import type { KheloPart } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 960, H = 540;

@@ -3,7 +3,7 @@
 // the cart gets memory (number variables set by expressions), decisions (a conditional on the ₹199 rule), stacked
 // rules, modes that swap whole sets of values, and any order of taps working, all from `cartTotals`. Pure function of
 // t (0–36). Also exports `WIRE_FILL`, which `logic-wire` uses.
-import { CART_RULES, THELA_ITEMS, cartTotals, type ThelaQty, type WireKind } from '@shape/content';
+import { CART_RULES, THELA_ITEMS, cartTotals, type ThelaQty, type WireKind } from '@shape/content/advproto';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

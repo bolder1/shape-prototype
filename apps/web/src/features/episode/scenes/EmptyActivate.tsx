@@ -4,7 +4,7 @@
 // the pieces from `EMPTY_PIECES` that `emptyFlaw` passes: the message, students from contacts (a tap counter races the
 // old 11-field form), one button where four competed, and a faded example card where tiles of zeros sat. The numbers
 // close it, with the Fees tab's empty state beside. Pure function of t (0–36).
-import { EMPTY_PIECES, firstValueTaps } from '@shape/content';
+import { EMPTY_PIECES, firstValueTaps } from '@shape/content/episode';
 import { back, clamp, Grid, p, SC } from './shared';
 import { INK, INK_MUTED } from './EaseCurves';
 import { KAKSHA, KAKSHA_SOFT, KakshaPhone } from './JustInTime';

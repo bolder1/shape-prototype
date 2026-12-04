@@ -6,7 +6,7 @@
 // pick for its part; a flawed piece scores if you never fell for it. The end is the finished screen and its taps.
 import { useMemo, useState } from 'react';
 import { motion } from 'motion/react';
-import { EMPTY_PIECES, EMPTY_SLOTS, emptyFlaw, firstValueTaps, type EmptyFlaw, type EmptyPiece, type EmptyPieceId, type EmptySlot, type Episode } from '@shape/content';
+import { EMPTY_PIECES, EMPTY_SLOTS, emptyFlaw, firstValueTaps, type EmptyFlaw, type EmptyPiece, type EmptyPieceId, type EmptySlot, type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

@@ -7,7 +7,8 @@
 // the code changes, and ten of ten.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { HISAAB_EVALS, buildPrompt, codeChanges, evalRun, type Episode, type HisaabCase, type PromptPart } from '@shape/content';
+import { HISAAB_EVALS, buildPrompt, codeChanges, evalRun, type HisaabCase, type PromptPart } from '@shape/content/ai';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

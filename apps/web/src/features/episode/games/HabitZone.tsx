@@ -6,7 +6,8 @@
 // back later.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { HABIT_MIN_PER_WEEK, RIYAAZ_BEHAVIOURS, habitCall, type Episode, type HabitCall, type RiyaazBehaviour } from '@shape/content';
+import { HABIT_MIN_PER_WEEK, RIYAAZ_BEHAVIOURS, habitCall, type HabitCall, type RiyaazBehaviour } from '@shape/content/retention';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

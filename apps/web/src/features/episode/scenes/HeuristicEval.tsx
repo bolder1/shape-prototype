@@ -4,7 +4,7 @@
 // third. Merged, they hold seven. One finding is written up properly (where · heuristic · why), and then a real user
 // taps "Book now" and pays at once: the eighth problem, which all three experts missed. Pure function of t (0–34).
 // `SafarScreen` is shared with the Sweep the screen game.
-import { NIELSEN_10, type SafarPart } from '@shape/content';
+import { NIELSEN_10, type SafarPart } from '@shape/content/episode';
 import { FAMILY_SOLID } from '../kit';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 

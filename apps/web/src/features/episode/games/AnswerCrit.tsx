@@ -6,7 +6,8 @@
 // call scores; a missed card comes back later.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { ANSWER_FLAWS, TAAR_ANSWERS, answerFlaw, ungrounded, type AnswerFlaw, type AnswerLine, type AssistAnswer, type Episode, type TaarAnswer } from '@shape/content';
+import { ANSWER_FLAWS, TAAR_ANSWERS, answerFlaw, ungrounded, type AnswerFlaw, type AnswerLine, type AssistAnswer, type TaarAnswer } from '@shape/content/contentstrategy';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

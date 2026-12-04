@@ -6,7 +6,7 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
 import { UsersIcon } from '@phosphor-icons/react/ssr';
-import { themeReach, type Episode } from '@shape/content';
+import { themeReach, type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

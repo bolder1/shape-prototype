@@ -3,8 +3,8 @@
 // Deterministic from the date, so every device and every learner gets the same brief without a server.
 import { EPISODES } from './index';
 
-/** Day 1 of the Daily Brief. Brief #n is this date plus n − 1 days. */
-export const DAILY_EPOCH = '2026-11-25';
+import { dailyNumber } from './light';
+export { DAILY_EPOCH, dailyNumber } from './light';
 export const DAILY_SIZE = 5;
 
 export interface DailyQuestion {
@@ -19,9 +19,6 @@ export interface DailyQuestion {
 }
 export interface DailyBrief { number: number; day: string; questions: DailyQuestion[] }
 
-const toTime = (day: string) => Date.parse(`${day}T00:00:00Z`);
-/** Brief number for a local `YYYY-MM-DD` day (1 on launch day). */
-export const dailyNumber = (day: string) => Math.round((toTime(day) - toTime(DAILY_EPOCH)) / 86_400_000) + 1;
 
 /** Small deterministic PRNG (mulberry32), seeded per day. */
 function rng(seed: number) {

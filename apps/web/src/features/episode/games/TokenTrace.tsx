@@ -6,7 +6,8 @@
 // panel counts what it would flag (`lintFlags`). A miss explains and the card comes back later; first call scores.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { GAADI_CODE, GAADI_GREENS, TOKEN_CHANGE, TOKEN_PLATFORMS, lintFlags, onGreen, refKind, renderedGreen, type Episode, type GaadiCode, type GaadiGreen, type RefKind } from '@shape/content';
+import { GAADI_CODE, GAADI_GREENS, TOKEN_CHANGE, TOKEN_PLATFORMS, lintFlags, onGreen, refKind, renderedGreen, type GaadiCode, type GaadiGreen, type RefKind } from '@shape/content/handoff';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

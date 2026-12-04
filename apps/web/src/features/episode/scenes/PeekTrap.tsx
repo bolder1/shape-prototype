@@ -4,7 +4,8 @@
 // back to 0.63. Bars from `peekingFalsePositive` show what each extra look costs. Then the lighter cart page's broken
 // split (`srmP`), the fee test's twenty slices with one chance "winner" and its corrected threshold, and the fee test's
 // real readout drawn as a confidence interval from `twoProp`. It ends on the two calls. Pure function of t (0–36).
-import { TOKRI_PLANS, TOKRI_RESULTS, aaPValues, peekingFalsePositive, srmP, twoProp } from '@shape/content';
+import { TOKRI_PLANS, TOKRI_RESULTS, aaPValues } from '@shape/content/episode';
+import { peekingFalsePositive, srmP, twoProp } from '@shape/content/stats';
 import { back, clamp, Grid, p, SC } from './shared';
 import { INK } from './EaseCurves';
 import { TOKRI } from './HypothesisShape';

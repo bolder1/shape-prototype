@@ -4,7 +4,7 @@
 // already answered (`roadmapSlot`), counts the depot study back from its May decision into Q1 (`studyWeeks`), checks
 // the load against three researchers (`weekLoad`, `RESEARCHERS`), parks rail for the Q3 plan, and publishes questions
 // and dates. Pure function of t (0–36). Also exports `SLOT_TONE` and the timeline maths for `roadmap-slot`.
-import { HALF_WEEKS, MUSAFIR_REQUESTS, Q1_END, RESEARCHERS, roadmapSlot, studyWeeks, weekDate, weekLoad, type MusafirRequest, type Slot } from '@shape/content';
+import { HALF_WEEKS, MUSAFIR_REQUESTS, Q1_END, RESEARCHERS, roadmapSlot, studyWeeks, weekDate, weekLoad, type MusafirRequest, type Slot } from '@shape/content/researchops';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 960, H = 540;

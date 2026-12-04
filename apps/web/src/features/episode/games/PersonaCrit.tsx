@@ -6,7 +6,8 @@
 // First call scores; a missed card comes back later.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { HAZRI_LINES, PERSONA_SESSIONS, REVATHI, personaFlaw, type Episode, type HazriLine, type PersonaFlaw, type PersonaLine } from '@shape/content';
+import { HAZRI_LINES, PERSONA_SESSIONS, REVATHI, personaFlaw, type HazriLine, type PersonaFlaw, type PersonaLine } from '@shape/content/inclusive';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

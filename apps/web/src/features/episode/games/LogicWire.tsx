@@ -7,10 +7,8 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
 import { MinusIcon, PlusIcon } from '@phosphor-icons/react/ssr';
-import {
-  THELA_BEHAVIOURS, THELA_ITEMS, THELA_ITEM_IDS, canAdd, cartTotals, wireKind,
-  type Episode, type ThelaBehaviour, type ThelaItemId, type ThelaQty, type WireKind,
-} from '@shape/content';
+import { THELA_BEHAVIOURS, THELA_ITEMS, THELA_ITEM_IDS, canAdd, cartTotals, wireKind, type ThelaBehaviour, type ThelaItemId, type ThelaQty, type WireKind } from '@shape/content/advproto';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

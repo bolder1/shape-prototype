@@ -5,7 +5,7 @@
 // pseudo-localized build (`pseudoLocalize`, padded to `roomFor`) clips the fixed button and the tabs, joined strings
 // show their seams as separate brackets, and dates and rupees are formatted by locale. `LocPhone` draws the screen in
 // English or pseudo-locale. Pure function of t (0–36).
-import { growthFor, locFlaw, locParse, pseudoLocalize, roomFor, wrapText } from '@shape/content';
+import { growthFor, locFlaw, locParse, pseudoLocalize, roomFor, wrapText } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 import { INK, INK_MUTED } from './EaseCurves';
 import { CHAABI, CHAABI_SOFT } from './VoiceTone';

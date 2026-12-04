@@ -5,7 +5,7 @@
 // jar bursting once at ₹15,000), the small everyday feedback that stays (the tick, the piggy rolling with her finger),
 // and the review board sorted by `delightVerdict`. `MomentTile` draws every one of `GULLAK_MOMENTS` and is shared with
 // the Run the delight review game. Pure function of t (0–36).
-import { DELIGHT_LANES, GULLAK_MOMENTS, delightCost, delightVerdict, type DelightLane, type GullakMoment } from '@shape/content';
+import { DELIGHT_LANES, GULLAK_MOMENTS, delightCost, delightVerdict, type DelightLane, type GullakMoment } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 import { INK, INK_MUTED } from './EaseCurves';
 import { Coin, GULLAK, GULLAK_SOFT, PAID, Piggy } from './MicroAnatomy';

@@ -4,7 +4,7 @@
 // 1–8, the price summary beside it on 9–12. The turf photo then breaks out edge to edge on purpose. The page folds onto
 // a 4-column phone, stacking in `phoneStack` order, and four more screens of the flow appear on the same grid.
 // Pure function of t (0–34).
-import { phoneStack } from '@shape/content';
+import { phoneStack } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 960, H = 540;

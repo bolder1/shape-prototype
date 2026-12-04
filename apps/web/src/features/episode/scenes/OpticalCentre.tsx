@@ -4,7 +4,7 @@
 // overshoots the H's lines; a circle beside a square grows to equal area (`equalAreaDiameter`); a quote mark and
 // bullets hang in the margin; and prices in a column stay exact. Pure function of t (0–36). Drawn on a small canvas so
 // every label stays at least 11 px on a phone.
-import { centroidShift, equalAreaDiameter } from '@shape/content';
+import { centroidShift, equalAreaDiameter } from '@shape/content/polish';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

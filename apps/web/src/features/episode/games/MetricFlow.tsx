@@ -7,7 +7,7 @@
 import { useState } from 'react';
 import { motion, useReducedMotion } from 'motion/react';
 import { ShieldWarningIcon, StarIcon, TrashIcon, TreeStructureIcon } from '@phosphor-icons/react/ssr';
-import { KAHAANI_METRICS, KAHAANI_WEEK, METRIC_ROLES, storyNights, type Episode, type KahaaniMetric, type MetricRole } from '@shape/content';
+import { KAHAANI_METRICS, KAHAANI_WEEK, METRIC_ROLES, storyNights, type Episode, type KahaaniMetric, type MetricRole } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

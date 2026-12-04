@@ -4,7 +4,7 @@
 // up (1.5, 2 and 3 px strokes, one filled, one edge to edge), redrawn on one 24 px grid with a 2 px stroke, given words,
 // swapped to ₹ and a chat bubble, shown inside 48 px tap areas, and he finds all eight. `HIcon` and `IconRowArt` are
 // shared with the Spot the odd icon game. Pure function of t (0–34).
-import { ICONS, type IconName } from '@shape/content';
+import { ICONS, type IconName } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 960, H = 540;

@@ -7,7 +7,7 @@
 import { useEffect, useState } from 'react';
 import { motion } from 'motion/react';
 import { CheckIcon, SpeakerHighIcon, XIcon } from '@phosphor-icons/react/ssr';
-import { announce, fixedControl, RAHI_CONTROLS, type Episode, type RahiControl, type SrControl, type SrGap } from '@shape/content';
+import { announce, fixedControl, RAHI_CONTROLS, type Episode, type RahiControl, type SrControl, type SrGap } from '@shape/content/episode';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';
 import { Burst, NibSays, StageTitle } from '../kit';

@@ -4,7 +4,7 @@
 // insight, so it can be traced down (`studiesBehind`). An insight from one study waits (`atomLane`). Priya searches
 // “refund” and finds the chain in seconds; a new study's fact links to the same insight and it grows stronger.
 // Pure function of t (0–36). Also exports `ATOM_TONE` for `atom-build`.
-import { MUSAFIR_ATOMS, MUSAFIR_STUDIES, studiesBehind, type AtomLane } from '@shape/content';
+import { MUSAFIR_ATOMS, MUSAFIR_STUDIES, studiesBehind, type AtomLane } from '@shape/content/researchops';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 960, H = 540;

@@ -4,7 +4,7 @@
 // volume × change × value (`impactValue`), money out (self-serve cancellation), time that is only half money (the agent
 // console) and the signals kept out of the total. Pure function of t (0–36). Also exports `BAND_FILL`, which
 // `value-size` uses.
-import { RAAHI_CONTRIBUTION, RAAHI_IMPACTS, RAAHI_TICKET, impactValue, inrScale, type ImpactBand } from '@shape/content';
+import { RAAHI_CONTRIBUTION, RAAHI_IMPACTS, RAAHI_TICKET, impactValue, inrScale, type ImpactBand } from '@shape/content/designroi';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

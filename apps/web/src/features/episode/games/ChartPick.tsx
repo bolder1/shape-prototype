@@ -6,7 +6,8 @@
 // back later; first call scores.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { CHART_FORMS, ROSHNI_QUESTIONS, chartFor, valueAxis, type ChartForm, type ChartQuestion, type Episode, type RoshniQuestion } from '@shape/content';
+import { CHART_FORMS, ROSHNI_QUESTIONS, chartFor, valueAxis, type ChartForm, type ChartQuestion, type RoshniQuestion } from '@shape/content/dataviz';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

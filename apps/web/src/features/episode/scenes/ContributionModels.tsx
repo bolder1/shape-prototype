@@ -4,7 +4,7 @@
 // federated (everyone publishes, nobody owns it) and hybrid (a core and a reviewed path) are drawn on the same ring of
 // squads; then requests are routed by need into four boxes (`contributionPath`), the path is laid out, and the queue
 // falls. Pure function of t (0–36).
-import { CONTRIBUTION_PATHS, RASTA_REQUESTS, contributionPath, type ContributionPath, type RastaRequest } from '@shape/content';
+import { CONTRIBUTION_PATHS, RASTA_REQUESTS, contributionPath, type ContributionPath, type RastaRequest } from '@shape/content/governance';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

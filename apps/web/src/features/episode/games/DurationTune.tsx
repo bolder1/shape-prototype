@@ -6,7 +6,7 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
 import { CheckIcon, PlayIcon, XIcon } from '@phosphor-icons/react/ssr';
-import { DURATION_BANDS, durationVerdict, timingOf, type DurationBand, type Episode } from '@shape/content';
+import { DURATION_BANDS, durationVerdict, timingOf, type DurationBand, type Episode } from '@shape/content/episode';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';
 import { Burst, NibSays, StageTitle } from '../kit';

@@ -3,7 +3,7 @@
 // search works. Then: start from the question and what must be real, the three rungs (`PROTO_TOOLS`, what each makes
 // real from `TOOL_CAN`, what each costs from `TOOL_DAYS`), the cheapest tool that covers the needs (`protoTool`), and
 // code prototypes built to be thrown away. Pure function of t (0–36). Also exports `TOOL_FILL`, which `proto-fit` uses.
-import { PROTO_NEED_LABEL, PROTO_NEEDS, PROTO_TOOLS, PROTO_TOOL_LABEL, THELA_QUESTIONS, TOOL_CAN, TOOL_DAYS, protoTool, type ProtoTool } from '@shape/content';
+import { PROTO_NEED_LABEL, PROTO_NEEDS, PROTO_TOOLS, PROTO_TOOL_LABEL, THELA_QUESTIONS, TOOL_CAN, TOOL_DAYS, protoTool, type ProtoTool } from '@shape/content/advproto';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 import { wrapWords } from './PlatformParity';
 

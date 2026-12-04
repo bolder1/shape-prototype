@@ -6,7 +6,7 @@ import { useEffect, useRef, useState } from 'react';
 import { motion } from 'motion/react';
 import { ArrowCounterClockwiseIcon, CornersInIcon, CornersOutIcon, DeviceRotateIcon, PauseIcon, PlayIcon } from '@phosphor-icons/react/ssr';
 import { cx } from '@/utils/cx';
-import type { Episode } from '@shape/content';
+import type { Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { useClock } from '@/hooks/use-clock';

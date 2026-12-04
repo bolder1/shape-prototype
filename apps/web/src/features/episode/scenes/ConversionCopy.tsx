@@ -5,7 +5,7 @@
 // gets concrete; Submit becomes "Start your free week"; "Free for 7 days. No card needed." goes under it. Five of five
 // now say what it is, and trial starts rise from 2.1% to 3.4%. Pure function of t (0–36). Also exports `HeroMock`
 // for `copy-swap`.
-import { SUKOON_DRAFTS, copyLine, flaggedWords, wordsOf } from '@shape/content';
+import { SUKOON_DRAFTS, copyLine, flaggedWords, wordsOf } from '@shape/content/marketing';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 import { MarkArt, SUKOON } from './LogoProcess';
 

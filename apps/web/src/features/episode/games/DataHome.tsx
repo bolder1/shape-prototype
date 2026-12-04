@@ -6,7 +6,8 @@
 // scores; a missed card comes back later.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { CHAKKI_DATA, componentCode, dataHome, type ChakkiDatum, type DataHome as Home, type Episode } from '@shape/content';
+import { CHAKKI_DATA, componentCode, dataHome, type ChakkiDatum, type DataHome as Home } from '@shape/content/designeng';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

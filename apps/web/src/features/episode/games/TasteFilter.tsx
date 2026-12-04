@@ -6,7 +6,7 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
 import { CheckIcon, PushPinIcon, QuestionIcon, XIcon } from '@phosphor-icons/react/ssr';
-import type { Episode, KoshPart } from '@shape/content';
+import type { Episode, KoshPart } from '@shape/content/episode';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';
 import { Burst, FAMILY_SOLID, NibSays, StageTitle } from '../kit';

@@ -4,7 +4,7 @@
 // 90-day line zoom because slope is what it shows, finds the tail an average hides (`histogram`), plots size against
 // tickets as a scatter, and ends with questions choosing forms (`chartFor`). Pure function of t (0–36). Also exports
 // `FormChart`, which `chart-pick` uses to draw a question's real data in a form.
-import { CHART_SERIES, ROSHNI_QUESTIONS, chartFor, histogram, lieFactor, mean, valueAxis, type ChartForm, type ChartQuestion, type RoshniQuestion } from '@shape/content';
+import { CHART_SERIES, ROSHNI_QUESTIONS, chartFor, histogram, lieFactor, mean, valueAxis, type ChartForm, type ChartQuestion, type RoshniQuestion } from '@shape/content/dataviz';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

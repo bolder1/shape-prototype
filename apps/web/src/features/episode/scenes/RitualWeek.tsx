@@ -4,7 +4,7 @@
 // cuts the stand-ups, the status sync and the Figma hour, makes the CEO walk-through, the bug channel and the scores
 // safe, gives the PM review and the inspiration hour an output, and the week ends at 4 h 45 min with sketches back in
 // critique. Pure function of t (0–36). Also exports `RITUAL_FILL` and `RITUAL_LABEL`, which `ritual-crit` uses.
-import { hoursLabel, type RitualCall } from '@shape/content';
+import { hoursLabel, type RitualCall } from '@shape/content/leadership';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

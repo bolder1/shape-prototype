@@ -5,7 +5,7 @@
 // receipt goes out plain and the offer follows; the Pro screen leads with her own ₹33,000, the full yearly price from
 // `KAKSHA_PRO` with the monthly figure, and a plain "Not now". `MOVE_FILL` and `MOVE_NAME` are shared with the When do
 // you sell? game. Pure function of t (0–36).
-import { KAKSHA_PRO, PRO_MOMENTS, upgradeMove, type ProMomentId, type UpgradeMove } from '@shape/content';
+import { KAKSHA_PRO, PRO_MOMENTS, upgradeMove, type ProMomentId, type UpgradeMove } from '@shape/content/episode';
 import { back, clamp, Grid, p, SC } from './shared';
 import { INK, INK_MUTED } from './EaseCurves';
 import { KAKSHA, KAKSHA_SOFT, KakshaPhone } from './JustInTime';

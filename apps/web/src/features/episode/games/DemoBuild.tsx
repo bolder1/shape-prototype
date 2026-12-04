@@ -8,7 +8,8 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
 import { CheckIcon, PlayIcon } from '@phosphor-icons/react/ssr';
-import { DEMO_MINUTES, DEMO_PAINS, PAIN_NAME, SUNRISE_MOMENTS, demoFlaws, demoGaps, demoLength, demoOrder, type Episode, type SunriseMoment } from '@shape/content';
+import { DEMO_MINUTES, DEMO_PAINS, PAIN_NAME, SUNRISE_MOMENTS, demoFlaws, demoGaps, demoLength, demoOrder, type SunriseMoment } from '@shape/content/sales';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

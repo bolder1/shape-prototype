@@ -5,7 +5,7 @@
 // disputes (`HAAT_DISPUTES`, `disputeState`), finds two good principles pulling substitutions opposite ways, and ranks
 // them (`PRINCIPLE_RANK`). Pure function of t (0–36).
 // Also exports `VERDICT_TONE` for `principle-test`.
-import { DISPUTE_IDS, HAAT_DISPUTES, HAAT_PRINCIPLES, PRINCIPLE_RANK, disputeState, principleVerdict, type HaatPrinciple, type PrincipleVerdict } from '@shape/content';
+import { DISPUTE_IDS, HAAT_DISPUTES, HAAT_PRINCIPLES, PRINCIPLE_RANK, disputeState, principleVerdict, type HaatPrinciple, type PrincipleVerdict } from '@shape/content/judgment';
 import { back, clamp, Grid, p, SC } from './shared';
 
 const W = 960, H = 540;

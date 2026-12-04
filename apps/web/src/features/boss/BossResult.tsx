@@ -1,7 +1,9 @@
 'use client';
 import { motion } from 'motion/react';
 import { ArrowCounterClockwiseIcon, LightningIcon, MapTrifoldIcon, SparkleIcon, TrophyIcon, UserIcon } from '@phosphor-icons/react/ssr';
-import { CONTENT, DISTINCTION_AT, LEVELS, PASS_AT, scoreBoss, type BossBrief } from '@shape/content';
+import { OUTLINE as CONTENT } from '@shape/content/light';
+import { DISTINCTION_AT, PASS_AT, scoreBoss } from '@shape/content/boss-grade';
+import { LEVELS, type BossBrief } from '@shape/content/boss';
 import { chapterById } from '@shape/engine';
 import { Badge } from '@/components/base/badges/badges';
 import { Button } from '@/components/base/buttons/button';

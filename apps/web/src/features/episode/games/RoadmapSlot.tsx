@@ -7,7 +7,8 @@
 // the card comes back later; first call scores.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { HALF_WEEKS, MUSAFIR_REQUESTS, Q1_END, RESEARCHERS, roadmapSlot, studyWeeks, weekDate, weekLoad, type Episode, type MusafirRequest, type Slot } from '@shape/content';
+import { HALF_WEEKS, MUSAFIR_REQUESTS, Q1_END, RESEARCHERS, roadmapSlot, studyWeeks, weekDate, weekLoad, type MusafirRequest, type Slot } from '@shape/content/researchops';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

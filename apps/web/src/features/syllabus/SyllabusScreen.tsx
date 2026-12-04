@@ -6,7 +6,7 @@ import { AnimatePresence, motion } from 'motion/react';
 import {
   ArrowCounterClockwiseIcon, CheckCircleIcon, ListChecksIcon, LockSimpleIcon, MagnifyingGlassIcon, MinusCircleIcon, PlusIcon, SlidersHorizontalIcon, SparkleIcon, UserIcon,
 } from '@phosphor-icons/react/ssr';
-import { CONTENT } from '@shape/content';
+import { OUTLINE as CONTENT } from '@shape/content/light';
 import { chapterById, chapters, type DomainId } from '@shape/engine';
 import { Button } from '@/components/base/buttons/button';
 import { Badge } from '@/components/base/badges/badges';

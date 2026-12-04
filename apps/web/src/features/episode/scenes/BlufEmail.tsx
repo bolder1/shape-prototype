@@ -4,7 +4,8 @@
 // front: the ask, then why in rupees and minutes, then the plan with dates (`buildSummary`); the method lines fly out
 // to a link. It ends on the reading time (`readSeconds`) and a one-word reply. Pure function of t (0–36).
 // Also exports `InboxRow` and `PART_TONE` for `summary-build`.
-import { NEHA_UPDATE_ORDER, SAMAN_UPDATE, buildSummary, inboxPreview, readSeconds, summaryFlaws, summaryWords, type SamanLine, type SummaryPart } from '@shape/content';
+import { NEHA_UPDATE_ORDER, SAMAN_UPDATE, buildSummary, inboxPreview, summaryFlaws, summaryWords, type SamanLine, type SummaryPart } from '@shape/content/pitch';
+import { readSeconds } from '@shape/content/episode';
 import { back, clamp, Grid, p, SC } from './shared';
 import { wrap } from './Measure';
 

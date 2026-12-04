@@ -5,7 +5,7 @@
 // it for / don't, do and don't pictures, accessibility, a props table generated from BUTTON_API, then a Figma description
 // and a Storybook page, and Imran's question answered in five seconds. `MiniDialog` is shared with the Rewrite the Button
 // docs game. Pure function of t (0–36).
-import { BUTTON_API } from '@shape/content';
+import { BUTTON_API } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 import { RastaButton, type BtnVariant } from './PropSprawl';
 

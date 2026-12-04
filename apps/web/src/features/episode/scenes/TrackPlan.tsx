@@ -5,7 +5,7 @@
 // plan with the properties each one carries, renames PlayBtnTap and strikes the developer's child_name for an anonymous
 // family id, then ships the plan beside the design and ticks each event off in a debug view. `KahaaniPlayer`,
 // `PLAYER_SPOTS` and `PLAYER_W`/`PLAYER_H` are shared with the Wire the tracking plan game. Pure function of t (0–36).
-import { KAHAANI_EVENTS, type KahaaniEvent } from '@shape/content';
+import { KAHAANI_EVENTS, type KahaaniEvent } from '@shape/content/episode';
 import { back, clamp, Grid, p, SC } from './shared';
 import { INK, INK_MUTED } from './EaseCurves';
 import { KAHAANI } from './MetricTree';

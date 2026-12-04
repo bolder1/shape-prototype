@@ -7,7 +7,8 @@
 // missed card comes back later.
 import { useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
-import { ROSHNI_TILES, TILE_BUDGET, tileVerdict, type DashTile, type Episode, type RoshniTile, type TileVerdict } from '@shape/content';
+import { ROSHNI_TILES, TILE_BUDGET, tileVerdict, type DashTile, type RoshniTile, type TileVerdict } from '@shape/content/dataviz';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

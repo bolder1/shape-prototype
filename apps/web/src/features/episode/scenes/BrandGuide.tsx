@@ -4,7 +4,8 @@
 // guide (`SUKOON_GUIDE`, `GUIDE_RULES`): clear space in suns and a minimum size, the colour pairs that can carry text,
 // faces and sizes, the photo style and voice, each rule with a do and a don't. Templates bring the next Diwali back on
 // brand. Pure function of t (0–36). Also exports `UseArt`, the thumbnails `guide-build` draws, wrong or fixed.
-import { GUIDE_RULES, SUKOON_GUIDE, contrastRatio, type SukoonUse } from '@shape/content';
+import { GUIDE_RULES, SUKOON_GUIDE, type SukoonUse } from '@shape/content/identity';
+import { contrastRatio } from '@shape/content/episode';
 import { back, clamp, Grid, p, SC } from './shared';
 import { MarkArt, SUKOON } from './LogoProcess';
 import { FACE } from './BrandPalette';

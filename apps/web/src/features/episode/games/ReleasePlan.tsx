@@ -6,10 +6,8 @@
 // missed card comes back later.
 import { useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
-import {
-  CHANGELOG_SECTIONS, RASTA_CHANGES, RASTA_VERSION, VERSION_BUMPS, bumpFor, planReleases,
-  type Episode, type RastaChange, type VersionBump,
-} from '@shape/content';
+import { CHANGELOG_SECTIONS, RASTA_CHANGES, RASTA_VERSION, VERSION_BUMPS, bumpFor, planReleases, type RastaChange, type VersionBump } from '@shape/content/governance';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

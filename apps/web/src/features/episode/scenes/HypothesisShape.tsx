@@ -5,7 +5,7 @@
 // will. The cart on the phone gains its fee line, the checkout gauge sets its target, and the scene ends on what a win
 // and a flat result would each teach. `TokriPhone`, `TOKRI`, `HYPO_FILL` and `HYPO_LEAD` are shared with the other gr.3
 // scenes and games. Pure function of t (0–36).
-import { HYPO_PARTS, type HypoPart } from '@shape/content';
+import { HYPO_PARTS, type HypoPart } from '@shape/content/episode';
 import { back, clamp, Grid, p, SC } from './shared';
 import { INK, INK_MUTED } from './EaseCurves';
 

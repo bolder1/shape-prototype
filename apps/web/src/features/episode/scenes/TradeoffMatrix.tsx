@@ -5,7 +5,7 @@
 // wins every lens until its guessed safety score swings low and it fails a must-have (`withCell`, `clearsMusts`). It
 // ends on the four kinds of call. Pure function of t (0–36).
 // Also exports `MATRIX_TONE` for `matrix-read`.
-import { HAAT_DECISIONS, clearsMusts, lensWinners, weighted, winner, withCell, type MatrixCall, type TradeDecision } from '@shape/content';
+import { HAAT_DECISIONS, clearsMusts, lensWinners, weighted, winner, withCell, type MatrixCall, type TradeDecision } from '@shape/content/judgment';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 960, H = 540;

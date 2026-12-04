@@ -4,7 +4,7 @@
 // source to Figma variables and three platforms, Code Connect keeping property names honest, the nightly diff, the two
 // rules (`syncMove`), and one version for both sides (`SYNCED_VERSION`). Pure function of t (0–36). Also exports
 // `MOVE_FILL`, which `sync-flow` uses.
-import { DRIFTS_FOUND, DRIFTS_LEFT, SAWARI_RAMPS, SYNCED_VERSION, type SyncMove } from '@shape/content';
+import { DRIFTS_FOUND, DRIFTS_LEFT, SAWARI_RAMPS, SYNCED_VERSION, type SyncMove } from '@shape/content/multibrand';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

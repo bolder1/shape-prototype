@@ -7,7 +7,8 @@
 // queue ranked by revenue (`rankSignals`), so the loudest theme and the biggest one sit side by side.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { PARCHA_SIGNALS, ROUTE_OWNER, arrByRoute, lakh, loopAccounts, rankSignals, type Episode, type ParchaSignal, type Route } from '@shape/content';
+import { PARCHA_SIGNALS, ROUTE_OWNER, arrByRoute, lakh, loopAccounts, rankSignals, type ParchaSignal, type Route } from '@shape/content/sales';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

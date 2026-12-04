@@ -7,7 +7,7 @@
 import { useRef, useState } from 'react';
 import { motion } from 'motion/react';
 import { HandGrabbingIcon } from '@phosphor-icons/react/ssr';
-import { GALLA_BETS, HORIZONS, type Episode, type GallaBet, type Horizon } from '@shape/content';
+import { GALLA_BETS, HORIZONS, type Episode, type GallaBet, type Horizon } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

@@ -5,7 +5,7 @@
 // `RASOI_ITEMS`), refinement on day 6 (`CEREMONY_DAY`), then the review and retro on day 10. The end compares the days
 // blockers wait at stand-up with holding them for the retro (`blockedDays`). Pure function of t (0–36).
 // Also exports `CEREMONY_TONE` and `CEREMONY_SHORT` for `ceremony-route`.
-import { CEREMONY_DAY, RASOI_ITEMS, SPRINT_DAYS, TRACKS, blockedDays, type Ceremony } from '@shape/content';
+import { CEREMONY_DAY, RASOI_ITEMS, SPRINT_DAYS, TRACKS, blockedDays, type Ceremony } from '@shape/content/team';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 960, H = 540;

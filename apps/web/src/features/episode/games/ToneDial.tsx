@@ -7,7 +7,7 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
 import { CheckIcon, LockSimpleIcon, XIcon } from '@phosphor-icons/react/ssr';
-import { CHAABI_MOMENTS, TONES, toneFor, toneGap, type ChaabiMoment, type Episode, type Tone } from '@shape/content';
+import { CHAABI_MOMENTS, TONES, toneFor, toneGap, type ChaabiMoment, type Episode, type Tone } from '@shape/content/episode';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';
 import { Burst, NibSays, StageTitle } from '../kit';

@@ -6,7 +6,8 @@
 // case ends with year-one returns in three cases (`caseReturns`). First call scores; a missed card comes back later.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { RAAHI_CASE, SCENARIOS, TRIP_COST, TRIP_DRIVERS, caseFix, caseReturns, inrScale, scenarioBenefit, type CaseFix, type CaseLine, type Episode, type RaahiCaseLine } from '@shape/content';
+import { RAAHI_CASE, SCENARIOS, TRIP_COST, TRIP_DRIVERS, caseFix, caseReturns, inrScale, scenarioBenefit, type CaseFix, type CaseLine, type RaahiCaseLine } from '@shape/content/designroi';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

@@ -5,7 +5,7 @@
 // code. Her load meter fills, then Meera lifts each one: a warning with Add 5 minutes, the code filled from the SMS,
 // details carried forward, plain fares, Step 2 of 4, help in one place and a review before paying. `LoadMeter` is
 // shared with the Lighten Sunita's load game. Pure function of t (0–36).
-import { RAHI_BARRIERS, wrapText, type RahiBarrier } from '@shape/content';
+import { RAHI_BARRIERS, wrapText, type RahiBarrier } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 import { INK, INK_MUTED } from './EaseCurves';
 import { RAHI, RAHI_SOFT } from './KeyboardFlow';

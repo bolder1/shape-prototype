@@ -1,6 +1,7 @@
 'use client';
 import { CheckCircleIcon, CircleIcon } from '@phosphor-icons/react/ssr';
-import { fieldReady, words, type BossAnswers, type BossBrief, type BossField } from '@shape/content';
+import { fieldReady, words } from '@shape/content/boss-grade';
+import { type BossAnswers, type BossBrief, type BossField } from '@shape/content/boss';
 import { Badge } from '@/components/base/badges/badges';
 import { Input } from '@/components/base/input/input';
 import { TextArea } from '@/components/base/textarea/textarea';

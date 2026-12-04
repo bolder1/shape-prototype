@@ -3,7 +3,7 @@
 // draft in order (`RIYAAZ_NUDGES`, `nudgeCall`): pressure, whose need, the moment (quiet hours, `IGNORE_LIMIT`), then
 // sets one budget (`NUDGE_WEEKLY_CAP`, `NUDGE_WEEK`). Pure function of t (0–36). Also exports `NUDGE_FILL` and
 // `clock`, which `nudge-crit` uses.
-import { IGNORE_LIMIT, NUDGE_WEEK, NUDGE_WEEKLY_CAP, QUIET_FROM, QUIET_TO, RIYAAZ_NUDGES, nudgeCall, type NudgeCall, type RiyaazNudge } from '@shape/content';
+import { IGNORE_LIMIT, NUDGE_WEEK, NUDGE_WEEKLY_CAP, QUIET_FROM, QUIET_TO, RIYAAZ_NUDGES, nudgeCall, type NudgeCall, type RiyaazNudge } from '@shape/content/retention';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

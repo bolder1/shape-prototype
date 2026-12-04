@@ -3,7 +3,7 @@
 // statement to its rung; it settles there. A miss explains the rung and the card comes back later. First try scores.
 import { useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
-import type { Episode } from '@shape/content';
+import type { Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

@@ -6,7 +6,8 @@
 // when Ritika's ranking (`PRINCIPLE_RANK`) settles it. A miss explains and the card comes back later; first call scores.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { DISPUTE_IDS, HAAT_DISPUTES, HAAT_PRINCIPLES, PRINCIPLE_RANK, disputeState, principleVerdict, type Episode, type HaatDispute, type HaatPrinciple, type PrincipleVerdict } from '@shape/content';
+import { DISPUTE_IDS, HAAT_DISPUTES, HAAT_PRINCIPLES, PRINCIPLE_RANK, disputeState, principleVerdict, type HaatDispute, type HaatPrinciple, type PrincipleVerdict } from '@shape/content/judgment';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

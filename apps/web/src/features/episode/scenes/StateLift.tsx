@@ -4,7 +4,7 @@
 // down to both with onQuantityChange going up; the line total, sold out and discount are derived while rendering; the
 // mill panel stays the card's own state; and one component draws every state. Pure function of t (0–36). Also
 // exports `HOME_FILL`, which `data-home` uses.
-import type { DataHome } from '@shape/content';
+import type { DataHome } from '@shape/content/designeng';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

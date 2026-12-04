@@ -3,7 +3,7 @@
 // belongs to. Right answers collect under their ring; a miss explains and the item comes back later. First try scores.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import type { Episode } from '@shape/content';
+import type { Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

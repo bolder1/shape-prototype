@@ -7,7 +7,8 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
 import { LightbulbIcon } from '@phosphor-icons/react/ssr';
-import { TOKRI_PLANS, WEEKS_MAX, lehr, planTest, weeksGrade, type Episode, type PlanVerdict, type TokriPlan } from '@shape/content';
+import { TOKRI_PLANS, WEEKS_MAX, planTest, weeksGrade, type Episode, type PlanVerdict, type TokriPlan } from '@shape/content/episode';
+import { lehr } from '@shape/content/stats';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { Burst, NibSays, StageTitle } from '../kit';

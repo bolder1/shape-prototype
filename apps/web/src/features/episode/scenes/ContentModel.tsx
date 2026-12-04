@@ -4,7 +4,7 @@
 // referenced instead of copied (`TAAR_CHUNKS`, `editsFor`), tags from controlled lists, presentation left out, and one
 // edit that reaches every channel (`TAAR_CHANNELS`). Pure function of t (0–36). Also exports `PLACE_FILL`, which
 // `model-build` uses.
-import { TAAR_CHANNELS, TAAR_CHUNKS, editsFor, type ModelPlace } from '@shape/content';
+import { TAAR_CHANNELS, TAAR_CHUNKS, editsFor, type ModelPlace } from '@shape/content/contentstrategy';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

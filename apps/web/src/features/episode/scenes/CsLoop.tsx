@@ -5,7 +5,7 @@
 // (`arrByRoute`). The reschedule fix ships after CS reviews it, the Marathi promise goes back to sales, and the loop
 // closes: CS tells the clinics (`loopAccounts`) and reschedule tickets fall (`RESCHEDULE_TICKETS`).
 // Pure function of t (0–36). Also exports `ROUTE_TONE`, `ROUTE_NAME` and `SIGNAL_SHORT` for `signal-route`.
-import { PARCHA_SIGNALS, RESCHEDULE_TICKETS, ROUTES, arrByRoute, lakh, loopAccounts, rankSignals, type ParchaSignal, type Route } from '@shape/content';
+import { PARCHA_SIGNALS, RESCHEDULE_TICKETS, ROUTES, arrByRoute, lakh, loopAccounts, rankSignals, type ParchaSignal, type Route } from '@shape/content/sales';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 960, H = 540;

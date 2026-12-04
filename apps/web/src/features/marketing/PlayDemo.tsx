@@ -1,14 +1,14 @@
 'use client';
 import { useState } from 'react';
 import { ArrowCounterClockwiseIcon } from '@phosphor-icons/react/ssr';
-import { EPISODES } from '@shape/content';
+import { fd2_2 } from '@shape/content/episodes/fd-2';
 import { Button } from '@/components/base/buttons/button';
 import { NibSays, StageHeading } from '@/features/episode/kit';
 import { SquintTest } from '@/features/episode/games/SquintTest';
 import type { GameResult } from '@/features/episode/games/DiamondSort';
 
 // The real mini-game from episode fd.2-2 (Visual hierarchy), not a recording of it.
-const game = EPISODES['fd.2-2'].game;
+const game = fd2_2.game;
 
 export function PlayDemo() {
   const [run, setRun] = useState(0);

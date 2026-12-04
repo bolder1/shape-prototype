@@ -219,6 +219,8 @@ export * from './daily';
 export * from './boss';
 export * from './boss-grade';
 export * from './bosses';
+export * from './review';
+import { episodeExercise } from './review';
 
 /** Chapters with playable content, keyed by curriculum chapter id. Lessons are in curriculum order. */
 export const CONTENT: Record<string, LessonContent[]> = { 'fd.1': fd1, 'fd.2': fd2, 'rs.1': rs1, 'ia.1': ia1, 'ui.1': ui1, 'cw.1': cw1, 'st.1': st1, 'rs.2': rs2, 'ui.2': ui2, 'ui.3': ui3, 'ds.1': ds1, 'pr.1': pr1, 'ax.1': ax1, 'gr.1': gr1, 'br.1': br1, 'bz.1': bz1, 'dc.1': dc1, 'ld.2': ld2, 'ia.2': ia2, 'fd.3': fd3, 'rs.3': rs3, 'rs.4': rs4, 'ia.3': ia3, 'ia.4': ia4, 'ui.4': ui4, 'ds.2': ds2, 'ds.3': ds3, 'pr.2': pr2, 'pr.3': pr3, 'cw.2': cw2, 'ax.2': ax2, 'st.2': st2, 'st.3': st3, 'gr.2': gr2, 'gr.3': gr3, 'br.2': br2, 'br.3': br3, 'bz.2': bz2, 'bz.3': bz3, 'dc.2': dc2, 'dc.3': dc3, 'ld.1': ld1, 'fd.4': fd4, 'rs.5': rs5, 'rs.6': rs6, 'ia.5': ia5, 'ui.5': ui5, 'ui.6': ui6, 'ds.4': ds4, 'ds.5': ds5, 'pr.4': pr4, 'cw.3': cw3, 'ax.3': ax3, 'st.4': st4, 'gr.4': gr4, 'br.4': br4, 'bz.4': bz4, 'dc.4': dc4, 'ld.3': ld3, 'ld.4': ld4 };
@@ -235,42 +237,9 @@ export const parseLessonId = (id: string) => { const i = id.lastIndexOf('-'); re
 
 export const lessonById = (id: string) => { const { chapterId, n } = parseLessonId(id); return getLesson(chapterId, n); };
 
-/** How each tile-building game words a round when it comes back in the review deck. */
-const ROUND_REVIEW: Record<string, { prompt: (p: string) => string; why: (strong: string) => string }> = {
-  'question-forge': { prompt: p => p.replace(/^Turn (.+) into a research question\.$/, 'Which is the strongest research question to replace $1?'), why: s => `“${s}” is open and about real behaviour.` },
-  'button-forge': { prompt: p => `${p}: which label is best?`, why: s => `“${s}” names the action, so it makes sense without rereading the question.` },
-  'voice-fit': { prompt: () => 'Which positioning statement is strongest?', why: s => `“${s}” names the audience, the need, the benefit and the alternative it beats.` },
-  'proto-scope': { prompt: () => 'Which question can a prototype answer best?', why: s => `“${s}” names who, the task and how you’d know it worked.` },
-  'job-forge': { prompt: p => `${p}: which job story is strongest?`, why: s => `“${s}” names the situation and the progress wanted, not a feature.` },
-};
-
-/**
- * Finds any reviewable exercise by id: a classic lesson step, or an episode question / mini-game card
- * (ids like "quiz.q1", "game.g3"), turned into a pick so the review deck can replay it.
- */
 export function findExercise(lessonId: string, exerciseId: string): Exercise | undefined {
   const step = lessonById(lessonId)?.steps.find(s => s.id === exerciseId);
   if (step) return step;
   const ep = EPISODES[lessonId];
-  if (!ep) return undefined;
-  const [stage, id] = exerciseId.split('.');
-  if (stage === 'game') {
-    // A tile-building round comes back as "pick the strongest version" (a research question, or a button label).
-    const round = ep.game.rounds?.find(r => r.id === id);
-    if (round) {
-      const strong = round.answer.join(' ');
-      const opts = [strong, ...round.weak].map((label, i) => ({ id: `o${i}`, label }));
-      const order = [1, 0, 2, 3].filter(i => i < opts.length).map(i => opts[i]);   // the right answer isn't always first
-      const words = ROUND_REVIEW[ep.game.id] ?? ROUND_REVIEW['question-forge'];
-      return { type: 'pick', id: exerciseId, prompt: words.prompt(round.prompt), options: order, correct: 'o0', explanation: words.why(strong) };
-    }
-    const card = ep.game.cards.find(c => c.id === id);
-    if (!card) return undefined;
-    const lane = ep.game.lanes.find(l => l.id === card.lane)!;
-    return { type: 'pick', id: exerciseId, prompt: `“${card.label}”: which is it?`, options: ep.game.lanes.map(l => ({ id: l.id, label: l.label })),
-      correct: card.lane, explanation: `${lane.label}: ${lane.hint.toLowerCase()}.${card.note ? ` ${card.note}` : ''}` };
-  }
-  const pool = { check: ep.check, gap: [ep.gap], quiz: ep.quiz.questions, ladder: ep.ladder }[stage];
-  const q = pool?.find(x => x.id === id);
-  return q && { type: 'pick', id: exerciseId, prompt: q.prompt, options: q.options, correct: q.correct, explanation: q.explanation };
+  return ep && episodeExercise(ep, exerciseId);
 }

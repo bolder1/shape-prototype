@@ -4,7 +4,8 @@ import { useState } from 'react';
 import Link from 'next/link';
 import { motion } from 'motion/react';
 import { FilmSlateIcon, GameControllerIcon, LadderIcon, LightbulbIcon, LightningIcon, ListChecksIcon, MedalIcon, PlayCircleIcon, PlayIcon, TimerIcon, XIcon } from '@phosphor-icons/react/ssr';
-import { findExercise, type Episode } from '@shape/content';
+import type { Episode } from '@shape/content/episode';
+import { episodeExercise } from '@shape/content/review';
 import { springs } from '@shape/ui';
 import { cx } from '@/utils/cx';
 import type { StepResult } from '../progress/store';
@@ -467,7 +468,7 @@ function Run({ episode, title, eyebrow, name, exitHref, next, onComplete, onRepl
   // The most recent miss, resolved from our own content, so Nib can explain it.
   const missed = (() => {
     const last = [...scored].reverse().find(s => !s.correct && !s.unseen);
-    const ex = last && findExercise(episode.lessonId, `${last.stage}.${last.id}`);
+    const ex = last && episodeExercise(episode, `${last.stage}.${last.id}`);
     if (!ex || ex.type !== 'pick') return undefined;
     return { prompt: ex.prompt, answer: ex.options.find(o => o.id === ex.correct)?.label ?? '', explanation: ex.explanation } satisfies Missed;
   })();

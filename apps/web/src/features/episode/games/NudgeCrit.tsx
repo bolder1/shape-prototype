@@ -6,7 +6,8 @@
 // a missed card comes back later.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { IGNORE_LIMIT, QUIET_FROM, QUIET_TO, RIYAAZ_NUDGES, holdReason, nudgeCall, type Episode, type NudgeCall, type RiyaazNudge } from '@shape/content';
+import { IGNORE_LIMIT, QUIET_FROM, QUIET_TO, RIYAAZ_NUDGES, holdReason, nudgeCall, type NudgeCall, type RiyaazNudge } from '@shape/content/retention';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

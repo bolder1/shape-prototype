@@ -6,7 +6,7 @@
 // comes back later. First try scores. The end is the tally next to the fair Pro screen.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { KAKSHA_PRO, PRO_MOMENTS, UPGRADE_MOVES, moveEffect, type Episode, type ProMomentId, type UpgradeMove } from '@shape/content';
+import { KAKSHA_PRO, PRO_MOMENTS, UPGRADE_MOVES, moveEffect, type Episode, type ProMomentId, type UpgradeMove } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

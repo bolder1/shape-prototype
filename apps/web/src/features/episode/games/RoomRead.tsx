@@ -6,7 +6,8 @@
 // explains and the card comes back later; first call scores. The end shows who was heard and how far over it ran.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { RASOI_MOMENTS, ROLE_OF, ROOM, WORKSHOP_MINUTES, moveFor, workshopResult, type Episode, type Move, type RasoiMoment } from '@shape/content';
+import { RASOI_MOMENTS, ROLE_OF, ROOM, WORKSHOP_MINUTES, moveFor, workshopResult, type Move, type RasoiMoment } from '@shape/content/team';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

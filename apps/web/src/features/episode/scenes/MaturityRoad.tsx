@@ -4,7 +4,7 @@
 // maturity model (`MATURITY_STAGES`, `HAZRI_MATURITY`), an owner, policy and budget, accessibility built into the
 // design and build process, a roadmap in dependency order (`HAZRI_PROGRAM`, `programLane`), and measures on the
 // leadership dashboard. Pure function of t (0–36). Also exports `QUARTER_FILL`, which `program-road` uses.
-import { HAZRI_MATURITY, HAZRI_PROGRAM, MATURITY_STAGES, PROGRAM_QUARTERS, QUARTER_LABEL, programLane, type HazriStep, type ProgramQuarter } from '@shape/content';
+import { HAZRI_MATURITY, HAZRI_PROGRAM, MATURITY_STAGES, PROGRAM_QUARTERS, QUARTER_LABEL, programLane, type HazriStep, type ProgramQuarter } from '@shape/content/inclusive';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

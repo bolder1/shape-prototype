@@ -5,7 +5,7 @@
 // through four moments and the phone rewrites each in its tone (`CHAABI_MOMENTS`), ending on the serious version of
 // the failed rent. `ChaabiPhone`, `ToneDial` and the tone colours are shared with the Turn the tone dial game.
 // Pure function of t (0–36).
-import { CHAABI_MOMENTS, TONES, toneFor, wrapText, type ChaabiMoment, type Tone } from '@shape/content';
+import { CHAABI_MOMENTS, TONES, toneFor, wrapText, type ChaabiMoment, type Tone } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 import { INK, INK_MUTED } from './EaseCurves';
 

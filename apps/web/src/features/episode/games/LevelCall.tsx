@@ -5,7 +5,8 @@
 // the finished loop shows the level `offerLevel` supports. First call scores; a missed card comes back later.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { DESIGN_LADDER, KAARIGAR_NOTES, LADDER_LINES, barCall, noteLevel, offerLevel, type BarCall, type Episode, type KaarigarNote } from '@shape/content';
+import { DESIGN_LADDER, KAARIGAR_NOTES, LADDER_LINES, barCall, noteLevel, offerLevel, type BarCall, type KaarigarNote } from '@shape/content/leadership';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

@@ -4,7 +4,7 @@
 // the release turns every button that follows the token green-700, and the lines with a copied value or a primitive
 // stay green-600 (`refKind`, `renderedGreen`). A token lint flags them (`lintFlags`); they move to tokens.
 // Pure function of t (0–36). Also exports `REF_TONE`, `REF_NAME`, `PLATFORM_NAME` and `GreenButton` for `token-trace`.
-import { GAADI_CODE, GAADI_GREENS, TOKEN_CHANGE, TOKEN_PLATFORMS, lintFlags, onGreen, platformName, refKind, renderedGreen, type GaadiCode, type GaadiGreen, type RefKind, type TokenPlatform } from '@shape/content';
+import { GAADI_CODE, GAADI_GREENS, TOKEN_CHANGE, TOKEN_PLATFORMS, lintFlags, onGreen, platformName, refKind, renderedGreen, type GaadiCode, type GaadiGreen, type RefKind, type TokenPlatform } from '@shape/content/handoff';
 import { back, clamp, Grid, p, SC } from './shared';
 
 const W = 960, H = 540;

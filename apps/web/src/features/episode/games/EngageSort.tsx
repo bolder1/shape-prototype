@@ -6,7 +6,8 @@
 // months), with booked days against the quarter's billable days. First call scores; a missed card comes back later.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { KOLAM, KOLAM_ENQUIRIES, billableDays, effectiveRate, engageCall, floorRate, inr, inrScale, targetRate, type EngageCall, type Enquiry, type Episode, type KolamEnquiry } from '@shape/content';
+import { KOLAM, KOLAM_ENQUIRIES, billableDays, effectiveRate, engageCall, floorRate, inrScale, targetRate, type EngageCall, type Enquiry, type KolamEnquiry } from '@shape/content/designroi';
+import { inr, type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

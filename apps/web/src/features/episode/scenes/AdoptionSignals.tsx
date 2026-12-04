@@ -4,9 +4,7 @@
 // version lag tell different stories (`overallShare`, `currentShare`, Payments' `systemShare`); detaches turn out to be
 // requests; a coverage OKR gets gamed; outcomes show what the system buys; and the report names one action per squad
 // (`adoptionRead`). Pure function of t (0–36). Also exports `Waffle` and `SCAN_FILL`, which `adoption-read` uses.
-import {
-  RASTA_REPOS, RASTA_SCANS, SCAN_KINDS, currentShare, overallShare, systemShare, waffle, type ScanKind, type SquadScan,
-} from '@shape/content';
+import { RASTA_REPOS, RASTA_SCANS, SCAN_KINDS, currentShare, overallShare, systemShare, waffle, type ScanKind, type SquadScan } from '@shape/content/governance';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

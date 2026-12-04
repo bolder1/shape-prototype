@@ -6,7 +6,7 @@
 // up-front tour spread across four moments.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { KAKSHA_MOMENTS, KAKSHA_TIPS, cueFor, cueVerdict, type Episode, type KakshaMoment, type KakshaTip } from '@shape/content';
+import { KAKSHA_MOMENTS, KAKSHA_TIPS, cueFor, cueVerdict, type Episode, type KakshaMoment, type KakshaTip } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

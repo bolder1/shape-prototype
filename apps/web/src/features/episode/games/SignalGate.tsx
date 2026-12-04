@@ -6,7 +6,8 @@
 // the flow to its gate; a miss explains and the card comes back later. First call scores.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { BOLO_SIGNALS, GATES, SIGNAL_ALPHA, segmentChanges, segmentStory, signalGate, type BoloSignal, type Episode, type Gate } from '@shape/content';
+import { BOLO_SIGNALS, GATES, SIGNAL_ALPHA, segmentChanges, segmentStory, signalGate, type BoloSignal, type Gate } from '@shape/content/survey';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

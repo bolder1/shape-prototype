@@ -5,7 +5,7 @@
 // reaches, and each part is ported: words instead of tooltips, a ⋯ menu, a bottom sheet, big buttons and bottom tabs.
 // `DeskDash` and `PhoneDash` (each part drafted or ported) are shared with the Port it to the phone game. Pure
 // function of t (0–34).
-import type { PackingPart } from '@shape/content';
+import type { PackingPart } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 960, H = 540;

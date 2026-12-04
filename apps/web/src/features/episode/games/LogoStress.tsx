@@ -6,7 +6,8 @@
 // the marks that survived, locked up with the name.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { ICON_PX, SUKOON_MARKS, markPx, markVerdict, type Episode, type SukoonMark } from '@shape/content';
+import { ICON_PX, SUKOON_MARKS, markPx, markVerdict, type SukoonMark } from '@shape/content/identity';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

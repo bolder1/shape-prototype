@@ -6,7 +6,8 @@
 // cost. A miss explains and the card comes back later; first call scores.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { RASOI_QUESTIONS, daysSpent, sprintCall, teamDays, type Episode, type RasoiQuestion, type SprintCall } from '@shape/content';
+import { RASOI_QUESTIONS, daysSpent, sprintCall, teamDays, type RasoiQuestion, type SprintCall } from '@shape/content/team';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

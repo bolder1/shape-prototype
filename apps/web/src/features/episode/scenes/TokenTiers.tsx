@@ -4,7 +4,7 @@
 // time (primitives, semantic jobs, component handles), and repointing color-action-primary at amber-700 changes the
 // button, the active tab and the toggle while the link stays teal. `RastaPass` and `TierChain` are shared with the
 // Edit the right tier game. Pure function of t (0–34).
-import { COMPONENT, PRIMITIVES, resolveTokens, SEMANTIC, tierOf, type ComponentToken } from '@shape/content';
+import { COMPONENT, PRIMITIVES, resolveTokens, SEMANTIC, tierOf, type ComponentToken } from '@shape/content/episode';
 import { useId } from 'react';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 

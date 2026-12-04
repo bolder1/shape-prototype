@@ -4,7 +4,7 @@
 // menu raised, the delivery sheet an overlay); grows offset and blur with height (`SHADOWS`); stops every card
 // floating; and in dark mode lightens surfaces as they rise (`DARK_LIGHTNESS`). Pure function of t (0–36). Also exports
 // `ELEVATION_LABEL` for `elevation-lift`.
-import { DARK_LIGHTNESS, ELEVATIONS, SHADOWS, type Elevation } from '@shape/content';
+import { DARK_LIGHTNESS, ELEVATIONS, SHADOWS, type Elevation } from '@shape/content/polish';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

@@ -3,7 +3,7 @@
 // advantage for value, fit and time to copy (`MUNIM_CLAIMS`, `advantageCall`), finds what lasts behind the screen, and
 // writes the strategy as Rumelt's kernel (`STRATEGY_KERNEL`). Pure function of t (0–36). Also exports `MOAT_FILL`,
 // `moatRow` and `moatCol`, which `moat-crit` uses to draw the same map.
-import { COPY_MONTHS, MUNIM_CLAIMS, STRATEGY_KERNEL, advantageCall, type AdvantageCall, type AdvantageClaim, type MunimClaim } from '@shape/content';
+import { COPY_MONTHS, MUNIM_CLAIMS, STRATEGY_KERNEL, advantageCall, type AdvantageCall, type AdvantageClaim, type MunimClaim } from '@shape/content/designstrategy';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

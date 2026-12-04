@@ -5,7 +5,7 @@
 // safe zones are drawn and the blocks move into them (`SUKOON_ASSETS` draft → fix), the thumbnail gets a short line at
 // 110 px, one template per format, and five weeks of posts built from them. Pure function of t (0–36). Also exports
 // `AssetArt`, which draws any asset layout in its format's own pixels, for `asset-fit`.
-import { CTA_H, FORMAT_SPECS, LOGO_H, SUKOON_ASSETS, assetBoxes, headWrap, shownSize, type Asset, type AssetLayout } from '@shape/content';
+import { CTA_H, FORMAT_SPECS, LOGO_H, SUKOON_ASSETS, assetBoxes, headWrap, shownSize, type Asset, type AssetLayout } from '@shape/content/marketing';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 import { MarkArt, SUKOON } from './LogoProcess';
 

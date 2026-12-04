@@ -3,7 +3,7 @@
 // was still up in November. Then: an owner per kind (`KIND_OWNER`), review cadence by risk (`REVIEW_DAYS`), one
 // workflow (`TAAR_WORKFLOW`), a quarterly audit with data, the four calls in order (`AUDIT_CALLS`, as `auditCall`
 // asks them), and retiring with a redirect. Pure function of t (0–36). Also exports `CALL_FILL`, which `rot-audit` uses.
-import { CONTENT_KINDS, KIND_OWNER, REVIEW_DAYS, TAAR_AUDIT, TAAR_WORKFLOW, type AuditCall, type ContentKind } from '@shape/content';
+import { CONTENT_KINDS, KIND_OWNER, REVIEW_DAYS, TAAR_AUDIT, TAAR_WORKFLOW, type AuditCall, type ContentKind } from '@shape/content/contentstrategy';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

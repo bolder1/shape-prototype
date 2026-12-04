@@ -5,7 +5,7 @@
 // moving from Tuesday to Wednesday on ease in-out, and linear kept for the spinner and the dragging thumb. `CurvePlot`
 // and `DabbaWeek` are shared with the Pick the curve game. Curves come from `EASE_CURVES` via `bezierAt`.
 // Pure function of t (0–34).
-import { bezierAt, bezierCss, EASE_CURVES, type Ease } from '@shape/content';
+import { bezierAt, bezierCss, EASE_CURVES, type Ease } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 960, H = 540;

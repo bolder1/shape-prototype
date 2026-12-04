@@ -4,7 +4,7 @@
 // the queues, standardises what every squad does differently and automates the rest, and each step's segments shrink
 // to its `after` hours until the request takes 6 days at 47% flow efficiency. Pure function of t (0–36). Also exports
 // `FLOW_FILL` and `FLOW_LABEL`, which `flow-fix` uses.
-import { FLOW_STAGES, SAATHI_STEPS, flowEfficiency, flowFix, flowHours, workDays, type FlowFix, type SaathiStep } from '@shape/content';
+import { FLOW_STAGES, SAATHI_STEPS, flowEfficiency, flowFix, flowHours, workDays, type FlowFix, type SaathiStep } from '@shape/content/designops';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

@@ -3,7 +3,7 @@
 // cashback that lifts K while kept K falls (`keptK`), loops that come from the product, the designs that win on numbers
 // but aren't fair (`RIYAAZ_REFERRALS`, `referralCall`), and the new loop (`REFERRAL_NEW_KEPT_K`). Pure function of t
 // (0–38). Also exports `REFERRAL_FILL`, which `referral-math` uses.
-import { REFERRAL_BASE, REFERRAL_NEW_KEPT_K, RIYAAZ_REFERRALS, amplify, kFactor, keptK, referralCall, type ReferralCall, type RiyaazReferral } from '@shape/content';
+import { REFERRAL_BASE, REFERRAL_NEW_KEPT_K, RIYAAZ_REFERRALS, amplify, kFactor, keptK, referralCall, type ReferralCall, type RiyaazReferral } from '@shape/content/retention';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

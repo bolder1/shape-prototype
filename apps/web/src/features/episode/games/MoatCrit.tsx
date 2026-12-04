@@ -6,7 +6,8 @@
 // scores; a missed card comes back later.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { COPY_MONTHS, MUNIM_CLAIMS, advantageCall, type AdvantageCall, type Episode, type MunimClaim } from '@shape/content';
+import { COPY_MONTHS, MUNIM_CLAIMS, advantageCall, type AdvantageCall, type MunimClaim } from '@shape/content/designstrategy';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

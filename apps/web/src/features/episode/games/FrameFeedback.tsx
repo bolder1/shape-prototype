@@ -5,7 +5,7 @@
 import { useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { TrashIcon } from '@phosphor-icons/react/ssr';
-import { FRAME_LEAD, type Episode } from '@shape/content';
+import { FRAME_LEAD, type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

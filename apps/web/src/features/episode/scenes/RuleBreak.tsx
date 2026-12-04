@@ -5,7 +5,7 @@
 // primary button as a logged exception, with the 40 support calls attached. Then the bottom bar costs people in three
 // places (`CHANGE_AT`), and the rule itself is rewritten. Pure function of t (0–36).
 // Also exports `RULE_TONE` for `rule-call`.
-import { CHANGE_AT, HAAT_BREAKS, HAAT_RULES, ruleCall, type RuleCall } from '@shape/content';
+import { CHANGE_AT, HAAT_BREAKS, HAAT_RULES, ruleCall, type RuleCall } from '@shape/content/judgment';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 960, H = 540;

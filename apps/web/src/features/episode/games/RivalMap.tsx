@@ -7,7 +7,7 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
 import { CheckIcon, XIcon } from '@phosphor-icons/react/ssr';
-import { GALLA_RIVALS, RIVAL_RINGS, type Episode, type GallaRival, type RivalRing } from '@shape/content';
+import { GALLA_RIVALS, RIVAL_RINGS, type Episode, type GallaRival, type RivalRing } from '@shape/content/episode';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';
 import { Burst, NibSays, StageTitle } from '../kit';

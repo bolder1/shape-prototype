@@ -6,7 +6,7 @@ import {
   ArrowRightIcon, CardsThreeIcon, CheckCircleIcon, CheckIcon, ClockIcon, FireIcon, FlagIcon, LightningIcon, LockSimpleIcon,
   PlayIcon, SlidersHorizontalIcon, TargetIcon, TrophyIcon,
 } from '@phosphor-icons/react/ssr';
-import { BOSSES, CONTENT, hasContent } from '@shape/content';
+import { BOSS_OUTLINE as BOSSES, OUTLINE as CONTENT, hasContent } from '@shape/content/light';
 import { chapterById, MOVE, weekEndsAt, type DomainId } from '@shape/engine';
 import { Button } from '@/components/base/buttons/button';
 import { ProgressBarBase } from '@/components/base/progress-indicators/progress-indicators';

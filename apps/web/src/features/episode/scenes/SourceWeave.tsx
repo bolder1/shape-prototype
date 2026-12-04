@@ -3,7 +3,7 @@
 // what they do (`METHOD_KIND`). "Drills" is backed by both, so it's confident; live rooms for job-seekers is a
 // conflict (58% say yes, 9% joined), and the gap turns out to be the 7 pm slot and nerves; the certificate is a lead,
 // all say and no do, so it becomes a test. Every claim is weighed by `triangulate`. Pure function of t (0–36).
-import { BOLO_CLAIMS, METHOD_KIND, METHOD_LABEL, triangulate, type BoloClaim, type ResearchMethod, type Weight } from '@shape/content';
+import { BOLO_CLAIMS, METHOD_KIND, METHOD_LABEL, triangulate, type BoloClaim, type ResearchMethod, type Weight } from '@shape/content/survey';
 import { back, clamp, Grid, lerp, p, Pen, SC } from './shared';
 
 const W = 960, H = 540;

@@ -5,7 +5,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { LockSimpleIcon, PaperPlaneRightIcon, XIcon } from '@phosphor-icons/react/ssr';
-import type { Episode } from '@shape/content';
+import type { Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { cx } from '@/utils/cx';
 import { Nib } from '../kit';

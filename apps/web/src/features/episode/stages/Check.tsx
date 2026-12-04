@@ -2,7 +2,7 @@
 // Quick check: two questions straight after the video, each answered instantly, then a small result.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import type { EpisodeQuestion } from '@shape/content';
+import type { EpisodeQuestion } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { Burst, Choice, NibSays, StageTitle, choiceState } from '../kit';

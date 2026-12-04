@@ -6,7 +6,8 @@
 // wrong height, explains, and the card comes back later; first call scores.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { BUNKAR_SURFACES, DARK_LIGHTNESS, ELEVATIONS, SCRIM_ALPHA, elevationOf, shadowCss, type BunkarSurface, type Elevation, type Episode } from '@shape/content';
+import { BUNKAR_SURFACES, DARK_LIGHTNESS, ELEVATIONS, SCRIM_ALPHA, elevationOf, shadowCss, type BunkarSurface, type Elevation } from '@shape/content/polish';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

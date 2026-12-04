@@ -6,7 +6,8 @@
 // explains and the beat comes back later. The end plays the finished pitch back and checks it with `pitchFlaws`.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { PITCH_SECONDS, PROBLEM_BY, SAMAN_BEATS, pitchFlaws, pitchLength, pitchOrder, pitchTimeline, type Episode, type PitchPart, type SamanBeat } from '@shape/content';
+import { PITCH_SECONDS, PROBLEM_BY, SAMAN_BEATS, pitchFlaws, pitchLength, pitchOrder, pitchTimeline, type PitchPart, type SamanBeat } from '@shape/content/pitch';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

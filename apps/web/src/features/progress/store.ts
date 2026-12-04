@@ -4,7 +4,8 @@
 // XP is an append-only ledger (docs/03-backend.md §3): the total and weekly league scores are derived from it.
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
-import type { BossAnswers, BossVerdict, Level } from '@shape/content';
+import type { BossAnswers, Level } from '@shape/content/boss';
+import type { BossVerdict } from '@shape/content/boss-grade';
 import { logEvent } from './events';
 
 export interface StepResult { exerciseKey: string; firstTry: boolean; attempts: number }

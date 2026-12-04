@@ -6,7 +6,8 @@
 // pick scores. The end shows how the buyers spread across the plans.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { FENCE_TEXT, PARCHA_BUYERS, PARCHA_PLANS, PLAN_IDS, fenceFor, inr, monthlyBill, planFor, yearly, type Episode, type ParchaBuyer, type PlanId } from '@shape/content';
+import { FENCE_TEXT, PARCHA_BUYERS, PARCHA_PLANS, PLAN_IDS, fenceFor, monthlyBill, planFor, yearly, type ParchaBuyer, type PlanId } from '@shape/content/sales';
+import { inr, type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

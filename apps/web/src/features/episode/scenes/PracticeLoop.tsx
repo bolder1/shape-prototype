@@ -4,7 +4,7 @@
 // (`PRACTICE_LOOP`), waits out the weeks a habit takes (`habitFormed`) and measures it with the L28 curve
 // (`RIYAAZ_L28`). Pure function of t (0–36). Also exports `HABIT_FILL` and `zoneX`, which `habit-zone` uses to draw the
 // same plot.
-import { HABIT_DAYS, HABIT_MIN_PER_WEEK, L28_BUCKETS, PRACTICE_LOOP, RIYAAZ_BEHAVIOURS, RIYAAZ_L28, habitCall, habitFormed, type HabitCall, type RiyaazBehaviour } from '@shape/content';
+import { HABIT_DAYS, HABIT_MIN_PER_WEEK, L28_BUCKETS, PRACTICE_LOOP, RIYAAZ_BEHAVIOURS, RIYAAZ_L28, habitCall, habitFormed, type HabitCall, type RiyaazBehaviour } from '@shape/content/retention';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

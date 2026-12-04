@@ -6,7 +6,8 @@
 import { useRef, useState } from 'react';
 import { motion } from 'motion/react';
 import { HandGrabbingIcon } from '@phosphor-icons/react/ssr';
-import { GUIDE_RULES, SUKOON_USES, rulesBroken, type Episode, type GuideRule, type SukoonUse } from '@shape/content';
+import { GUIDE_RULES, SUKOON_USES, rulesBroken, type GuideRule, type SukoonUse } from '@shape/content/identity';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

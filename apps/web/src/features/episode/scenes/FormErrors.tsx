@@ -4,7 +4,7 @@
 // the email error is only a border. The fixes, field by field (`RAHI_FIELDS`, read aloud by `fieldAnnounce`): visible
 // labels, errors in text linked with aria-describedby and aria-invalid, errors that say how to fix it, and focus on a
 // summary after a failed submit. Pure function of t (0–36).
-import { fieldAnnounce, RAHI_FIELDS, wrapText, type FormField } from '@shape/content';
+import { fieldAnnounce, RAHI_FIELDS, wrapText, type FormField } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 import { INK, INK_MUTED } from './EaseCurves';
 import { RAHI, Ring } from './KeyboardFlow';

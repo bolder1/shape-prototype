@@ -5,7 +5,7 @@
 // nine days with an approver on leave; group numbers show only for groups of `MIN_REPORT_GROUP` or more; each role
 // gets its own home; the redesigned hand-off has a delegate and a visible status. Pure function of t (0–36). Also
 // exports the swimlane, its tones and short labels for `role-swim`.
-import { MIN_REPORT_GROUP, NABZ_DUTIES, NABZ_ROLES, dutyOwner, roleHandoffs, type NabzDuty, type NabzRole } from '@shape/content';
+import { MIN_REPORT_GROUP, NABZ_DUTIES, NABZ_ROLES, dutyOwner, roleHandoffs, type NabzDuty, type NabzRole } from '@shape/content/service';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 960, H = 540;

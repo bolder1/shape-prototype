@@ -1,6 +1,6 @@
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
-import { CONTENT, getLesson } from "@shape/content";
+import { CONTENT, EPISODES, getLesson } from "@shape/content";
 import { LessonScreen } from "@/features/lessons/LessonScreen";
 import { GuidedGate } from "@/features/guided/GuidedGate";
 
@@ -26,6 +26,7 @@ export default function LessonPage({ params }: PageProps<"/learn/[chapter]/[less
 async function Lesson({ params }: { params: PageProps<"/learn/[chapter]/[lesson]">["params"] }) {
   const { chapter: raw, lesson } = await params;
   const chapter = decodeURIComponent(raw);
-  if (!getLesson(chapter, Number(lesson))) notFound();
-  return <GuidedGate chapterId={chapter}><LessonScreen chapterId={chapter} n={Number(lesson)} /></GuidedGate>;
+  const content = getLesson(chapter, Number(lesson));
+  if (!content) notFound();
+  return <GuidedGate chapterId={chapter}><LessonScreen chapterId={chapter} n={Number(lesson)} lesson={content} episode={EPISODES[content.id]} /></GuidedGate>;
 }

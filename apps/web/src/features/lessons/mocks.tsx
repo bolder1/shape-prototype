@@ -3,7 +3,7 @@
 // tune exercises pass a live `value`. Mocks deliberately contain the flaws the lesson teaches.
 import type { ReactNode } from 'react';
 import { ImageIcon, ShoppingBagIcon } from '@phosphor-icons/react/ssr';
-import type { MockId } from '@shape/content';
+import type { MockId } from '@shape/content/schema';
 import { cx } from '@/utils/cx';
 
 export interface SpotState { selected: string[]; onToggle: (id: string) => void; reveal?: { targets: string[] }; disabled?: boolean }

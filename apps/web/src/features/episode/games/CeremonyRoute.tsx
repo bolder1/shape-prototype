@@ -7,7 +7,8 @@
 // the days blockers kept someone waiting (`blockedDays`) with holding everything for the retro.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { CEREMONY_DAY, RASOI_ITEMS, SPRINT_DAYS, blockedDays, ceremonyFor, raisedOn, waitDays, type Ceremony, type Episode, type RasoiItem } from '@shape/content';
+import { CEREMONY_DAY, RASOI_ITEMS, SPRINT_DAYS, blockedDays, ceremonyFor, raisedOn, waitDays, type Ceremony, type RasoiItem } from '@shape/content/team';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

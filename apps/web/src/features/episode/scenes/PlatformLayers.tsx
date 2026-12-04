@@ -4,7 +4,7 @@
 // three products need once it has settled (`RULE_OF_THREE`), harvest later for what is still changing, the product for
 // what one product needs, and buy for commodities. Then the platform becomes a product for teams, measured by
 // adoption. Pure function of t (0–36). Also exports `LAYER_FILL` and `CAP_SHORT`, which `layer-pick` uses.
-import { MUNIM_CAPABILITIES, MUNIM_PRODUCTS, MUNIM_PRODUCT_LABEL, RULE_OF_THREE, platformCall, type MunimCapability, type MunimProduct, type PlatformCall } from '@shape/content';
+import { MUNIM_CAPABILITIES, MUNIM_PRODUCTS, MUNIM_PRODUCT_LABEL, RULE_OF_THREE, platformCall, type MunimCapability, type MunimProduct, type PlatformCall } from '@shape/content/designstrategy';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

@@ -5,7 +5,7 @@
 // struggle today, the future at her counter, and why Galla can get there. The two proposals come back, and now the
 // story says yes to one and no to the other. `Postcard`, `PART_FILL` and the Galla colours are shared with the Write
 // the postcard from 2030 game. Pure function of t (0–36).
-import { VISION_PARTS, visionFlags, wrapText, type VisionPart } from '@shape/content';
+import { VISION_PARTS, visionFlags, wrapText, type VisionPart } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 import { INK, INK_MUTED } from './EaseCurves';
 

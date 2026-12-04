@@ -3,7 +3,7 @@
 // points the game at the skill, makes it informational (`SDT_NEEDS`), cuts what sells loss or chance, and rebuilds
 // the mechanics (`RIYAAZ_MECHANICS`, `rewardCall`). Pure function of t (0–36). Also exports `REWARD_FILL`, which
 // `reward-pick` uses.
-import { RIYAAZ_MECHANICS, SDT_NEEDS, STREAK_LAUNCH, rewardCall, type RewardCall, type RiyaazMechanic } from '@shape/content';
+import { RIYAAZ_MECHANICS, SDT_NEEDS, STREAK_LAUNCH, rewardCall, type RewardCall, type RiyaazMechanic } from '@shape/content/retention';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

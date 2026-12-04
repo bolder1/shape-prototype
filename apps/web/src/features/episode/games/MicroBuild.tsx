@@ -7,7 +7,7 @@
 import { useMemo, useState } from 'react';
 import { motion } from 'motion/react';
 import { CheckIcon, PlayIcon, XIcon } from '@phosphor-icons/react/ssr';
-import { GULLAK_MICROS, MICRO_PARTS, type Episode, type GullakMicro, type MicroPart } from '@shape/content';
+import { GULLAK_MICROS, MICRO_PARTS, type Episode, type GullakMicro, type MicroPart } from '@shape/content/episode';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';
 import { Burst, NibSays, StageTitle } from '../kit';

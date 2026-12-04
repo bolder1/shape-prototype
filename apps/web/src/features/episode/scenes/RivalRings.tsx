@@ -5,7 +5,7 @@
 // substitutes (the biggest ring by far) and, outside, things that aren't rivals for this job at all. It ends on what the
 // notebook does better and the position that leaves Galla. `RivalRings`, `RING_FILL` and the short names are shared
 // with the Map the rivals game. Pure function of t (0–36).
-import { GALLA_RIVALS, RIVAL_RINGS, ringFor, type GallaRival, type RivalRing } from '@shape/content';
+import { GALLA_RIVALS, RIVAL_RINGS, ringFor, type GallaRival, type RivalRing } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 import { INK, INK_MUTED } from './EaseCurves';
 import { GALLA, GALLA_SOFT } from './VisionNarrative';

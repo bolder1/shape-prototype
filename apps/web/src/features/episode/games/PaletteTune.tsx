@@ -6,7 +6,8 @@
 // pair of colours on screen measured (`cvdDistance`). First call scores; a missed card comes back later.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { CHART_DIVERGING, CHART_GREY, CHART_RAMP, CHART_SERIES, CVD_MIN, PALETTE_JOBS, ROSHNI_CHARTS, cvdDistance, paletteFor, simulateCvd, type Episode, type PaletteJob, type RoshniChart } from '@shape/content';
+import { CHART_DIVERGING, CHART_GREY, CHART_RAMP, CHART_SERIES, CVD_MIN, PALETTE_JOBS, ROSHNI_CHARTS, cvdDistance, paletteFor, simulateCvd, type PaletteJob, type RoshniChart } from '@shape/content/dataviz';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

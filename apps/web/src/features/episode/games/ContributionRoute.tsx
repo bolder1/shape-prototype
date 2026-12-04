@@ -6,10 +6,8 @@
 // scores; a missed card comes back later. The end compares the hours with what building everything in the core costs.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import {
-  PATH_HOURS, PATH_STEPS, RASTA_REQUESTS, REQUEST_BUDGET, contributionPath, requestHours,
-  type ContributionPath, type Episode, type RastaRequest,
-} from '@shape/content';
+import { PATH_HOURS, PATH_STEPS, RASTA_REQUESTS, REQUEST_BUDGET, contributionPath, requestHours, type ContributionPath, type RastaRequest } from '@shape/content/governance';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

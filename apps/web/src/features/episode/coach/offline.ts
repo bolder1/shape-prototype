@@ -1,6 +1,6 @@
 // Offline Nib: answers from the lesson's own content when the AI coach isn't available (no API key, offline, or over
 // the daily limit). It can't reason, but it never makes things up: every answer is a line the lesson already contains.
-import type { Episode } from '@shape/content';
+import type { Episode } from '@shape/content/episode';
 
 export interface Missed { prompt: string; answer: string; explanation: string }
 export type QuickAsk = 'simple' | 'example' | 'why-wrong';

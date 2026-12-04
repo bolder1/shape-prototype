@@ -4,7 +4,7 @@
 // explains and the card comes back later. First try scores; the game ends with the full spectrum filled in.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import type { Episode } from '@shape/content';
+import type { Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

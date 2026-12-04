@@ -4,7 +4,8 @@
 // at 7.5:1 with white, becomes the main colour; a 60-30-10 split on a phone. Then type: Playfair Display has no
 // Devanagari and सुकून turns into empty boxes, Tiro Devanagari Hindi sets both; Tiro for headlines, Mukta for the rest.
 // It ends on the kit. Pure function of t (0–36). Also exports the face stacks and the Hindi sample for `kit-pick`.
-import { SUKOON_INK, SUKOON_KIT, contrastRatio } from '@shape/content';
+import { SUKOON_INK, SUKOON_KIT } from '@shape/content/identity';
+import { contrastRatio } from '@shape/content/episode';
 import { back, clamp, Grid, p, SC } from './shared';
 
 const W = 960, H = 540;
