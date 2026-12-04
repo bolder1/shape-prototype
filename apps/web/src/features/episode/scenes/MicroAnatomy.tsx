@@ -5,7 +5,7 @@
 // the loops over a long wait (the words change at 5 s and the payment goes pending at 30 s, from `payStage`) and over
 // weeks (a "Pay Raju again" shortcut by day 20). `PayButton`, `Piggy` and `MicroDemo` are shared with the Build the
 // micro-interaction game and the Delight scene. Pure function of t (0–36).
-import { MICRO_PARTS, PAY_STAGES, payStage, type GullakMicro, type MicroPart, type PayStage } from '@shape/content';
+import { MICRO_PARTS, PAY_STAGES, payStage, type GullakMicro, type MicroPart, type PayStage } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 import { INK, INK_MUTED } from './EaseCurves';
 

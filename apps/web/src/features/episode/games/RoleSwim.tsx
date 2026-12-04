@@ -7,7 +7,8 @@
 // back later; first call scores.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { HR_SPEND_LIMIT, MIN_REPORT_GROUP, NABZ_DUTIES, dutyOwner, roleHandoffs, type Episode, type NabzDuty, type NabzRole } from '@shape/content';
+import { HR_SPEND_LIMIT, MIN_REPORT_GROUP, NABZ_DUTIES, dutyOwner, roleHandoffs, type NabzDuty, type NabzRole } from '@shape/content/service';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

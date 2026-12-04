@@ -5,7 +5,7 @@
 // `horizonFor` gives it: evidence first, then what it builds on (the UPI link lands in Now and slides to Next, behind
 // reminders). The GST suite and dark mode leave the board. `HORIZON_FILL`, `HORIZON_NAME`, `BetCard` and the evidence
 // names are shared with the Lay out the roadmap game. Pure function of t (0–36).
-import { GALLA_BETS, HORIZONS, horizonFor, type Evidence, type GallaBet, type Horizon } from '@shape/content';
+import { GALLA_BETS, HORIZONS, horizonFor, type Evidence, type GallaBet, type Horizon } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 import { INK, INK_MUTED } from './EaseCurves';
 import { GALLA } from './VisionNarrative';

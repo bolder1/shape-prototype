@@ -3,7 +3,7 @@
 // act on; each is asked "Why?". "Make it pop" and "Feels off" turn into reasons that pin to the screen, the purple one
 // drops into the taste tray, and two more reasoned comments pin to the buttons and the fee. Then see + effect + goal.
 // Pure function of t (0–34).
-import type { KoshPart } from '@shape/content';
+import type { KoshPart } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 960, H = 540;

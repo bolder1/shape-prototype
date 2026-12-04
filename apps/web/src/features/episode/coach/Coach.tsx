@@ -4,8 +4,8 @@
 // Locked during the rapid quiz and the prize ladder, so the coach is never an answer key.
 import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
-import { LockSimpleIcon, PaperPlaneRightIcon, XIcon } from '@phosphor-icons/react/ssr';
-import type { Episode } from '@shape/content';
+import { PaperPlaneRightIcon, XIcon } from '@phosphor-icons/react/ssr';
+import type { Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { cx } from '@/utils/cx';
 import { Nib } from '../kit';
@@ -72,15 +72,16 @@ export function Coach({ episode, stage, missed }: { episode: Episode; stage: Coa
 
   return (
     <>
-      {/* the launcher */}
-      <motion.button type="button" onClick={() => !locked && setOpen(o => !o)} disabled={locked} aria-expanded={isOpen}
+      {/* the launcher: hidden during the quiz and ladder (the ladder has its own Ask Nib lifeline); on phones just Nib's face,
+          so it doesn't cover the stage's bottom button */}
+      {!locked && <motion.button type="button" onClick={() => !locked && setOpen(o => !o)} disabled={locked} aria-expanded={isOpen}
         initial={{ scale: 0.6, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} transition={springs.pop} whileTap={locked ? undefined : { scale: 0.95 }}
-        className={cx('fixed right-4 bottom-4 z-40 inline-flex items-center gap-2 rounded-full py-1.5 pr-4 pl-1.5 text-sm font-bold shadow-xl ring-1 ring-inset',
+        className={cx('fixed right-3 bottom-3 z-40 inline-flex items-center gap-2 rounded-full p-1.5 text-sm sm:right-4 sm:bottom-4 sm:pr-4 font-bold shadow-xl ring-1 ring-inset',
           locked ? 'bg-secondary text-quaternary ring-secondary' : 'bg-brand-solid text-white ring-white/10 hover:bg-brand-solid_hover', isOpen && 'hidden')}
         title={locked ? 'Nib stays quiet during the quiz' : 'Ask Nib about this lesson'}>
         <span className="grid size-9 place-items-center rounded-full bg-white/10"><Nib size={26} mood={locked ? 'idle' : 'idle'} /></span>
-        {locked ? <><LockSimpleIcon className="size-4" weight="bold" />Quiet during the quiz</> : 'Ask Nib'}
-      </motion.button>
+        <span className="hidden sm:inline">Ask Nib</span><span className="sr-only sm:hidden">Ask Nib</span>
+      </motion.button>}
 
       <AnimatePresence>
         {isOpen && (

@@ -5,7 +5,7 @@
 // fold, proof before price, the close with the button again, and the whole new page (`SUKOON_SECTIONS` in
 // `pageOrder`) with every visitor seeing a way to start. Pure function of t (0–36). Also exports `PageStrip` and the
 // zone colours for `page-stack`.
-import { FOLD_PX, KABIR_PAGE, PAGE_ZONES, SUKOON_SECTIONS, ZONE_ASKS, ctaReach, pageLayout, pageOrder, type PageBlock, type PageZone, type SukoonSection } from '@shape/content';
+import { FOLD_PX, KABIR_PAGE, PAGE_ZONES, SUKOON_SECTIONS, ZONE_ASKS, ctaReach, pageLayout, pageOrder, type PageBlock, type PageZone, type SukoonSection } from '@shape/content/marketing';
 import { back, clamp, Grid, p, SC } from './shared';
 import { MarkArt, SUKOON } from './LogoProcess';
 

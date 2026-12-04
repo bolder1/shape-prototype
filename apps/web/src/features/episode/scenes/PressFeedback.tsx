@@ -4,7 +4,7 @@
 // skip. Then the button answers at once (pressed, "Skipping…", extra taps ignored), the four feedback zones are laid on
 // a time line, and it ends on "Skipped · Undo". `WaitLine` and `FeedbackPhone` are shared with the Feedback on the
 // clock game. Pure function of t (0–34).
-import { FEEDBACK, WAIT_LIMITS, type Feedback } from '@shape/content';
+import { FEEDBACK, WAIT_LIMITS, type Feedback } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 960, H = 540;

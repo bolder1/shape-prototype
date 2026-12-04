@@ -3,7 +3,7 @@
 // in a diary study and rebuilds it as Meera's story: tension at dinner, the turn in the lift with Sukoon as guide, proof
 // the next evening. The tension curve is `SUKOON_FILM`; the last act cuts the arc across channels. Pure function of
 // t (0–36). Also exports `ROLE_FILL` and `ROLE_LABEL`, which `arc-map` uses to draw the same arc.
-import { SUKOON_FILM, SUKOON_NARRATIVE, type CampaignRole } from '@shape/content';
+import { SUKOON_FILM, SUKOON_NARRATIVE, type CampaignRole } from '@shape/content/brandstrategy';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

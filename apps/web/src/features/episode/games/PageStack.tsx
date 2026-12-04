@@ -7,7 +7,8 @@
 import { useRef, useState } from 'react';
 import { motion } from 'motion/react';
 import { HandGrabbingIcon } from '@phosphor-icons/react/ssr';
-import { SUKOON_SECTIONS, ctaReach, pageOrder, type Episode, type PageZone, type SukoonSection } from '@shape/content';
+import { SUKOON_SECTIONS, ctaReach, pageOrder, type PageZone, type SukoonSection } from '@shape/content/marketing';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

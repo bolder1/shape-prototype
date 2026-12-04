@@ -6,7 +6,7 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
 import { CheckIcon, XIcon } from '@phosphor-icons/react/ssr';
-import { TOOL_PARTS, type Episode, type ToolLane } from '@shape/content';
+import { TOOL_PARTS, type Episode, type ToolLane } from '@shape/content/episode';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';
 import { Burst, FAMILY_SOLID, NibSays, StageTitle } from '../kit';

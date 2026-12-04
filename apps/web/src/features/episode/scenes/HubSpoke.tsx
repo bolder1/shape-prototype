@@ -3,7 +3,7 @@
 // designers move into the squads (still reporting to design), each squad then builds its own slot picker, and Megha
 // adds a hub that owns the shared work, DesignOps for the coordination, and a guild that links designers across
 // squads. Pure function of t (0–36). Also exports `ORG_FILL` and `ORG_LABEL`, which `org-shape` uses.
-import type { OrgFix } from '@shape/content';
+import type { OrgFix } from '@shape/content/designops';
 import { at, back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

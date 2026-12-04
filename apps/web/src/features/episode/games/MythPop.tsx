@@ -5,7 +5,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { motion } from 'motion/react';
 import { LightningIcon } from '@phosphor-icons/react/ssr';
-import type { Episode } from '@shape/content';
+import type { Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { useBreakpoint } from '@/hooks/use-breakpoint';
 import { Button } from '@/components/base/buttons/button';

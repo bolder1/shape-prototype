@@ -1,5 +1,5 @@
 // What the map shows for each chapter: status, place on the learner's path, and why it's there.
-import { CONTENT } from '@shape/content';
+import { OUTLINE as CONTENT } from '@shape/content/light';
 import { chapterById, chapters, domainById, guidedLocks, prereqFacts, TIER_LEVEL, unlocks, type ColumnRole, type DomainId, type PathResult, type TColumn } from '@shape/engine';
 import { computeOutcome } from '../onboarding/profile';
 import type { SavedProfile } from '../onboarding/storage';

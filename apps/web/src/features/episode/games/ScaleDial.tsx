@@ -7,7 +7,8 @@
 // back later; first call scores.
 import { useEffect, useState } from 'react';
 import { animate, motion, useMotionValue, useTransform } from 'motion/react';
-import { NABZ_TASKS, SCALE_LIST_MAX, SHOW_ALL_MAX, scalePattern, scrollScreens, type Episode, type NabzTask, type ScalePattern, type ScaleTask } from '@shape/content';
+import { NABZ_TASKS, SCALE_LIST_MAX, SHOW_ALL_MAX, scalePattern, scrollScreens, type NabzTask, type ScalePattern, type ScaleTask } from '@shape/content/service';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

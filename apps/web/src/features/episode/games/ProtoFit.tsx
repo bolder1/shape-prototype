@@ -7,10 +7,8 @@
 import { useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { CheckIcon, XIcon } from '@phosphor-icons/react/ssr';
-import {
-  PROTO_NEED_LABEL, PROTO_TOOLS, PROTO_TOOL_LABEL, THELA_QUESTIONS, TOOL_DAYS, missingNeeds, protoTool,
-  type Episode, type ProtoTool, type ThelaQuestion,
-} from '@shape/content';
+import { PROTO_NEED_LABEL, PROTO_TOOLS, PROTO_TOOL_LABEL, THELA_QUESTIONS, TOOL_DAYS, missingNeeds, protoTool, type ProtoTool, type ThelaQuestion } from '@shape/content/advproto';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

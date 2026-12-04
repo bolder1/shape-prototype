@@ -7,7 +7,7 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
 import { CheckIcon, XIcon } from '@phosphor-icons/react/ssr';
-import { FLOW_QUESTIONS, LOREM_SLOTS, slotFits, wrapLines, type Episode, type FlowQuestion, type LoremSlot } from '@shape/content';
+import { FLOW_QUESTIONS, LOREM_SLOTS, slotFits, wrapLines, type Episode, type FlowQuestion, type LoremSlot } from '@shape/content/episode';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';
 import { Burst, NibSays, StageTitle } from '../kit';

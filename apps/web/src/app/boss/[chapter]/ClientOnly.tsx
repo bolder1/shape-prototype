@@ -1,6 +1,6 @@
 'use client';
 import dynamic from 'next/dynamic';
-import { getBoss } from '@shape/content';
+import type { BossBrief } from '@shape/content/boss';
 
 // Drafts and results live in this browser, so the screen renders on the client only.
 const BossScreen = dynamic(() => import('@/features/boss/BossScreen').then(m => m.BossScreen), {
@@ -8,6 +8,6 @@ const BossScreen = dynamic(() => import('@/features/boss/BossScreen').then(m => 
   loading: () => <div className="min-h-dvh bg-secondary" aria-busy="true" />,
 });
 
-export function ClientOnly({ chapterId }: { chapterId: string }) {
-  return <BossScreen brief={getBoss(chapterId)!} />;
+export function ClientOnly({ brief }: { brief: BossBrief }) {
+  return <BossScreen brief={brief} />;
 }

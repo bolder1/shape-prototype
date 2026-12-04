@@ -5,10 +5,8 @@
 // row to the flow's platform table. First call scores; a missed card comes back later.
 import { useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
-import {
-  PARITY_PLATFORMS, PARITY_PLATFORM_LABEL, SAWARI_DECISIONS, parityCall,
-  type Episode, type ParityCall, type ParityPlatform, type SawariDecision,
-} from '@shape/content';
+import { PARITY_PLATFORMS, PARITY_PLATFORM_LABEL, SAWARI_DECISIONS, parityCall, type ParityCall, type ParityPlatform, type SawariDecision } from '@shape/content/multibrand';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

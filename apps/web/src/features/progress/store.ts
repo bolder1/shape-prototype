@@ -4,7 +4,8 @@
 // XP is an append-only ledger (docs/03-backend.md §3): the total and weekly league scores are derived from it.
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
-import type { BossAnswers, BossVerdict, Level } from '@shape/content';
+import type { BossAnswers, Level } from '@shape/content/boss';
+import type { BossVerdict } from '@shape/content/boss-grade';
 import { logEvent } from './events';
 
 export interface StepResult { exerciseKey: string; firstTry: boolean; attempts: number }
@@ -89,15 +90,17 @@ export const useProgress = create<ProgressState>()(persist((set, get) => ({
 
   completeLesson: (lessonId, results, xp) => {
     const s = get();
-    const gained = xp ?? results.reduce((x, r) => x + (r.firstTry ? XP.firstTry : XP.afterRetry), 0) + XP.lessonBonus;
+    const earned = xp ?? results.reduce((x, r) => x + (r.firstTry ? XP.firstTry : XP.afterRetry), 0) + XP.lessonBonus;
+    const prev = s.lessons[lessonId];
+    // A replay only adds what beats your best run, like boss projects, so XP can't be farmed. It still counts for the streak.
+    const gained = Math.max(0, earned - (prev?.xp ?? 0));
     const { streak, newDay } = bumpStreak(s.streak);
     // Anything missed on the first try comes back tomorrow.
     const review = { ...s.review };
     for (const r of results) if (!r.firstTry) review[r.exerciseKey] = { exerciseKey: r.exerciseKey, due: addDays(1), interval: 1 };
-    const prev = s.lessons[lessonId];
     set({
       xp: s.xp + gained, ledger: earn(s.ledger, gained, 'lesson', lessonId), streak, review,
-      lessons: { ...s.lessons, [lessonId]: { completedAt: new Date().toISOString(), xp: (prev?.xp ?? 0) + gained, firstTry: results.filter(r => r.firstTry).length, total: results.length } },
+      lessons: { ...s.lessons, [lessonId]: { completedAt: new Date().toISOString(), xp: Math.max(prev?.xp ?? 0, earned), firstTry: results.filter(r => r.firstTry).length, total: results.length } },
     });
     logEvent('lesson_done', lessonId, { xp: gained, firstTry: results.filter(r => r.firstTry).length, total: results.length });
     return { xp: gained, streak: streak.current, newDay };

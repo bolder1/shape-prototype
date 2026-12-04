@@ -6,7 +6,8 @@
 // comes back later.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { BET_HORIZONS, BET_HORIZON_LABEL, BET_MIX_GUIDE, MUNIM_BETS, MUNIM_BUDGET, betCall, betRange, betSpend, portfolioMix, type BetCall, type Episode, type MunimBet } from '@shape/content';
+import { BET_HORIZONS, BET_HORIZON_LABEL, BET_MIX_GUIDE, MUNIM_BETS, MUNIM_BUDGET, betCall, betRange, betSpend, portfolioMix, type BetCall, type MunimBet } from '@shape/content/designstrategy';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

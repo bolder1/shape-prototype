@@ -4,7 +4,7 @@
 // (`INCENTIVE_PER_HOUR`), a study that is itself accessible, participants on their own setups leading the session,
 // findings with a severity, a criterion and an owner, and a monthly panel. Pure function of t (0–36). Also exports
 // `FLAW_FILL`, which `study-fix` uses.
-import { HAZRI_SCREENER, INCENTIVE_PER_HOUR, type StudyFlaw } from '@shape/content';
+import { HAZRI_SCREENER, INCENTIVE_PER_HOUR, type StudyFlaw } from '@shape/content/inclusive';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

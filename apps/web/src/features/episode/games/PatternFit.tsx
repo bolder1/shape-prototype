@@ -3,7 +3,7 @@
 // time and you pick the navigation that fits. Misses explain the rule and come back round (Classify).
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import type { Episode } from '@shape/content';
+import type { Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { FAMILY_SOLID, NibSays, StageTitle } from '../kit';

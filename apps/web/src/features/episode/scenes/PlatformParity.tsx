@@ -4,7 +4,7 @@
 // to each platform's units, and each platform's own control, drawn from `SAWARI_DECISIONS`; the platform table in a
 // component spec; and the parity check at release. Pure function of t (0–36). Also exports `PARITY_FILL` and `Frame`,
 // which `parity-sort` uses.
-import { PARITY_PLATFORMS, PARITY_PLATFORM_LABEL, SAWARI_DECISIONS, type ParityCall, type ParityPlatform } from '@shape/content';
+import { PARITY_PLATFORMS, PARITY_PLATFORM_LABEL, SAWARI_DECISIONS, type ParityCall, type ParityPlatform } from '@shape/content/multibrand';
 import { back, clamp, Grid, p, SC } from './shared';
 
 const W = 640, H = 360;

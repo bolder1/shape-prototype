@@ -6,7 +6,8 @@
 // recommendation down to its studies (`studiesBehind`). A miss explains and the card comes back later; first call scores.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { MUSAFIR_ATOMS, MUSAFIR_STUDIES, atomLane, studiesBehind, type AtomLane, type Episode, type MusafirAtom } from '@shape/content';
+import { MUSAFIR_ATOMS, MUSAFIR_STUDIES, atomLane, studiesBehind, type AtomLane, type MusafirAtom } from '@shape/content/researchops';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

@@ -4,7 +4,7 @@
 // instead of banning research; Siddharth builds the kit; four levels of support (`SUPPORT`, judged by `support`);
 // the harassment study is researcher-led with care; a quarter later squads have run 41 studies and researchers spend
 // their time on six. Pure function of t (0–36). Also exports `SUPPORT_TONE` for `plan-critique`.
-import { MUSAFIR_PLANS, SUPPORT, support, type Support } from '@shape/content';
+import { MUSAFIR_PLANS, SUPPORT, support, type Support } from '@shape/content/researchops';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 960, H = 540;

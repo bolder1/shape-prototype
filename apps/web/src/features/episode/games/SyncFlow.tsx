@@ -6,10 +6,8 @@
 // screen releases both sides as `SYNCED_VERSION`. First call scores; a missed card comes back later.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import {
-  DRIFTS_FOUND, DRIFTS_LEFT, SAWARI_DRIFTS, SYNCED_VERSION, SYNC_SOURCES, driftSide, syncMove,
-  type Episode, type SawariDrift, type SyncMove,
-} from '@shape/content';
+import { DRIFTS_FOUND, DRIFTS_LEFT, SAWARI_DRIFTS, SYNCED_VERSION, SYNC_SOURCES, driftSide, syncMove, type SawariDrift, type SyncMove } from '@shape/content/multibrand';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

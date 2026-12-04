@@ -6,7 +6,8 @@
 // count of edits saved. First call scores; a missed card comes back later.
 import { useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
-import { MODEL_PLACES, TAAR_CHUNKS, editsFor, modelPlace, type Episode, type ModelPlace, type TaarChunk } from '@shape/content';
+import { MODEL_PLACES, TAAR_CHUNKS, editsFor, modelPlace, type ModelPlace, type TaarChunk } from '@shape/content/contentstrategy';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

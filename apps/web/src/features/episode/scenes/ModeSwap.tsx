@@ -4,7 +4,7 @@
 // a light | dark table: a dark-grey page, a raised card one step lighter, off-white text, lighter accents (the Renew
 // button goes from 3.2:1 to 7.1:1), every pair measured. It ends on two themes × two modes. `NightPass` is shared
 // with the Tune the night mode game. Pure function of t (0–34).
-import { contrastRatio, MODE_SPECS, modeHex, RAMPS, type ModeToken } from '@shape/content';
+import { contrastRatio, MODE_SPECS, modeHex, RAMPS, type ModeToken } from '@shape/content/episode';
 import { back, clamp, Grid, p, SC } from './shared';
 
 const W = 960, H = 540;

@@ -4,7 +4,7 @@
 // college campaign tripled the students, so the blend fell (`segmentChanges`, `segmentStory` = mix). Then finished
 // lessons fall everywhere after speaking drills moved first (`speakFirst`): the data says what but not why, so
 // Tanushree calls six learners, and a "Speak later" button brings the number back. Pure function of t (0–36).
-import { BOLO_SIGNALS, segmentChanges } from '@shape/content';
+import { BOLO_SIGNALS, segmentChanges } from '@shape/content/survey';
 import { back, clamp, Grid, lerp, p, Pen, SC } from './shared';
 
 const W = 960, H = 540;

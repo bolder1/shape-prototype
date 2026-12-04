@@ -4,7 +4,7 @@
 // (`PERSONA_SESSIONS`), access needs folded into Revathi's core card (`REVATHI`, `HAZRI_LINES`), a review with the
 // people described, and a design review that checks against her. Pure function of t (0–36). Also exports
 // `VERDICT_FILL`, which `persona-crit` uses.
-import { HAZRI_LINES, PERSONA_SESSIONS, REVATHI, type PersonaFlaw } from '@shape/content';
+import { HAZRI_LINES, PERSONA_SESSIONS, REVATHI, type PersonaFlaw } from '@shape/content/inclusive';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

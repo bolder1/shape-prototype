@@ -5,7 +5,7 @@
 // `KAHAANI_COHORTS`: the Diwali-ads row is three times bigger and keeps 22%, the rows after the change keep 52–54%,
 // and `cohortShare` shows how blending November hid both. Last, `KAHAANI_SEGMENTS` splits finishing by language.
 // `cohortTint` is shared with the Read the data game. Pure function of t (0–38).
-import { KAHAANI_COHORTS, KAHAANI_FUNNEL, KAHAANI_SEGMENTS, cohortShare } from '@shape/content';
+import { KAHAANI_COHORTS, KAHAANI_FUNNEL, KAHAANI_SEGMENTS, cohortShare } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 import { INK } from './EaseCurves';
 import { KAHAANI } from './MetricTree';

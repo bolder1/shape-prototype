@@ -5,7 +5,7 @@
 // families × nights opened × finish share (`storyNights` over `KAHAANI_WEEK`), each team gets an input leaf, guardrails
 // stand beside the tree and the running totals drop into the bin. `ROLE_FILL`, `ROLE_NAME` and `KAHAANI` are shared
 // with the Wire the metric tree game. Pure function of t (0–36).
-import { KAHAANI_METRICS, KAHAANI_WEEK, storyNights, type KahaaniMetric, type MetricRole } from '@shape/content';
+import { KAHAANI_METRICS, KAHAANI_WEEK, storyNights, type KahaaniMetric, type MetricRole } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 import { INK, INK_MUTED } from './EaseCurves';
 

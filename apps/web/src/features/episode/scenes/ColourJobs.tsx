@@ -5,7 +5,7 @@
 // grey middle for output against expected, grey with one colour for the society that fell behind, icons and words with
 // every status, and a simulator check on every pair (`cvdDistance`). Pure function of t (0–36). Also exports
 // `PaletteChart`, which `palette-tune` uses to colour each chart.
-import { CHART_GREY, CHART_SERIES, CVD_MIN, ROSHNI_CHARTS, cvdDistance, markColour, simulateCvd, type PaletteJob, type RoshniChart } from '@shape/content';
+import { CHART_GREY, CHART_SERIES, CVD_MIN, ROSHNI_CHARTS, cvdDistance, markColour, simulateCvd, type PaletteJob, type RoshniChart } from '@shape/content/dataviz';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

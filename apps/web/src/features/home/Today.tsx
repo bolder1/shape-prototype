@@ -8,7 +8,7 @@ import {
   ArrowRightIcon, CardsThreeIcon, CheckIcon, CloudArrowUpIcon, FlagIcon, GiftIcon, PlayIcon, PuzzlePieceIcon,
   SlidersHorizontalIcon, TrophyIcon, IdentificationCardIcon,
 } from '@phosphor-icons/react/ssr';
-import { BOSSES, CONTENT, dailyBrief } from '@shape/content';
+import { BOSS_OUTLINE as BOSSES, OUTLINE as CONTENT, dailyNumber } from '@shape/content/light';
 import { chapterById, describeBadge, type BadgeState, type Quest } from '@shape/engine';
 import { springs } from '@shape/ui';
 import { cx } from '@/utils/cx';
@@ -56,7 +56,7 @@ export function QuickActions({ next, due, dailyDone }: { next: { chapterId: stri
 export function useDailyToday() {
   const [day] = useState(localDay);
   const [result] = useState(() => readDaily(day));
-  return { day, result, number: dailyBrief(day).number };
+  return { day, result, number: dailyNumber(day) };
 }
 
 export function DailyCard({ number, result }: { number: number; result: { right: boolean[] } | null }) {

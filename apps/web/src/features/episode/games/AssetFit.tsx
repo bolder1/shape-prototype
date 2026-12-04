@@ -8,7 +8,8 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
 import { ArrowDownIcon, ArrowUpIcon, MinusIcon, PlusIcon } from '@phosphor-icons/react/ssr';
-import { ASSET_SIZES, ASSET_STEP, ASSET_WORDS, FORMAT_SPECS, MIN_SHOWN_PX, SUKOON_ASSETS, assetBoxes, assetIssues, shownSize, wordsOf, type Asset, type AssetIssue, type AssetLayout, type Episode, type SukoonAsset } from '@shape/content';
+import { ASSET_SIZES, ASSET_STEP, ASSET_WORDS, FORMAT_SPECS, MIN_SHOWN_PX, SUKOON_ASSETS, assetBoxes, assetIssues, shownSize, wordsOf, type Asset, type AssetIssue, type AssetLayout, type SukoonAsset } from '@shape/content/marketing';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

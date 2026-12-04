@@ -4,7 +4,7 @@
 // (where it went), the menu pushes left and the photo grows into its page (where am I), a wrong PIN shakes and a right
 // one draws a tick (what changed), Friday's empty slot pulses once (look here), and the decoration is struck out.
 // `MotionTile` draws every one of `MEANING_MOTIONS` and is shared with the What is it for? game. Pure function of t (0–34).
-import { bezierAt, EASE_CURVES, type MeaningMotion } from '@shape/content';
+import { bezierAt, EASE_CURVES, type MeaningMotion } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 import { DABBA, DABBA_SOFT, INK, INK_MUTED } from './EaseCurves';
 

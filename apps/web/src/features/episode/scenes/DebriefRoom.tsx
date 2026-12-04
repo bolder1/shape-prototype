@@ -4,7 +4,7 @@
 // (a rung is the scope someone works at unaided), sets aside notes with no behaviour, places the rest, and levels where
 // most of the evidence sits: senior. The same ladder then places the team. Pure function of t (0–36). Also exports
 // `BAR_FILL` and `RUNG_LABEL`, which `level-call` uses.
-import type { BarCall, LadderLevel } from '@shape/content';
+import type { BarCall, LadderLevel } from '@shape/content/leadership';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

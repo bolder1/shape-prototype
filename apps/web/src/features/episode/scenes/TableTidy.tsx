@@ -4,7 +4,7 @@
 // and days are right-aligned in tabular figures, values and headers get one format, the boxes and the ID column go,
 // overdue rows say so in words, the total stands out, and on the phone each row becomes a card. `Ledger` and
 // `LedgerCards` are shared with the Build the table game. Pure function of t (0–34).
-import { inr, type LedgerPart } from '@shape/content';
+import { inr, type LedgerPart } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 960, H = 540;

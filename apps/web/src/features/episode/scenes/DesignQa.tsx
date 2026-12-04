@@ -4,7 +4,7 @@
 // what breaks (`GAADI_QA`). Findings sort into block, fix and let go (`qaLane`); each becomes a ticket that stands
 // alone (`qaTicket`); the release gate holds while blockers are open (`qaVerdict`), then ships. Pure function of t (0–36).
 // Also exports `QA_TONE`, `QA_NAME` and `QA_SHORT` for `qa-pass`.
-import { GAADI_QA, QA_DEVICE, QA_LANES, qaLane, qaTicket, qaVerdict, type GaadiQa, type QaLane } from '@shape/content';
+import { GAADI_QA, QA_DEVICE, QA_LANES, qaLane, qaTicket, qaVerdict, type GaadiQa, type QaLane } from '@shape/content/handoff';
 import { back, clamp, Grid, p, SC } from './shared';
 import { MiniSheet } from './SpecHandoff';
 

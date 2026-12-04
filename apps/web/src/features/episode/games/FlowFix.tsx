@@ -5,7 +5,8 @@
 // First call scores; a missed card comes back later.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { SAATHI_STEPS, flowEfficiency, flowFix, flowHours, workDays, type Episode, type FlowFix as Fix, type SaathiStep } from '@shape/content';
+import { SAATHI_STEPS, flowEfficiency, flowFix, flowHours, workDays, type FlowFix as Fix, type SaathiStep } from '@shape/content/designops';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

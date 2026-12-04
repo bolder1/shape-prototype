@@ -4,7 +4,7 @@
 // worry (cost) and answers in rupees, and takes Sanjay's risk, Vikram's doubt about eight shopkeepers and Farah's
 // one-engineer push the same way: acknowledge, then something concrete. It ends on a yes with a review date.
 // Pure function of t (0–36). Also exports `Person`, `PEOPLE` and `KIND_NAME` for `objection-reply`.
-import { SAMAN_OBJECTIONS, goodReply, replyFlaw, replyTrust, type Objection, type ObjectionKind, type Reply, type SamanObjection } from '@shape/content';
+import { SAMAN_OBJECTIONS, goodReply, replyFlaw, replyTrust, type Objection, type ObjectionKind, type Reply, type SamanObjection } from '@shape/content/pitch';
 import { back, clamp, Grid, p, SC } from './shared';
 import { wrap } from './Measure';
 

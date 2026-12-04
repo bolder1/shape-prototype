@@ -5,7 +5,7 @@
 // crop, fills, highlights or asks per field (`fieldTreatment`), flags the total a rule caught (`failsCheck`), keeps
 // Save as his tap, and gives every failure a message (`BILL_FAILURES`). It ends on `reviewLoad`. Pure function of t (0–36).
 // Also exports `TREAT_TONE` and `Paper` for `guess-flag`.
-import { BILL_FAILURES, BILL_READ, BILL_TRUTH, DRAFT_TREATMENT, HISAAB_FIELDS, fieldTreatment, reviewLoad, rupees, slipped, type FieldTreatment, type HisaabField } from '@shape/content';
+import { BILL_FAILURES, BILL_READ, BILL_TRUTH, DRAFT_TREATMENT, HISAAB_FIELDS, fieldTreatment, reviewLoad, rupees, slipped, type FieldTreatment, type HisaabField } from '@shape/content/ai';
 import { back, clamp, Grid, p, SC } from './shared';
 
 const W = 960, H = 540;

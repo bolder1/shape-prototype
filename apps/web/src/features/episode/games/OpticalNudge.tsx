@@ -5,7 +5,8 @@
 // the maths and the eye. A miss explains and the card comes back later; first call scores.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { BUNKAR_CASES, centroidShift, equalAreaDiameter, opticalFix, type BunkarCase, type Episode, type OpticalFix } from '@shape/content';
+import { BUNKAR_CASES, centroidShift, equalAreaDiameter, opticalFix, type BunkarCase, type OpticalFix } from '@shape/content/polish';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

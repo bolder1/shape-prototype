@@ -5,7 +5,7 @@
 // then signals, then metrics, all from `AWAAZ_HEART`, and the task-success row lights up at 41% saved and 14 minutes.
 // Recording keeps going when the screen locks, and the save rate climbs to 78%. `HEART_FILL` and `HEART_NAME` are
 // shared with the Fill the HEART grid game. Pure function of t (0–36).
-import { AWAAZ_GOALS, AWAAZ_HEART, HEART, type AwaazLine, type HeartDim } from '@shape/content';
+import { AWAAZ_GOALS, AWAAZ_HEART, HEART, type AwaazLine, type HeartDim } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 import { INK } from './EaseCurves';
 import { KAHAANI } from './MetricTree';

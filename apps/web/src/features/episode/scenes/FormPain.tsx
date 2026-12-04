@@ -4,7 +4,7 @@
 // become six) and the rest fixed: labels that stay, the number pad, rules up front, errors beside the field. The
 // stopwatch ends at the fixed form's time from `formSeconds`. `MandiForm` (each field drafted or fixed) is shared with
 // the Triage the form game. Pure function of t (0–34).
-import { formSeconds, MANDI_FIELDS, type MandiField } from '@shape/content';
+import { formSeconds, MANDI_FIELDS, type MandiField } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 960, H = 540;

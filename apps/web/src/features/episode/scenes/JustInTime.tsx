@@ -4,7 +4,7 @@
 // (`KAKSHA_MOMENTS`), first open asks for one batch, and each tip from `KAKSHA_TIPS` drops onto the moment `cueFor`
 // gives it while the phone shows it in place. A three-item checklist ticks off, and the numbers close it. `KakshaPhone`
 // and `KAKSHA` are shared with the other gr.2 scenes and games. Pure function of t (0–36).
-import { KAKSHA_MOMENTS, KAKSHA_TIPS, cueFor, type KakshaMoment, type KakshaTip } from '@shape/content';
+import { KAKSHA_MOMENTS, KAKSHA_TIPS, cueFor, type KakshaMoment, type KakshaTip } from '@shape/content/episode';
 import { back, clamp, Grid, p, SC } from './shared';
 import { INK, INK_MUTED } from './EaseCurves';
 

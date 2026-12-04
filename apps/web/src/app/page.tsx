@@ -115,7 +115,7 @@ export default function Home() {
         </section>
 
         {/* 6. Nib: the buddy, using the approved character concept art. */}
-        <section className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-20 md:px-8 lg:grid-cols-[1.3fr_1fr] lg:py-28">
+        <section className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 py-20 md:px-8 lg:grid-cols-[1.3fr_1fr] lg:py-28">
           <Image src="/marketing/nib-expressions.png" alt="Nib, a small midnight-blue creature with a glowing mint pen-nib tip, shown in six expressions: idle, waving, thinking, glowing, unsure, and drawing a mint line"
             width={1536} height={864} sizes="(min-width: 1024px) 55vw, 100vw" className="h-auto w-full rounded-2xl bg-[#F1F3F6]" />
           <div>

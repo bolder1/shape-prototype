@@ -6,10 +6,8 @@
 // scores; estimates are tallied at the end, beside the company-wide numbers the slide should have shown.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import {
-  ADOPTION_LIMITS, RASTA_REPOS, RASTA_SCANS, SCAN_KINDS, adoptionRead, currentShare, overallShare, scanTotal, shareGrade, systemShare,
-  type AdoptionRead as Read, type Episode, type RastaScan, type SquadScan,
-} from '@shape/content';
+import { ADOPTION_LIMITS, RASTA_REPOS, RASTA_SCANS, SCAN_KINDS, adoptionRead, currentShare, overallShare, scanTotal, shareGrade, systemShare, type AdoptionRead as Read, type RastaScan, type SquadScan } from '@shape/content/governance';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

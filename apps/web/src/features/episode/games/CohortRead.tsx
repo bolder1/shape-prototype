@@ -7,7 +7,7 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
 import { FunnelIcon, TableIcon, TranslateIcon } from '@phosphor-icons/react/ssr';
-import { DATA_VIEWS, KAHAANI_ASKS, KAHAANI_COHORTS, KAHAANI_FUNNEL, KAHAANI_SEGMENTS, askValue, estimateGrade, type DataAsk, type DataView, type Episode, type KahaaniAsk } from '@shape/content';
+import { DATA_VIEWS, KAHAANI_ASKS, KAHAANI_COHORTS, KAHAANI_FUNNEL, KAHAANI_SEGMENTS, askValue, estimateGrade, type DataAsk, type DataView, type Episode, type KahaaniAsk } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

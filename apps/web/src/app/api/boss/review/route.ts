@@ -7,6 +7,7 @@ import { z } from 'zod';
 import { LEVELS, getBoss, scoreBoss, type BossAnswers, type BossBrief, type Level } from '@shape/content';
 import { bossReceiptFields, signFields } from '@/lib/share-sign';
 import { getServerSupabase } from '@/lib/supabase/server';
+import { takeAiQuota } from '@/lib/ai-quota';
 
 const Body = z.object({
   chapterId: z.string().max(10),
@@ -69,6 +70,7 @@ export async function POST(request: Request) {
   if (!process.env.ANTHROPIC_API_KEY && !process.env.ANTHROPIC_AUTH_TOKEN) {
     return Response.json({ error: 'no-key' }, { status: 503 });
   }
+  if (!(await takeAiQuota(request, 'boss_review'))) return Response.json({ error: 'limit' }, { status: 429 });
   const client = new Anthropic();
 
   try {

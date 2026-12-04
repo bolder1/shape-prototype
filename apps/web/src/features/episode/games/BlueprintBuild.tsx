@@ -7,7 +7,8 @@
 // first call scores.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { NABZ_STEPS, PHASE_LABEL, blueprintRow, failPoints, type BlueprintRow, type Episode, type NabzStep } from '@shape/content';
+import { NABZ_STEPS, PHASE_LABEL, blueprintRow, failPoints, type BlueprintRow, type NabzStep } from '@shape/content/service';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

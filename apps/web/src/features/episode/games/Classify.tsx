@@ -3,7 +3,7 @@
 // A miss explains the rule and the card comes back later, so the round ends on getting every one right.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import type { Episode } from '@shape/content';
+import type { Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { cx } from '@/utils/cx';
 import { FAMILY_SOLID, NibSays } from '../kit';

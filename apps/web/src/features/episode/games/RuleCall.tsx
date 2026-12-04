@@ -6,7 +6,8 @@
 // call scores.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { HAAT_BREAKS, HAAT_RULES, ruleCall, rulebook, type Episode, type HaatBreak, type RuleCall as Call } from '@shape/content';
+import { HAAT_BREAKS, HAAT_RULES, ruleCall, rulebook, type HaatBreak, type RuleCall as Call } from '@shape/content/judgment';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

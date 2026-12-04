@@ -4,7 +4,7 @@
 // sorted list, 1,850 tests need search (`scalePattern`, `NABZ_TASKS`). The lab's 9,000-row sample list becomes counts
 // and exceptions, and reminding 1,140 people becomes a rule with a preview. Pure function of t (0–36). Also exports
 // `PATTERN_TONE` and `PATTERN_LABEL` for `scale-dial`.
-import { NABZ_TASKS, SCALE_LIST_MAX, SHOW_ALL_MAX, scrollScreens, type ScalePattern } from '@shape/content';
+import { NABZ_TASKS, SCALE_LIST_MAX, SHOW_ALL_MAX, scrollScreens, type ScalePattern } from '@shape/content/service';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 960, H = 540;

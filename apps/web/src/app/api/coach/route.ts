@@ -3,6 +3,7 @@
 // and the client falls back to the offline coach, which answers from the lesson's own content.
 import Anthropic from '@anthropic-ai/sdk';
 import { z } from 'zod';
+import { takeAiQuota } from '@/lib/ai-quota';
 import { EPISODES, lessonById, type Episode } from '@shape/content';
 
 const Body = z.object({
@@ -55,18 +56,6 @@ const STAGE_NOTE: Record<z.infer<typeof Body>['stage'], string> = {
   grade: 'looking at their grade card after finishing',
 };
 
-// Per-IP daily limit, in memory. Fine for a prototype on one server; move to Supabase once accounts exist.
-const DAILY_LIMIT = 40;
-const usage = new Map<string, { day: string; count: number }>();
-function allow(ip: string) {
-  const day = new Date().toISOString().slice(0, 10);
-  const u = usage.get(ip);
-  if (!u || u.day !== day) { usage.set(ip, { day, count: 1 }); return true; }
-  if (u.count >= DAILY_LIMIT) return false;
-  u.count++;
-  return true;
-}
-
 export async function POST(request: Request) {
   const parsed = Body.safeParse(await request.json().catch(() => null));
   if (!parsed.success) return Response.json({ error: 'bad-request' }, { status: 400 });
@@ -78,8 +67,7 @@ export async function POST(request: Request) {
   if (!process.env.ANTHROPIC_API_KEY && !process.env.ANTHROPIC_AUTH_TOKEN) {
     return Response.json({ error: 'no-key' }, { status: 503 });
   }
-  const ip = request.headers.get('x-forwarded-for')?.split(',')[0].trim() || 'local';
-  if (!allow(ip)) return Response.json({ error: 'limit' }, { status: 429 });
+  if (!(await takeAiQuota(request, 'coach'))) return Response.json({ error: 'limit' }, { status: 429 });
 
   // Where the learner is right now goes in as an operator note after their message (a mid-conversation system message),
   // so it can't be spoofed from chat and doesn't disturb the cached system prompt.

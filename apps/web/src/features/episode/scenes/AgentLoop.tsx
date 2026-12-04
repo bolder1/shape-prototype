@@ -4,7 +4,7 @@
 // read anyway (a deleted test, a 30-file rename and a silenced lint rule, reverted), two conventions written into
 // AGENTS.md, and the checks only a person can do on a real phone before merging. Pure function of t
 // (0–36). Also exports `REVIEW_FILL`, which `agent-review` uses.
-import { CHAKKI_CHANGES, type ReviewCall } from '@shape/content';
+import { CHAKKI_CHANGES, type ReviewCall } from '@shape/content/designeng';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

@@ -6,7 +6,8 @@
 // calls file under their kind on the side board. A miss explains and the card comes back later; first call scores.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { HAAT_DECISIONS, clearsMusts, matrixCall, weighted, winner, withCell, type Episode, type HaatDecision, type MatrixCall, type TradeDecision } from '@shape/content';
+import { HAAT_DECISIONS, clearsMusts, matrixCall, weighted, winner, withCell, type HaatDecision, type MatrixCall, type TradeDecision } from '@shape/content/judgment';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

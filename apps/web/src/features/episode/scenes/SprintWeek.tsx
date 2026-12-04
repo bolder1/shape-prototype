@@ -4,7 +4,7 @@
 // map and Vikram's supervote; Thursday's facade prototype; Friday's five interviews, scored question by question
 // (`FRIDAY`, `fridayVerdict`: three of five makes a pattern). Pure function of t (0–36).
 // Also exports `CALL_TONE` for `sprint-fit`.
-import { FRIDAY, SPRINT_WEEK, fridayVerdict, type SprintCall } from '@shape/content';
+import { FRIDAY, SPRINT_WEEK, fridayVerdict, type SprintCall } from '@shape/content/team';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 960, H = 540;

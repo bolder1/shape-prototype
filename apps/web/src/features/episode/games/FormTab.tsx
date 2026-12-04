@@ -7,7 +7,7 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
 import { CheckIcon, ArrowLineRightIcon, XIcon } from '@phosphor-icons/react/ssr';
-import { fieldAnnounce, RAHI_FIELDS, type Episode, type FormField, type FormFlaw, type RahiField } from '@shape/content';
+import { fieldAnnounce, RAHI_FIELDS, type Episode, type FormField, type FormFlaw, type RahiField } from '@shape/content/episode';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';
 import { Burst, NibSays, StageTitle } from '../kit';

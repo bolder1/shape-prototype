@@ -4,7 +4,7 @@
 // answer (`ASSIST_FRAME`), a test set of real questions, the rubric read worst flaw first (`ANSWER_FLAWS`, as
 // `answerFlaw` asks them), and fixes made at the cause. Pure function of t (0–36). Also exports `FLAW_FILL` and
 // `FLAW_LABEL`, which `answer-crit` uses.
-import { ASSIST_FRAME, TAAR_ANSWERS, ungrounded, type AnswerFlaw } from '@shape/content';
+import { ASSIST_FRAME, TAAR_ANSWERS, ungrounded, type AnswerFlaw } from '@shape/content/contentstrategy';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

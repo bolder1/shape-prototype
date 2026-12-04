@@ -5,7 +5,7 @@
 // category's lotuses and ensōs the half-sun stands apart. It ends refined and locked up with the name, its clear space
 // drawn in suns. Pure function of t (0–36). Also exports the mark drawings and Sukoon's colours for the br.2 games.
 import { useId } from 'react';
-import { ICON_PX, MARK_BOX, SUKOON_GUIDE, SUKOON_MARKS, markPx, markVerdict, type SukoonMark } from '@shape/content';
+import { ICON_PX, MARK_BOX, SUKOON_GUIDE, SUKOON_MARKS, markPx, markVerdict, type SukoonMark } from '@shape/content/identity';
 import { back, clamp, Grid, p, SC } from './shared';
 
 export const SUKOON = SUKOON_GUIDE.palette;

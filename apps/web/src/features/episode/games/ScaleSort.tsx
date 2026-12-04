@@ -3,7 +3,7 @@
 // The beam tips as the pans fill. Drag the card onto a pan, or tap the pan. Misses come back later.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import type { Episode } from '@shape/content';
+import type { Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

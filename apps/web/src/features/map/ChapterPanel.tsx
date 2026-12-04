@@ -3,7 +3,7 @@ import { useEffect } from 'react';
 import Link from 'next/link';
 import { motion } from 'motion/react';
 import { ArrowRightIcon, CheckCircleIcon, CircleIcon, FlagIcon, LightbulbIcon, LockSimpleIcon, PlayIcon, XIcon } from '@phosphor-icons/react/ssr';
-import { BOSSES, CONTENT } from '@shape/content';
+import { BOSS_OUTLINE as BOSSES, OUTLINE as CONTENT } from '@shape/content/light';
 import { chapterById, domainById, unlocks } from '@shape/engine';
 import { Badge } from '@/components/base/badges/badges';
 import { Button } from '@/components/base/buttons/button';

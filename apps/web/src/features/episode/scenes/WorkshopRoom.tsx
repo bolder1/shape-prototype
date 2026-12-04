@@ -5,7 +5,7 @@
 // lights up every seat (`ROOM`), the gateway debate goes to the parking lot, a two-minute timer ends the pause-or-skip
 // loop, and the workshop ends on time with two ideas and two owners. Pure function of t (0–36).
 // Also exports `MOVE_TONE` for `room-read`.
-import { AGENDA, ROOM, agendaMinutes, ROLE_OF, WORKSHOP_GOAL, WORKSHOP_MINUTES, WORKSHOP_OUTPUTS, type Move, type RasoiPerson } from '@shape/content';
+import { AGENDA, ROOM, agendaMinutes, ROLE_OF, WORKSHOP_GOAL, WORKSHOP_MINUTES, WORKSHOP_OUTPUTS, type Move, type RasoiPerson } from '@shape/content/team';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 960, H = 540;

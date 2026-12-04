@@ -4,7 +4,7 @@
 // pack; "backed up every night" gets a drawing; a banner photo is taken off the ledger so eight rows fit; six photos
 // weigh 720 kB against 48 kB of drawings on slow 4G; and the four kinds of image end with their jobs. `SlotArt` and
 // `KIND_NAME` are shared with the Photo, drawing, icon or nothing? game. Pure function of t (0–34).
-import { IMAGE_KB, type ImageKind } from '@shape/content';
+import { IMAGE_KB, type ImageKind } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 import { HIcon } from './IconAudit';
 

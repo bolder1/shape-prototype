@@ -6,7 +6,7 @@
 // tallied. The end shows the backlog, mended.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { HYPO_PARTS, TOKRI_HYPOS, hypoFlaw, hypoRewrite, type Episode, type Hypothesis, type HypoPart, type TokriHypo } from '@shape/content';
+import { HYPO_PARTS, TOKRI_HYPOS, hypoFlaw, hypoRewrite, type Episode, type Hypothesis, type HypoPart, type TokriHypo } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

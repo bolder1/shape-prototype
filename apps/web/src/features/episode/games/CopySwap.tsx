@@ -7,7 +7,8 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
 import { ArrowsClockwiseIcon } from '@phosphor-icons/react/ssr';
-import { COPY_LIMITS, SUKOON_DRAFTS, copyFlaws, copyLine, flaggedWords, wordsOf, type CopyDraft, type CopyFlaw, type Episode, type HeroSlot, type SukoonDraft } from '@shape/content';
+import { COPY_LIMITS, SUKOON_DRAFTS, copyFlaws, copyLine, flaggedWords, wordsOf, type CopyDraft, type CopyFlaw, type HeroSlot, type SukoonDraft } from '@shape/content/marketing';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

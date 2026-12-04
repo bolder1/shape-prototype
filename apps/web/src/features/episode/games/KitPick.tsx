@@ -6,7 +6,8 @@
 // judges it. A wrong pick says why and you choose again. The first pick of each job scores its three cards.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { KIT_MIN_CONTRAST, SUKOON_INK, SUKOON_KIT, contrastRatio, kitFlaw, rivalOf, type Episode, type KitFlaw, type KitOption, type SukoonKitKey } from '@shape/content';
+import { KIT_MIN_CONTRAST, SUKOON_INK, SUKOON_KIT, kitFlaw, rivalOf, type KitFlaw, type KitOption, type SukoonKitKey } from '@shape/content/identity';
+import { contrastRatio, type Episode } from '@shape/content/episode';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';
 import { Burst, NibSays, StageTitle } from '../kit';

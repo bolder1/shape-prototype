@@ -4,7 +4,7 @@
 // questions (`FLOW_QUESTIONS`), writes the real answers, and the screen is rebuilt around them: the amount biggest, the
 // deductions with their proof, the date, and buttons that grow with their words. `SlotBox`, `FlowScreen` and the
 // question names are shared with the Build the move-out flow game. Pure function of t (0–36).
-import { FLOW_QUESTIONS, LOREM_SLOTS, wrapText, type FlowQuestion, type LoremSlot } from '@shape/content';
+import { FLOW_QUESTIONS, LOREM_SLOTS, wrapText, type FlowQuestion, type LoremSlot } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 import { INK } from './EaseCurves';
 import { CHAABI, CHAABI_SOFT } from './VoiceTone';

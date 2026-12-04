@@ -5,7 +5,7 @@
 // situation, complication, resolution, ask, while a timeline (`pitchTimeline`) fills against `PITCH_SECONDS` with the
 // first-minute mark (`PROBLEM_BY`). The process slides fly into the appendix. Pure function of t (0–36).
 // Also exports the part colours, `PART_NAME` and `clock` for `story-strip`.
-import { NEHA_FIRST_DECK, PITCH_PARTS, PITCH_SECONDS, PROBLEM_BY, SAMAN_BEATS, pitchFlaws, pitchLength, pitchOrder, pitchTimeline, type PitchPart, type SamanBeat } from '@shape/content';
+import { NEHA_FIRST_DECK, PITCH_PARTS, PITCH_SECONDS, PROBLEM_BY, SAMAN_BEATS, pitchFlaws, pitchLength, pitchOrder, pitchTimeline, type PitchPart, type SamanBeat } from '@shape/content/pitch';
 import { back, clamp, Grid, p, SC } from './shared';
 import { wrap } from './Measure';
 

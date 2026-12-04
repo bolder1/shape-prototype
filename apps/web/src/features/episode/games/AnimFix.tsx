@@ -6,7 +6,8 @@
 // code and, for geometry, the pipeline after the fix. A tally of fixes builds up; first call scores; a miss comes back.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { CHAKKI_MOTIONS, RENDER_WORK, animFix, worstWork, type AnimFix as Fix, type ChakkiMotion, type Episode, type RenderWork } from '@shape/content';
+import { CHAKKI_MOTIONS, RENDER_WORK, animFix, worstWork, type AnimFix as Fix, type ChakkiMotion, type RenderWork } from '@shape/content/designeng';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

@@ -4,7 +4,7 @@
 // Against the 5-point line the team set beforehand, the call is unclear (`gapCall`). The bigger follow-up sample is
 // clear of both; the new lesson screen is significant but too small. The four readings close it. Pure function of
 // t (0–36).
-import { BOLO_GAPS, gapCall, gapInterval, moe, type BoloGap, type GapCall } from '@shape/content';
+import { BOLO_GAPS, gapCall, gapInterval, moe, type BoloGap, type GapCall } from '@shape/content/survey';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 960, H = 540;

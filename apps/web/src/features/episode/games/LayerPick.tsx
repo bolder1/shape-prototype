@@ -6,7 +6,8 @@
 // (dashed for harvest), and a vendor shelf. First call scores; a missed card comes back later.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { MUNIM_CAPABILITIES, MUNIM_PRODUCTS, MUNIM_PRODUCT_LABEL, RULE_OF_THREE, platformCall, type Episode, type MunimCapability, type MunimProduct, type PlatformCall } from '@shape/content';
+import { MUNIM_CAPABILITIES, MUNIM_PRODUCTS, MUNIM_PRODUCT_LABEL, RULE_OF_THREE, platformCall, type MunimCapability, type MunimProduct, type PlatformCall } from '@shape/content/designstrategy';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

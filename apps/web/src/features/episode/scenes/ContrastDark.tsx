@@ -2,7 +2,7 @@
 // Scene for ui.3-4: pale helper text fails at 2.5:1 and is darkened past 4.5:1; a lazily inverted dark mode glares; a
 // proper one uses dark grey, lighter raised surfaces and a softer blue; then a grey that fails on dark is lightened.
 // Ratios are computed live with the WCAG formula. Pure function of t (0–34).
-import { contrastRatio } from '@shape/content';
+import { contrastRatio } from '@shape/content/episode';
 import { back, clamp, Grid, p, SC } from './shared';
 
 const W = 960, H = 540;

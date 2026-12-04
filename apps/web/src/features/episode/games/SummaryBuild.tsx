@@ -6,7 +6,8 @@
 // `summaryFlaws` still finds. First call scores; a miss explains and the sentence comes back later.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { SAMAN_UPDATE, SUMMARY_SECONDS, buildSummary, inboxPreview, readSeconds, summaryFlaws, summaryWords, type Episode, type SamanLine, type SummaryFlaw, type SummaryPart } from '@shape/content';
+import { SAMAN_UPDATE, SUMMARY_SECONDS, buildSummary, inboxPreview, summaryFlaws, summaryWords, type SamanLine, type SummaryFlaw, type SummaryPart } from '@shape/content/pitch';
+import { readSeconds, type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

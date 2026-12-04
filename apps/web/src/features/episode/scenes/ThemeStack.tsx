@@ -4,10 +4,7 @@
 // light and dark make four themes (`BRAND_THEMES`). Then what a brand may set and what stays shared, the contrast check
 // that tunes plum-700 to plum-800 on gold (`tuneCheck`), and Sawari's 38 tokens of 412. Pure function of t (0–36).
 // Also exports `CALL_FILL` and `ThemeCard`, which `brand-tune` uses.
-import {
-  BRAND_IDS, BRAND_MODES, BRAND_THEMES, SAWARI_OVERRIDES, SAWARI_RAMPS, SAWARI_REQUESTS, SYSTEM_TOKENS, sawariHex, tuneCheck,
-  type BrandCall, type BrandTheme,
-} from '@shape/content';
+import { BRAND_IDS, BRAND_MODES, BRAND_THEMES, SAWARI_OVERRIDES, SAWARI_RAMPS, SAWARI_REQUESTS, SYSTEM_TOKENS, sawariHex, tuneCheck, type BrandCall, type BrandTheme } from '@shape/content/multibrand';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

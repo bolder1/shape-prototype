@@ -30,7 +30,7 @@ export function GradeCard({ lessonId, result, title, episode, name, xp, streak, 
       <div className="relative h-[440px] w-full overflow-hidden rounded-3xl md:h-[520px]" style={{ background: `radial-gradient(70% 60% at 40% 40%, ${result.colors[0]}33, transparent 70%), radial-gradient(50% 50% at 80% 80%, ${result.colors[1]}33, transparent 70%)` }}>
         <GradeCard3D face={face} tokens={result.tokens} />
         <motion.p initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ ...springs.gentle, delay: 1.6 }}
-          className="absolute top-4 left-1/2 -translate-x-1/2 rounded-full bg-primary/80 px-4 py-1.5 text-sm font-semibold text-primary ring-1 ring-secondary backdrop-blur">
+          className="absolute top-4 left-1/2 hidden -translate-x-1/2 rounded-full bg-primary/80 px-4 py-1.5 text-sm font-semibold whitespace-nowrap text-primary ring-1 ring-secondary backdrop-blur pointer-fine:block">
           Move over the card to tilt it
         </motion.p>
       </div>
@@ -45,7 +45,7 @@ export function GradeCard({ lessonId, result, title, episode, name, xp, streak, 
         <div className="grid grid-cols-2 gap-3">
           <div className="rounded-2xl bg-primary p-4 text-center ring-1 ring-secondary ring-inset">
             <LightningIcon className="mx-auto size-6 text-mint-600" weight="fill" />
-            <p className="mt-1 text-display-xs font-semibold text-mint-700 tabular-nums">+{xp}</p><p className="text-sm text-tertiary">XP earned</p>
+            <p className="mt-1 text-display-xs font-semibold text-mint-700 tabular-nums">+{xp}</p><p className="text-sm text-tertiary">{xp ? 'XP earned' : 'Beat your best run to earn more'}</p>
           </div>
           <div className="rounded-2xl bg-primary p-4 text-center ring-1 ring-secondary ring-inset">
             <FireIcon className="mx-auto size-6 text-fg-warning-primary" weight="fill" />

@@ -3,7 +3,7 @@
 // quotes and a hyphen in a price range, then a photo whose corners match its card's (`innerRadius`), then the states
 // nobody drew. She leaves what's already right, and writes every fix as a line (`changeList`) before the before and
 // after. Pure function of t (0–36).
-import { BUNKAR_DETAILS, changeList, innerRadius } from '@shape/content';
+import { BUNKAR_DETAILS, changeList, innerRadius } from '@shape/content/polish';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

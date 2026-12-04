@@ -5,7 +5,7 @@
 // skip link, takes focus off things that do nothing, and Pay is 10 presses away (`tabPresses` over `RAHI_PARTS`). The
 // boarding point dialog takes focus in, keeps it, and gives it back on Esc. `RahiPage` and the Rahi colours are
 // shared with the Plan the Tab path game. Pure function of t (0–36).
-import { RAHI_PARTS, stopsOf, tabPresses, wrapText, type KeyWay, type RahiPart } from '@shape/content';
+import { RAHI_PARTS, stopsOf, tabPresses, wrapText, type KeyWay, type RahiPart } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 import { INK, INK_MUTED } from './EaseCurves';
 

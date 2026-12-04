@@ -4,7 +4,7 @@
 // nobody's, gives numbers a comparison and swaps dials and pies for sorted bars (`tileVerdict`), lays the answer out top
 // left, and times Manoj: two minutes instead of twenty. Pure function of t (0–36). Also exports `TileGlyph` and
 // `TILE_SHORT`, which `dash-critique` uses to draw each tile before and after its fix.
-import { CHART_GREY, CHART_SERIES, ROSHNI_TILES, tileVerdict, type RoshniTile } from '@shape/content';
+import { CHART_GREY, CHART_SERIES, ROSHNI_TILES, tileVerdict, type RoshniTile } from '@shape/content/dataviz';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

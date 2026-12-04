@@ -5,7 +5,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { motion } from 'motion/react';
 import { CodeIcon, PenNibIcon, TargetIcon, TimerIcon, UserIcon } from '@phosphor-icons/react/ssr';
-import type { Episode } from '@shape/content';
+import type { Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import type { PhosphorIcon } from '@/lib/skills';

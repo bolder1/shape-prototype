@@ -6,7 +6,8 @@
 // comes back later.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { HAZRI_PROGRAM, PROGRAM_QUARTERS, QUARTER_LABEL, programLane, unmetNeeds, type Episode, type HazriStep, type ProgramQuarter } from '@shape/content';
+import { HAZRI_PROGRAM, PROGRAM_QUARTERS, QUARTER_LABEL, programLane, unmetNeeds, type HazriStep, type ProgramQuarter } from '@shape/content/inclusive';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

@@ -5,7 +5,7 @@
 // It ends on the prompt and its test set versioned together, rerun on every change and model update. Pure function
 // of t (0–36).
 // Also exports `PART_TONE` and `CASE_SHORT` for `eval-fix`.
-import { FIRST_PROMPT, HISAAB_EVALS, PROMPT_PARTS, buildPrompt, codeChanges, evalRun, type HisaabCase, type PromptPart } from '@shape/content';
+import { FIRST_PROMPT, HISAAB_EVALS, PROMPT_PARTS, buildPrompt, codeChanges, evalRun, type HisaabCase, type PromptPart } from '@shape/content/ai';
 import { back, clamp, Grid, p, SC } from './shared';
 
 const W = 960, H = 540;

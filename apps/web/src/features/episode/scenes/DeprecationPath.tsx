@@ -4,7 +4,7 @@
 // properly (deprecate with a warning, a codemod, a counted window), removal in a planned major, and a changelog grouped
 // by what squads must do (`CHANGELOG_SECTIONS`). Pure function of t (0–36). Also exports `BUMP_FILL`, which
 // `release-plan` uses.
-import { CHANGELOG_SECTIONS, RASTA_VERSION, VERSION_BUMPS, bumpVersion, type VersionBump } from '@shape/content';
+import { CHANGELOG_SECTIONS, RASTA_VERSION, VERSION_BUMPS, bumpVersion, type VersionBump } from '@shape/content/governance';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

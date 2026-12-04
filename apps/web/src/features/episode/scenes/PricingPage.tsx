@@ -5,7 +5,8 @@
 // who they're for, a price per something buyers count, "Most clinics pick this" on Clinic, and the yearly saving in
 // rupees (`yearly`). Farida's fence (`fenceFor`) lights Solo and her bill appears. Pure function of t (0–36).
 // Also exports `PLAN_TONE` for `plan-pick`.
-import { FENCE_TEXT, OLD_PRICING, PARCHA_BUYERS, PARCHA_PLANS, PARCHA_PRICING, PLAN_IDS, fenceFor, inr, monthlyBill, planFor, pricingFlaws, yearly, type PlanId, type PricingFlaw } from '@shape/content';
+import { FENCE_TEXT, OLD_PRICING, PARCHA_BUYERS, PARCHA_PLANS, PARCHA_PRICING, PLAN_IDS, fenceFor, monthlyBill, planFor, pricingFlaws, yearly, type PlanId, type PricingFlaw } from '@shape/content/sales';
+import { inr } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 960, H = 540;

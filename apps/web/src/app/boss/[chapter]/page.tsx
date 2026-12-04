@@ -24,6 +24,7 @@ export default function BossPage({ params }: PageProps<"/boss/[chapter]">) {
 async function Boss({ params }: { params: PageProps<"/boss/[chapter]">["params"] }) {
   const { chapter } = await params;
   const id = decodeURIComponent(chapter);
-  if (!getBoss(id)) notFound();
-  return <ClientOnly chapterId={id} />;
+  const brief = getBoss(id);
+  if (!brief) notFound();
+  return <ClientOnly brief={brief} />;
 }

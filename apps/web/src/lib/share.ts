@@ -5,7 +5,7 @@
 // an unsigned one still works but makes no claim.
 import { z } from 'zod';
 import { chapterById } from '@shape/engine';
-import { lessonById, parseLessonId } from '@shape/content';
+import { lessonOutlineById, parseLessonId } from '@shape/content/light';
 
 const ShareData = z.object({
   l: z.string().regex(/^[a-z]{2}\.\d+-\d+$/),     // lesson id
@@ -39,7 +39,7 @@ export function decodeShare(signedOrBare: string) {
     const parsed = ShareData.safeParse(JSON.parse(fromB64Url(code)));
     if (!parsed.success) return null;
     const data = { ...parsed.data, n: cleanName(parsed.data.n) };
-    const lesson = lessonById(data.l);
+    const lesson = lessonOutlineById(data.l);
     if (!lesson) return null;
     const { chapterId, n } = parseLessonId(data.l);
     return { ...data, title: lesson.title, chapter: chapterById[chapterId]?.title ?? '', href: `/learn/${chapterId}/${n}` };

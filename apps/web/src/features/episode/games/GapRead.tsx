@@ -7,7 +7,8 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
 import { LightbulbIcon } from '@phosphor-icons/react/ssr';
-import { BOLO_GAPS, MARGIN_MAX, gapCall, gapInterval, marginGrade, moe, type BoloGap, type Episode, type GapCall, type GapRead as Gap } from '@shape/content';
+import { BOLO_GAPS, MARGIN_MAX, gapCall, gapInterval, marginGrade, moe, type BoloGap, type GapCall, type GapRead as Gap } from '@shape/content/survey';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

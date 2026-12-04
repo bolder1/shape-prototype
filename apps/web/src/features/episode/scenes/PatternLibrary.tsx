@@ -4,7 +4,7 @@
 // not to. Then the five screens of the Khelo booking flow are put together from those patterns, a dropdown for 14
 // slots is swapped for chips, and notes say what the drawing can't. `PatternArt` and `KHELO_FLOW` are shared with the
 // Build from the library game. Pure function of t (0–34).
-import type { KheloScreen } from '@shape/content';
+import type { KheloScreen } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 960, H = 540;

@@ -7,7 +7,7 @@
 import { useRef, useState } from 'react';
 import { motion } from 'motion/react';
 import { CheckIcon, XIcon } from '@phosphor-icons/react/ssr';
-import { RAHI_PARTS, type Episode, type KeyWay, type RahiPart } from '@shape/content';
+import { RAHI_PARTS, type Episode, type KeyWay, type RahiPart } from '@shape/content/episode';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';
 import { Burst, NibSays, StageTitle } from '../kit';

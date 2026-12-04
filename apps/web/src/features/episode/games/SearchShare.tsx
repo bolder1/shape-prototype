@@ -7,7 +7,8 @@
 // First call scores; a missed card comes back later.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { SOS_GAP, SUKOON_READINGS, shareOfSearch, sosCall, sosGap, type Episode, type SosCall, type SukoonReading } from '@shape/content';
+import { SOS_GAP, SUKOON_READINGS, shareOfSearch, sosCall, sosGap, type SosCall, type SukoonReading } from '@shape/content/brandstrategy';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

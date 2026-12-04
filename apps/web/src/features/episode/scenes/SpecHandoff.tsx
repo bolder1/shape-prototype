@@ -5,7 +5,7 @@
 // states side by side and numbered notes that tick the questions off (`specAnswered`). A 20-minute walkthrough adds the
 // ₹50 fee, and the next build has two questions. Pure function of t (0–36).
 // Also exports `SOURCE_TONE`, `QUESTION_SHORT` and `MiniSheet` for `spec-write`.
-import { BUILD_QUESTIONS, DEV_QUESTIONS, DEV_QUESTION_TEXT, GAADI_SPEC, specAnswered, type DevQuestion, type SpecSource } from '@shape/content';
+import { BUILD_QUESTIONS, DEV_QUESTIONS, DEV_QUESTION_TEXT, GAADI_SPEC, specAnswered, type DevQuestion, type SpecSource } from '@shape/content/handoff';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 960, H = 540;

@@ -4,7 +4,7 @@
 // (`SUKOON_READINGS`, `shareOfSearch`), cleaned of the word, the news spike and bought searches, and the long clock of
 // brand against the short one of activation (`BRAND_SPLIT`). Pure function of t (0–36). Also exports `SOS_FILL` and
 // `SOS_LABEL`, which `search-share` uses.
-import { BRAND_SPLIT, SUKOON_READINGS, SUKOON_TRACKER, geoLift, shareOfSearch, type SosCall } from '@shape/content';
+import { BRAND_SPLIT, SUKOON_READINGS, SUKOON_TRACKER, geoLift, shareOfSearch, type SosCall } from '@shape/content/brandstrategy';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

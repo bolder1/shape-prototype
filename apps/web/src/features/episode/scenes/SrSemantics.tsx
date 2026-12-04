@@ -4,7 +4,7 @@
 // from `announce`, before and after Arjun's fixes (`fixedControl` over `RAHI_CONTROLS`): native first, names for icons,
 // states for switches, menus and booked seats, and a real heading Farhan can jump to with H. `RahiSearch` and
 // `Speech` are shared with the Listen to the screen game. Pure function of t (0–36).
-import { announce, fixedControl, RAHI_CONTROLS, srGap, wrapText, type RahiControl, type SrControl } from '@shape/content';
+import { announce, fixedControl, RAHI_CONTROLS, srGap, wrapText, type RahiControl, type SrControl } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 import { INK, INK_MUTED } from './EaseCurves';
 import { FOCUS, RAHI, RAHI_SOFT, Ring } from './KeyboardFlow';

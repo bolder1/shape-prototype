@@ -5,7 +5,7 @@
 // first, cards 40 ms apart, button last), a 20-card stagger capped with `staggerStep`, and before against after.
 // `BandRuler` and `TimingPreview` are shared with the Tune the timing game. Phone replays run at a third of real speed,
 // and say so. Pure function of t (0–34).
-import { bezierAt, DURATION_BANDS, EASE_CURVES, staggerEnd, staggerStep, type DurationBand, type DurationKind } from '@shape/content';
+import { bezierAt, DURATION_BANDS, EASE_CURVES, staggerEnd, staggerStep, type DurationBand, type DurationKind } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 import { DABBA, DABBA_SOFT, INK, INK_MUTED } from './EaseCurves';
 

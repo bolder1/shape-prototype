@@ -6,10 +6,8 @@
 // on a step that passes. First call scores; a missed card comes back later.
 import { useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
-import {
-  BRAND_THEMES, SAWARI_RAMPS, SAWARI_REQUESTS, brandCall, sawariHex, sawariSteps, tuneCheck,
-  type BrandCall, type Episode, type SawariRequest,
-} from '@shape/content';
+import { BRAND_THEMES, SAWARI_RAMPS, SAWARI_REQUESTS, brandCall, sawariHex, sawariSteps, tuneCheck, type BrandCall, type SawariRequest } from '@shape/content/multibrand';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

@@ -4,7 +4,7 @@
 // it goes badly he drops to coach; Irfan, able but quiet, is support; Neelam's dark mode is delegate. Then Aditya's
 // three pieces of work land in three quadrants: style is per task, not per person. Pure function of t (0–36). Also
 // exports `STYLE_FILL`, `STYLE_LABEL` and `quadrant`, which `style-pick` uses.
-import type { LeadStyle } from '@shape/content';
+import type { LeadStyle } from '@shape/content/leadership';
 import { at, back, clamp, Grid, p, SC } from './shared';
 
 const W = 640, H = 360;

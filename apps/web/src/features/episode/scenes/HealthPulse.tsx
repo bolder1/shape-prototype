@@ -4,7 +4,7 @@
 // against the line the team agreed (`SAATHI_READINGS`). Focus time crossed once, so it is watched; safety to show rough
 // work has been under its line for three quarters, so she acts, by taking it to the team. Pure function of t (0–36).
 // Also exports `HEALTH_FILL`, `HEALTH_LABEL` and `Spark`, which `health-read` uses.
-import { HEALTH_CALLS, SAATHI_READINGS, healthCall, healthCheck, type HealthCall, type HealthReading, type SaathiReading } from '@shape/content';
+import { HEALTH_CALLS, SAATHI_READINGS, healthCall, healthCheck, type HealthCall, type HealthReading, type SaathiReading } from '@shape/content/designops';
 import { back, clamp, Grid, p, SC } from './shared';
 
 const W = 640, H = 360;

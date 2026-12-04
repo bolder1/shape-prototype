@@ -7,7 +7,8 @@
 // screen: wrong values that reach the khata (`slipped`) and fields to check (`reviewLoad`).
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { ASK_BELOW, AUTO_ABOVE, DRAFT_TREATMENT, HISAAB_FIELDS, failsCheck, fieldTreatment, reviewLoad, slipped, type Episode, type FieldTreatment, type HisaabField } from '@shape/content';
+import { ASK_BELOW, AUTO_ABOVE, DRAFT_TREATMENT, HISAAB_FIELDS, failsCheck, fieldTreatment, reviewLoad, slipped, type FieldTreatment, type HisaabField } from '@shape/content/ai';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

@@ -5,7 +5,7 @@
 // stopped, and the small meaningful motion kept, ending on the same screen with Reduce motion off and on.
 // `DabbaHome` draws every part of `DABBA_MOTIONS` in its full, stopped, faded or kept form and is shared with the Calm
 // the home screen game. Pure function of t (0–36).
-import { bezierAt, EASE_CURVES, type DabbaPart, type ReduceLane } from '@shape/content';
+import { bezierAt, EASE_CURVES, type DabbaPart, type ReduceLane } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 import { DABBA, DABBA_SOFT, INK, INK_MUTED } from './EaseCurves';
 

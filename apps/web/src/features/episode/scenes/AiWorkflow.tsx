@@ -5,7 +5,7 @@
 // (`SYNTHETIC_VS_REAL`); AI drafts 20 layouts and she picks two; the week ends with `hoursBack` and the roadmap call
 // still hers. Pure function of t (0–36).
 // Also exports `ROLE_TONE` for `ai-delegate`.
-import { HISAAB_TASKS, SYNTHETIC_VS_REAL, hoursBack, type AiRole } from '@shape/content';
+import { HISAAB_TASKS, SYNTHETIC_VS_REAL, hoursBack, type AiRole } from '@shape/content/ai';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 960, H = 540;

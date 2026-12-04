@@ -2,7 +2,8 @@
 import { Reorder, useDragControls } from 'motion/react';
 import { Radio, RadioGroup, Slider, SliderThumb, SliderTrack, Label, ToggleButton, ToggleButtonGroup } from 'react-aria-components';
 import { ArrowDownIcon, ArrowUpIcon, CheckIcon, DotsSixVerticalIcon, XIcon } from '@phosphor-icons/react/ssr';
-import type { Answer, Exercise, ExerciseOf, Grade, MockId } from '@shape/content';
+import type { Answer, Grade } from '@shape/content/grade';
+import type { Exercise, ExerciseOf, MockId } from '@shape/content/schema';
 import { cx } from '@/utils/cx';
 import { Mock } from './mocks';
 

@@ -4,7 +4,7 @@
 // it endless. Then the props fold into a new API one decision at a time (variant and size enums, two booleans, two
 // slots, three props the system now decides), with the counter worked out by `apiFrom` and `comboCount`, down to 48
 // real buttons. `RastaButton` is shared with the ds.3 games and the Variants scene. Pure function of t (0–34).
-import { apiFrom, comboCount, type ApiDecision } from '@shape/content';
+import { apiFrom, comboCount, type ApiDecision } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 960, H = 540;

@@ -8,7 +8,8 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
 import { CheckIcon, XIcon } from '@phosphor-icons/react/ssr';
-import { BOLO_CLAIMS, METHOD_KIND, METHOD_LABEL, triangulate, type BoloClaim, type Episode, type Weight } from '@shape/content';
+import { BOLO_CLAIMS, METHOD_KIND, METHOD_LABEL, triangulate, type BoloClaim, type Weight } from '@shape/content/survey';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

@@ -6,7 +6,7 @@
 // both scores. The end is the full grid: five goals, five signals, five metrics.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { AWAAZ_GOALS, AWAAZ_HEART, GSM_PARTS, HEART, type AwaazLine, type Episode, type GsmPart, type HeartDim } from '@shape/content';
+import { AWAAZ_GOALS, AWAAZ_HEART, GSM_PARTS, HEART, type AwaazLine, type Episode, type GsmPart, type HeartDim } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

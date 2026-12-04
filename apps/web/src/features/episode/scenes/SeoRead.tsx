@@ -4,7 +4,7 @@
 // 2.4 MB hero (`loadSeconds`), two H1s and an H4. Then the fixes from `SEO_FIXES`, area by area: the result, the
 // outline, the pictures, the links, with `fixSeo` redrawing the page each time, ending on the result for "meditation
 // app". Pure function of t (0–36). Also exports `Serp` and `ReadView` for `serp-spot`.
-import { IMAGE_MAX_KB, SEO_AREA_OF, SEO_ISSUES, SUKOON_SEO_BEFORE, fixSeo, loadSeconds, serpTitle, type SeoArea, type SeoPage } from '@shape/content';
+import { IMAGE_MAX_KB, SEO_AREA_OF, SEO_ISSUES, SUKOON_SEO_BEFORE, fixSeo, loadSeconds, serpTitle, type SeoArea, type SeoPage } from '@shape/content/marketing';
 import { back, clamp, Grid, p, SC } from './shared';
 import { MarkArt, SUKOON } from './LogoProcess';
 

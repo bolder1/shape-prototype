@@ -3,7 +3,8 @@
 // (`billableDays`), the floor (`floorRate`) and the target for a 20% margin (`targetRate`). Then scope creep pulls
 // a fixed fee under the floor, the contract is matched to the risk, and some work is turned down on purpose
 // (`KOLAM_ENQUIRIES`, `effectiveRate`). Pure function of t (0–36). Also exports `ENGAGE_FILL`, which `engage-sort` uses.
-import { KOLAM, KOLAM_ENQUIRIES, billableDays, effectiveRate, floorRate, inr, inrScale, targetRate, type EngageCall } from '@shape/content';
+import { KOLAM, KOLAM_ENQUIRIES, billableDays, effectiveRate, floorRate, inrScale, targetRate, type EngageCall } from '@shape/content/designroi';
+import { inr } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

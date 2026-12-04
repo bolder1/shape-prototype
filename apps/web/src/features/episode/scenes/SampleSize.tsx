@@ -5,7 +5,8 @@
 // against lift, on a log scale, shows half the lift needing four times the people. 6,000 carts a day fill the sample in
 // just over six days, rounded up to one full week, and the plan card closes it with the green button's 22 weeks struck
 // off. Numbers come from `planTest`. Pure function of t (0–36).
-import { TOKRI_PLANS, lehr, planTest, sampleSize } from '@shape/content';
+import { TOKRI_PLANS, planTest } from '@shape/content/episode';
+import { lehr, sampleSize } from '@shape/content/stats';
 import { back, clamp, Grid, p, SC } from './shared';
 import { INK } from './EaseCurves';
 import { TOKRI, TOKRI_SOFT } from './HypothesisShape';

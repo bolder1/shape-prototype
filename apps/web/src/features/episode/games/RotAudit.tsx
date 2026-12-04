@@ -7,7 +7,8 @@
 // back later.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { AUDIT_CALLS, KIND_OWNER, LOW_VIEWS, REVIEW_DAYS, TAAR_AUDIT, auditCall, reviewDue, type AuditCall, type AuditItem, type Episode, type TaarAuditItem } from '@shape/content';
+import { AUDIT_CALLS, KIND_OWNER, LOW_VIEWS, REVIEW_DAYS, TAAR_AUDIT, auditCall, reviewDue, type AuditCall, type AuditItem, type TaarAuditItem } from '@shape/content/contentstrategy';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

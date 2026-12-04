@@ -3,7 +3,9 @@ import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { motion } from 'motion/react';
 import { ArrowLeftIcon, CheckCircleIcon, ClockIcon, FlagIcon, LockSimpleIcon, SealCheckIcon, SparkleIcon, XIcon } from '@phosphor-icons/react/ssr';
-import { CONTENT, bossReady, emptyAnswers, scoreBoss, type BossAnswers, type BossBrief } from '@shape/content';
+import { OUTLINE as CONTENT } from '@shape/content/light';
+import { bossReady, emptyAnswers, scoreBoss } from '@shape/content/boss-grade';
+import { type BossAnswers, type BossBrief } from '@shape/content/boss';
 import { chapterById } from '@shape/engine';
 import { Badge } from '@/components/base/badges/badges';
 import { Button } from '@/components/base/buttons/button';
@@ -59,6 +61,7 @@ export function BossScreen({ brief }: { brief: BossBrief }) {
       const { error } = await res.json().catch(() => ({ error: 'no-review' }));
       setNotice(error === 'no-key' ? 'AI review isn’t set up on this copy of Shape yet, so you’ll review your own work against the rubric.'
         : error === 'busy' ? 'The AI reviewer is busy right now. Review your own work against the rubric instead.'
+        : error === 'limit' ? 'You’ve used today’s AI reviews. Review your own work against the rubric now, and the AI reviewer is back tomorrow.'
         : 'The AI review didn’t come through. Review your own work against the rubric instead.');
     } catch {
       setNotice('You seem to be offline. Review your own work against the rubric instead.');

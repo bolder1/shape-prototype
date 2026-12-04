@@ -3,7 +3,7 @@
 // document: the ask, the options including doing nothing (`TRIP_OPTIONS`), benefits by driver with ranges
 // (`TRIP_DRIVERS`, `driverValue`), every cost (`TRIP_COST`), returns in three cases (`caseReturns`) and a stage gate.
 // Pure function of t (0–36). Also exports `FIX_FILL`, which `case-edit` uses.
-import { SCENARIOS, TRIP_COST, TRIP_DRIVERS, TRIP_OPTIONS, caseReturns, driverValue, inrScale, scenarioBenefit, type CaseFix, type Scenario } from '@shape/content';
+import { SCENARIOS, TRIP_COST, TRIP_DRIVERS, TRIP_OPTIONS, caseReturns, driverValue, inrScale, scenarioBenefit, type CaseFix, type Scenario } from '@shape/content/designroi';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

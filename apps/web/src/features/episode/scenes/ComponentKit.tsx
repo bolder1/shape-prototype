@@ -4,7 +4,7 @@
 // as red text up in the header), the amount box gets a label, ₹ prefix and hint, then an error under the box that keeps
 // the 0, the customer card gets one job, and every part's states are drawn on one sheet. `KitCell` is shared with the
 // Fill the state sheet game. Pure function of t (0–34).
-import { KIT_PARTS, KIT_STATES, type KitPart, type KitState } from '@shape/content';
+import { KIT_PARTS, KIT_STATES, type KitPart, type KitState } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 960, H = 540;

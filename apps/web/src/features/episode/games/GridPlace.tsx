@@ -6,7 +6,7 @@
 import { useRef, useState } from 'react';
 import { motion } from 'motion/react';
 import { DesktopIcon, DeviceMobileIcon, HandGrabbingIcon } from '@phosphor-icons/react/ssr';
-import { GRID_AREA, phoneStack, type Episode, type GridArea } from '@shape/content';
+import { GRID_AREA, phoneStack, type Episode, type GridArea } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

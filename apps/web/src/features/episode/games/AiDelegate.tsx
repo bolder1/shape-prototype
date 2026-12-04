@@ -6,7 +6,8 @@
 // scores. The end shows the hours back and what stayed human.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { HISAAB_TASKS, aiRole, hoursBack, roleReason, type AiRole, type Episode, type HisaabTask } from '@shape/content';
+import { HISAAB_TASKS, aiRole, hoursBack, roleReason, type AiRole, type HisaabTask } from '@shape/content/ai';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

@@ -4,7 +4,7 @@
 // checks the mix across core, adjacent and new (`portfolioMix`, `BET_MIX_GUIDE`), agrees kill criteria and judges
 // the decisions, not the luck. Pure function of t (0–36). Also exports `BET_FILL` and `HORIZON_FILL`, which
 // `bet-book` uses.
-import { BET_HORIZONS, BET_HORIZON_LABEL, BET_MIX_GUIDE, MUNIM_BETS, MUNIM_BUDGET, betCall, betRange, betSpend, portfolioMix, type BetCall, type BetHorizon, type MunimBet } from '@shape/content';
+import { BET_HORIZONS, BET_HORIZON_LABEL, BET_MIX_GUIDE, MUNIM_BETS, MUNIM_BUDGET, betCall, betRange, betSpend, portfolioMix, type BetCall, type BetHorizon, type MunimBet } from '@shape/content/designstrategy';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

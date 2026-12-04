@@ -6,7 +6,7 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
 import { CheckIcon, PlayIcon, XIcon } from '@phosphor-icons/react/ssr';
-import { bezierAt, bezierCss, EASE_CURVES, type Ease, type Episode } from '@shape/content';
+import { bezierAt, bezierCss, EASE_CURVES, type Ease, type Episode } from '@shape/content/episode';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';
 import { Burst, NibSays, StageTitle } from '../kit';

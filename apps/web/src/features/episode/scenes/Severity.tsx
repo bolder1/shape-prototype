@@ -4,7 +4,7 @@
 // slides across by how many of the five hit it, and up by how badly: noticed, slowed, blocked. Severity zones colour
 // the grid (from `severityOf`) and a ranked report fills six sprint slots, with effort in its own column.
 // Pure function of t (0–34).
-import { severityOf, type Severity } from '@shape/content';
+import { severityOf, type Severity } from '@shape/content/episode';
 import { FAMILY, FAMILY_SOLID } from '../kit';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 

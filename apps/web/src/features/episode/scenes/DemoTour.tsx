@@ -5,7 +5,7 @@
 // reminder to Asha Jadhav on Sunrise's own clinic, each pain answered in the order Sunrise ranked them (`demoOrder`),
 // the tours struck off, and a pilot to close: 17 minutes, no flaws. Pure function of t (0–36).
 // Also exports `PAIN_TONE`, `momentTone`, `MOMENT_SHORT` and `FLAW_NAME` for `demo-build`.
-import { DEMO_MINUTES, DEMO_PAINS, KARAN_FIRST_DEMO, PAIN_NAME, SUNRISE_MOMENTS, demoFlaws, demoGaps, demoLength, demoOrder, type DemoFlaw, type DemoMoment, type DemoPain, type SunriseMoment } from '@shape/content';
+import { DEMO_MINUTES, DEMO_PAINS, KARAN_FIRST_DEMO, PAIN_NAME, SUNRISE_MOMENTS, demoFlaws, demoGaps, demoLength, demoOrder, type DemoFlaw, type DemoMoment, type DemoPain, type SunriseMoment } from '@shape/content/sales';
 import { back, clamp, Grid, p, SC } from './shared';
 
 const W = 960, H = 540;

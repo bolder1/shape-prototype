@@ -6,7 +6,8 @@
 // missed card comes back later.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { SUKOON_OFFERS, archCall, archName, type ArchCall, type Episode, type Offering, type SukoonOffer } from '@shape/content';
+import { SUKOON_OFFERS, archCall, archName, type ArchCall, type Offering, type SukoonOffer } from '@shape/content/brandstrategy';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

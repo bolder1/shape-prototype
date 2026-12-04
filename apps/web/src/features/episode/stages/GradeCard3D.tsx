@@ -2,7 +2,7 @@
 // The 3D grade card: spins in, floats, tilts toward the pointer. The face is painted on a 2D canvas
 // (no font downloads), and the learner's Studio avatar placeholder celebrates beside it with orbiting skill tokens.
 // Swap the placeholder for studio.glb when it lands (docs/07-characters.md).
-import { useEffect, useMemo, useRef } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { PerspectiveCamera, RoundedBox, Sparkles } from '@react-three/drei';
@@ -155,8 +155,24 @@ function Layout({ face, tokens, reduced }: { face: CardFace; tokens: number; red
   );
 }
 
+/** True if this browser can draw WebGL. Some phones, locked-down browsers and headless runs can't. */
+function canWebGL() {
+  try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch { return false; }
+}
+
 export default function GradeCard3D({ face, tokens }: { face: CardFace; tokens: number }) {
   const reduced = typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const [webgl] = useState(canWebGL);
+  // No WebGL: the same painted face as a flat image, so the grade still shows.
+  const flat = useMemo(() => webgl ? null : (paintFace(face).image as HTMLCanvasElement).toDataURL('image/png'), [webgl, face]);
+  if (flat) {
+    return (
+      <div className="grid h-full w-full place-items-center p-4">
+        {/* eslint-disable-next-line @next/next/no-img-element -- a data URL painted in the browser */}
+        <img src={flat} alt={`Grade card: ${face.grade}, ${face.percent}% mastery`} className="max-h-full max-w-full rounded-2xl shadow-xl" />
+      </div>
+    );
+  }
   return (
     <Canvas camera={{ position: [0, 0, 6.4], fov: 40 }} dpr={[1, 2]} gl={{ antialias: true, alpha: true }} aria-label={`Grade card: ${face.grade}, ${face.percent}% mastery`} role="img">
       <ambientLight intensity={0.7} />

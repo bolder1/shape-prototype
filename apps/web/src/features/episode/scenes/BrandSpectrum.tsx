@@ -3,7 +3,7 @@
 // brand relationship spectrum, then asks the four questions in `archCall`'s order (promise, risk, equity, buyer) and
 // ends on the family tree, each offering named by `archName`. Pure function of t (0–36). Also exports `ARCH_FILL` and
 // `ARCH_LABEL`, which `family-sort` uses to draw the same tree.
-import { ARCH_CALLS, SUKOON_OFFERS, archCall, archName, type ArchCall, type SukoonOffer } from '@shape/content';
+import { ARCH_CALLS, SUKOON_OFFERS, archCall, archName, type ArchCall, type SukoonOffer } from '@shape/content/brandstrategy';
 import { back, clamp, Grid, p, SC } from './shared';
 
 const W = 640, H = 360;

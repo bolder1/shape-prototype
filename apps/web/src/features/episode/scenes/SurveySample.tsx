@@ -4,7 +4,7 @@
 // who chose to tap, while six in ten sign-ups have stopped practising. The Literary Digest's 2.4 million ballots in
 // 1936 show that size can't fix a skewed sample. A random 1,200 (`BOLO_FIELD`), lapsed learners included, gives 492
 // answers and an honest ±4.4 points (`moe`). Pure function of t (0–36).
-import { BOLO_FIELD, BOLO_ITEMS, moe } from '@shape/content';
+import { BOLO_FIELD, BOLO_ITEMS, moe } from '@shape/content/survey';
 import { back, clamp, Grid, lerp, p, Pen, SC } from './shared';
 
 const W = 960, H = 540;

@@ -1,7 +1,7 @@
 'use client';
 import { useState } from 'react';
 import { InfoIcon } from '@phosphor-icons/react/ssr';
-import { LEVELS, type BossAnswers, type BossBrief, type Level } from '@shape/content';
+import { LEVELS, type BossAnswers, type BossBrief, type Level } from '@shape/content/boss';
 import { Badge } from '@/components/base/badges/badges';
 import { Button } from '@/components/base/buttons/button';
 import { Segmented } from '@/components/inputs/Segmented';

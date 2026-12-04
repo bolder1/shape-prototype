@@ -5,7 +5,7 @@
 // React unmounts at once, and a keyframe animation that jumps back to its start when tapped again, beside a
 // transition that reverses from where it is. Last, reduced motion swaps the slide for a fade. Pure function of t
 // (0–36). Also exports `FIX_FILL`, which `anim-fix` uses.
-import { FRAME_MS, type AnimFix } from '@shape/content';
+import { FRAME_MS, type AnimFix } from '@shape/content/designeng';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 640, H = 360;

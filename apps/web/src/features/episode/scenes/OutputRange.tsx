@@ -3,7 +3,7 @@
 // three ways to supply outputs in a test (`OUTPUT_METHODS`: a wizard behind the curtain, recorded real outputs, the
 // live model), real content instead of lorem ipsum (`CONTENT_RANGE`), and Lakshmi fixing the tested mistake in one
 // tap. Pure function of t (0–36). Also exports `METHOD_FILL` and `METHOD_LABEL`, which `output-plan` uses.
-import { CONTENT_RANGE, type OutputMethod } from '@shape/content';
+import { CONTENT_RANGE, type OutputMethod } from '@shape/content/advproto';
 import { back, clamp, Grid, p, SC } from './shared';
 
 const W = 640, H = 360;

@@ -6,7 +6,7 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
 import { MapPinIcon } from '@phosphor-icons/react/ssr';
-import { JOURNEY_STAGES, journeyFeelings, journeyLow, type Episode } from '@shape/content';
+import { JOURNEY_STAGES, journeyFeelings, journeyLow, type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

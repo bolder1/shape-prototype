@@ -4,7 +4,7 @@
 // Asha aunty, opens the same screen and finds none of it, so every gesture gets a visible twin (a ⋯ menu, + and −, tap
 // the photo) and swipes get an Undo. `GestureStage`, which plays one gesture on a basket row, is shared with the Map the
 // gestures game. Pure function of t (0–34).
-import type { Gesture } from '@shape/content';
+import type { Gesture } from '@shape/content/episode';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 960, H = 540;

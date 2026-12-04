@@ -5,7 +5,8 @@
 // calls plot it on a K × kept K chart with today's lines through it. First call scores; a missed card comes back later.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { REFERRAL_BASE, RIYAAZ_REFERRALS, kFactor, keptK, referralCall, type Episode, type ReferralCall, type RiyaazReferral } from '@shape/content';
+import { REFERRAL_BASE, RIYAAZ_REFERRALS, kFactor, keptK, referralCall, type ReferralCall, type RiyaazReferral } from '@shape/content/retention';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

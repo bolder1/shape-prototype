@@ -4,7 +4,7 @@
 // the first render; the lock appears once the browser's copy is read.
 import { useMemo, useSyncExternalStore, type ReactNode } from 'react';
 import { ArrowRightIcon, LockSimpleIcon } from '@phosphor-icons/react/ssr';
-import { CONTENT } from '@shape/content';
+import { OUTLINE as CONTENT } from '@shape/content/light';
 import { chapterById } from '@shape/engine';
 import { Button } from '@/components/base/buttons/button';
 import { buildModel } from '../map/model';

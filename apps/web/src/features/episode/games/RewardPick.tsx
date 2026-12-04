@@ -6,7 +6,8 @@
 // First call scores; a missed card comes back later.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { RIYAAZ_MECHANICS, SDT_NEEDS, rewardCall, type Episode, type RewardCall, type RiyaazMechanic } from '@shape/content';
+import { RIYAAZ_MECHANICS, SDT_NEEDS, rewardCall, type RewardCall, type RiyaazMechanic } from '@shape/content/retention';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

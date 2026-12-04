@@ -5,7 +5,7 @@
 // follows the late visit down to the slot engine, finds the support agent blind to the route, marks the four fail
 // points (`failPoints`), and fixes them below the line. Pure function of t (0–36). Also exports the board, its tones
 // and short labels for `blueprint-build`.
-import { BLUEPRINT_LINES, BLUEPRINT_PHASES, BLUEPRINT_ROWS, NABZ_STEPS, PHASE_LABEL, blueprintRow, failPoints, type BlueprintRow, type NabzStep } from '@shape/content';
+import { BLUEPRINT_LINES, BLUEPRINT_PHASES, BLUEPRINT_ROWS, NABZ_STEPS, PHASE_LABEL, blueprintRow, failPoints, type BlueprintRow, type NabzStep } from '@shape/content/service';
 import { back, clamp, Grid, lerp, p, SC } from './shared';
 
 const W = 960, H = 540;

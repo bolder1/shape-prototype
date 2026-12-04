@@ -6,7 +6,8 @@
 // hand-built carts marked as such. First call scores; a missed card comes back later.
 import { useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
-import { THELA_STUDIES, outputMethod, type Episode, type OutputMethod, type ThelaStudy } from '@shape/content';
+import { THELA_STUDIES, outputMethod, type OutputMethod, type ThelaStudy } from '@shape/content/advproto';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';

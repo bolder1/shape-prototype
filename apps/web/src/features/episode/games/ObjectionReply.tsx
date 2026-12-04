@@ -6,7 +6,8 @@
 // scores when both moves are right first time. The end shows where the room's trust finished.
 import { useState } from 'react';
 import { motion } from 'motion/react';
-import { SAMAN_OBJECTIONS, goodReply, replyFlaw, replyTrust, type Episode, type Objection, type ReplyFlaw, type SamanObjection } from '@shape/content';
+import { SAMAN_OBJECTIONS, goodReply, replyFlaw, replyTrust, type Objection, type ReplyFlaw, type SamanObjection } from '@shape/content/pitch';
+import { type Episode } from '@shape/content/episode';
 import { springs } from '@shape/ui';
 import { Button } from '@/components/base/buttons/button';
 import { cx } from '@/utils/cx';
